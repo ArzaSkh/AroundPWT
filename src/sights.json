@@ -1,0 +1,689 @@
+[
+  {
+    "id": "tour-kemambang",
+    "name": "Taman Apung Mas Kemambang",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Karang Kobar No. 9, Bancarkembar",
+    "desc": "Berjalanlah menyusuri tepi kolam ikan untuk melihat bale dari berbagai sisi. Dari permukaan air, bangunannya tampak seolah mengambang.",
+    "tags": [
+      "Taman",
+      "Keluarga",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=taman-apung-mas-kemambang",
+    "photo": "tour-kemambang.jpg",
+    "credit": "jatengkita.id",
+    "photoUrl": "https://jatengkita.id/headline/hits-8-destinasi-purwokerto-ini-ciamik-abizz/",
+    "lat": -7.412413,
+    "lng": 109.237891,
+    "plusCode": "H6QQ+25J"
+  },
+  {
+    "id": "tour-jendsud",
+    "name": "Museum Panglima Besar Jenderal Soedirman",
+    "area": "Purwokerto Barat",
+    "address": "Jl. Patimura No. 240A, Pasir Kidul",
+    "desc": "Di balik monumen jenderal berkuda, ada diorama dan koleksi yang menceritakan masa perjuangan Soedirman. Cari kursi angkut yang dipakainya saat sakit.",
+    "tags": [
+      "Museum",
+      "Sejarah",
+      "Edukasi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=museum-panglima-besar-jendral-soedirman",
+    "photo": "tour-jendsud.jpg",
+    "credit": "nativeindonesia.com",
+    "photoUrl": "https://nativeindonesia.com/museum-jenderal-sudirman-purwokerto/",
+    "lat": -7.42019,
+    "lng": 109.196035,
+    "coordSrc": "https://download.garuda.kemdikbud.go.id/article.php?article=2066186&title=Pencarian+Rute+Terbaik+pada+Obyek+Wisata+di+Kabupaten+Banyumas+Menggunakan+Algoritma+Genetika+Metode+TSP&val=7664#page=3"
+  },
+  {
+    "id": "tour-wayang",
+    "name": "Museum Wayang Sendang Mas",
+    "area": "Banyumas",
+    "address": "Jl. Budi Utomo No. 1, Sudagaran",
+    "desc": "Amati ciri wayang gaya Banyumasan dari dekat. Koleksinya juga mencakup blencong, lampu yang dipakai dalam pementasan wayang kulit.",
+    "tags": [
+      "Museum",
+      "Budaya",
+      "Edukasi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=museum-wayang-banyumas",
+    "photo": "tour-wayang.jpg",
+    "credit": "visitjawatengah.jatengprov.go.id",
+    "photoUrl": "https://visitjawatengah.jatengprov.go.id/id/regency/kabupaten-banyumas/destinasi-wisata/museum-wayang-sendang-mas",
+    "lat": -7.514589,
+    "lng": 109.294219,
+    "coordSrc": "https://p2k.stekom.ac.id/ensiklopedia/Museum_Wayang_Sendang_Mas"
+  },
+  {
+    "id": "tour-village",
+    "name": "The Village Purwokerto",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden Km 7, Rempoah",
+    "desc": "Deretan bangunan bergaya Eropa menghadap jalur pejalan kaki dan kanal. Setelah berkeliling taman tematik, ajak anak melihat satwa di area mini zoo.",
+    "tags": [
+      "Keluarga",
+      "Taman",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=the-village-purwokerto",
+    "photo": "tour-village.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=the-village-purwokerto",
+    "lat": -7.374409,
+    "lng": 109.24132,
+    "coordSrc": "https://www.hotelsekitar.com/lokasi/the_village_purwokerto/-7.3744089/109.2413202"
+  },
+  {
+    "id": "tour-small",
+    "name": "New Small World",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden Barat, Karangmangu",
+    "desc": "Di taman miniatur ini, replika Menara Pisa dan Koloseum bisa dilihat dalam satu kali jalan kaki. Coba ajak anak menebak asal tiap bangunan.",
+    "tags": [
+      "Keluarga",
+      "Edukasi",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=new-small-word",
+    "photo": "tour-small.jpg",
+    "credit": "liburanyuk.co.id",
+    "photoUrl": "https://liburanyuk.co.id/small-world-purwokerto/",
+    "lat": -7.331837,
+    "lng": 109.225297,
+    "plusCode": "M69G+747"
+  },
+  {
+    "id": "tour-botani",
+    "name": "Taman Botani Baturraden",
+    "area": "Baturraden",
+    "address": "Dusun II, Karangmangu",
+    "desc": "Empat rumah kaca menampilkan koleksi anggrek, kaktus, bonsai, dan bromelia. Sisihkan waktu untuk membandingkan bentuk daun dan bunga di tiap ruangan.",
+    "tags": [
+      "Taman",
+      "Edukasi",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=taman-botani",
+    "photo": "tour-botani.jpg",
+    "credit": "travel.kompas.com",
+    "photoUrl": "https://travel.kompas.com/read/2023/12/17/184000627/taman-botani-baturraden--harga-tiket-jam-buka-dan-daya-tarik-",
+    "lat": -7.311662,
+    "lng": 109.229672,
+    "plusCode": "M6QH+8VM"
+  },
+  {
+    "id": "tour-bayan",
+    "name": "Curug Bayan",
+    "area": "Baturraden",
+    "address": "Dusun II, Ketenger",
+    "desc": "Air dari lereng Slamet jatuh sekitar tujuh meter lalu melewati undakan batu. Dari tepi sungai kamu bisa melihat beberapa lapisan aliran sekaligus.",
+    "tags": [
+      "Alam",
+      "Air terjun",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=curug-bayan",
+    "photo": "tour-bayan.jpg",
+    "credit": "detik.com",
+    "photoUrl": "https://www.detik.com/jateng/wisata/d-7413843/curug-bayan-wisata-air-terjun-banyumas-yang-indah-dan-mudah-diakses",
+    "lat": -7.324619,
+    "lng": 109.218252,
+    "coordSrc": "https://p2k.stekom.ac.id/ensiklopedia/Curug_Bayan"
+  },
+  {
+    "id": "tour-pitu",
+    "name": "Pancuran Pitu",
+    "area": "Baturraden",
+    "address": "Kalipagu, Ketenger",
+    "desc": "Tujuh pancuran mengalirkan air panas berbau belerang. Endapan mineral pada tebing membentuk gurat kuning kecokelatan yang kontras dengan pepohonan di sekitarnya.",
+    "tags": [
+      "Alam",
+      "Air panas",
+      "Jalan kaki"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=pancuran-pitu",
+    "photo": "tour-pitu.jpg",
+    "credit": "visitjawatengah.jatengprov.go.id",
+    "photoUrl": "https://visitjawatengah.jatengprov.go.id/id/artikel/indahnya-tebing-emas-belerang-baturraden"
+  },
+  {
+    "id": "tour-andhang",
+    "name": "Taman Rekreasi Andhang Pangrenan",
+    "area": "Purwokerto Selatan",
+    "address": "Jl. Gerilya, Karangklesem",
+    "desc": "Patung Bawor menyambut pengunjung di dekat gerbang taman. Di dalamnya ada ruang untuk berjalan santai, area bermain anak, dan tempat jajan.",
+    "tags": [
+      "Taman",
+      "Keluarga",
+      "Olahraga"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=taman-rekreasi-andhang-pangrenan",
+    "photo": "tour-andhang.jpg",
+    "credit": "visitjawatengah.jatengprov.go.id",
+    "photoUrl": "https://visitjawatengah.jatengprov.go.id/id/regency/kabupaten-banyumas/destinasi-wisata/taman-rekreasi-andhang-pangrenan",
+    "lat": -7.440637,
+    "lng": 109.243893,
+    "coordSrc": "https://download.garuda.kemdikbud.go.id/article.php?article=2066186&title=Pencarian+Rute+Terbaik+pada+Obyek+Wisata+di+Kabupaten+Banyumas+Menggunakan+Algoritma+Genetika+Metode+TSP&val=7664#page=3"
+  },
+  {
+    "id": "tour-rita",
+    "name": "RITA SuperMall Purwokerto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Sudirman No. 296, Sokanegara",
+    "desc": "Pusat belanja di dekat alun-alun ini juga punya pilihan tempat makan dan bioskop CGV. Gabungkan kunjungan ke sini dengan jalan sore di pusat kota.",
+    "tags": [
+      "Belanja",
+      "Bioskop",
+      "Keluarga"
+    ],
+    "src": "https://ritapasaraya.co.id/rita-pasaraya-supermall-purwokerto.html",
+    "photo": "tour-rita.jpg",
+    "credit": "portalpurwokerto.pikiran-rakyat.com",
+    "photoUrl": "https://portalpurwokerto.pikiran-rakyat.com/banyumas-raya/pr-1157056422/rita-supermall-purwokerto-dan-moro-purwokerto-dua-naga-penggerak-ekonomi-banyumas-2000-2015-kini-nasibnya",
+    "lat": -7.42574,
+    "lng": 109.23029,
+    "coordSrc": "https://mapcarta.com/W196614979"
+  },
+  {
+    "id": "tour-gor",
+    "name": "GOR Satria",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso No. 8, Purwokerto Lor",
+    "desc": "Pagi dan sore, warga memakai kawasan olahraga ini untuk lari dan senam. Ada juga fasilitas bulu tangkis dan futsal dengan jadwal penggunaan masing-masing.",
+    "tags": [
+      "Olahraga",
+      "Lari",
+      "Kota"
+    ],
+    "src": "https://rri.co.id/purwokerto/regional/2087106/gor-satria-jadi-wadah-tingkatkan-gaya-hidup-sehat",
+    "photo": "tour-gor.jpg",
+    "credit": "radarbanyumas.disway.id",
+    "photoUrl": "https://radarbanyumas.disway.id/purwokerto/read/69644/gor-satria-purwokerto-kini-mulai-ada-pendapatan-pasca-pandemi",
+    "lat": -7.415705,
+    "lng": 109.250548,
+    "coordSrc": "https://www.hotelsekitar.com/lokasi/gor_satria_purwokerto/-7.4157045/109.2505484"
+  },
+  {
+    "id": "tour-manis",
+    "name": "Pasar Manis",
+    "area": "Purwokerto Barat",
+    "address": "Jl. Jenderal Gatot Subroto, Kedungwuluh",
+    "desc": "Datang pagi untuk berburu keleman, sebutan warga untuk jajanan pasar. Coba lihat isi nampan beberapa penjual sebelum memilih bekal sarapan.",
+    "tags": [
+      "Belanja",
+      "Pasar",
+      "Jajanan"
+    ],
+    "src": "https://rri.co.id/purwokerto/kuliner/591595/tari-snack-aneka-jajanan-pasar-di-pasar-manis-sejak-2014",
+    "photo": "tour-manis.jpg",
+    "credit": "merdeka.com",
+    "photoUrl": "https://www.merdeka.com/jateng/jawara-pasar-inovatif-se-indonesia-ini-5-potret-pasar-manis-purwokerto.html"
+  },
+  {
+    "id": "tour-masjid",
+    "name": "Masjid Agung Baitussalam",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Masjid No. 1, Sokanegara",
+    "desc": "Masjid di sisi alun-alun ini dibangun pada 1910. Kalau ingin mengamati arsitekturnya, pilih waktu di luar salat berjemaah dan ikuti aturan pengurus.",
+    "tags": [
+      "Religi",
+      "Sejarah",
+      "Arsitektur"
+    ],
+    "src": "https://bintangpusnas.perpusnas.go.id/konten/BK21405/sejarah-dan-arsitektur-masjid-agung-baitussalam-purwokerto-1910-2016",
+    "photo": "tour-masjid.jpg",
+    "credit": "detik.com",
+    "photoUrl": "https://www.detik.com/jateng/berita/d-6042286/jadwal-imsak-hari-ini-purwokerto-cilacap-dan-sekitarnya-21-april-2022"
+  },
+  {
+    "id": "tour-hok",
+    "name": "Kelenteng Hok Tek Bio",
+    "area": "Purwokerto Timur",
+    "address": "Kawasan Pasar Wage, Purwokerto Wetan",
+    "desc": "Nama kelenteng ini merujuk pada Hok Tek Tjeng Sin, Dewa Bumi dalam kepercayaan Tionghoa. Mintalah izin pengurus sebelum memotret area ibadah.",
+    "tags": [
+      "Religi",
+      "Budaya",
+      "Arsitektur"
+    ],
+    "src": "https://budaya-indonesia.org/hok-tek-bio-klenteng-dewa-bumi-hok-tek-tjeng-sin-area-purwokerto",
+    "photo": "tour-hok.jpg",
+    "credit": "wihara.org",
+    "photoUrl": "https://www.wihara.org/listings/hok-tek-bio-purwokerto/141",
+    "lat": -7.425937,
+    "lng": 109.249266,
+    "plusCode": "H6FX+JPC"
+  },
+  {
+    "id": "tour-wage",
+    "name": "Pasar Wage",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Vihara, Purwokerto Wetan",
+    "desc": "Susuri lorong pasar tradisional di Jalan Vihara untuk mencari bahan dapur dan hasil bumi. Kelenteng Hok Tek Bio bisa disambangi dalam perjalanan yang sama.",
+    "tags": [
+      "Belanja",
+      "Pasar",
+      "Kota"
+    ],
+    "src": "https://vymaps.com/ID/Pasar-Wage-3637157/",
+    "photo": "tour-wage.jpg",
+    "credit": "suaramerdeka.com",
+    "photoUrl": "https://www.suaramerdeka.com/bola/pr-0468275/sandiaga-di-purwokerto-dari-gowes-mampir-pasar-wage"
+  },
+  {
+    "id": "tour-soetedja",
+    "name": "Gedung Kesenian Soetedja",
+    "area": "Purwokerto Selatan",
+    "address": "Pancurawis, Purwokerto Kidul",
+    "desc": "Panggung seniman lokal ini dulu berada di kawasan Pasar Manis sebelum pindah ke Pancurawis. Cek agenda penyelenggara untuk memilih pertunjukan yang bisa ditonton.",
+    "tags": [
+      "Seni",
+      "Budaya",
+      "Pertunjukan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=taman-budaya-soetedja",
+    "photo": "tour-soetedja.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=taman-budaya-soetedja",
+    "lat": -7.432137,
+    "lng": 109.254703,
+    "plusCode": "H793+4VW"
+  },
+  {
+    "id": "tour-kebondalem",
+    "name": "RITA Pasaraya Kebondalem",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Suprapto No. 56, Purwokerto Lor",
+    "desc": "Cabang RITA di kawasan pertokoan Kebondalem ini bisa jadi persinggahan untuk membeli kebutuhan harian. Gunakan alamat Jalan Jenderal Suprapto supaya tidak tertukar dengan cabang dekat alun-alun.",
+    "tags": [
+      "Belanja",
+      "Kota"
+    ],
+    "src": "https://www.ritapasaraya.co.id/rita-pasaraya-kebondalem.html",
+    "photo": "tour-kebondalem.jpg",
+    "credit": "ritapasaraya.co.id",
+    "photoUrl": "https://www.ritapasaraya.co.id/cabang-rita-pasaraya"
+  },
+  {
+    "id": "tour-kebun",
+    "name": "Kebun Raya Baturraden",
+    "area": "Baturraden",
+    "address": "Jl. Pancurantujuh, Kemutug Lor",
+    "desc": "Kawasan konservasi di lereng Slamet ini menyimpan koleksi flora pegunungan Jawa. Pilih jalur jelajah alam atau ikuti wisata flora untuk mengenal tanaman yang tumbuh di ketinggian.",
+    "tags": [
+      "Alam",
+      "Edukasi",
+      "Jalan kaki"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=kebun-raya-baturraden",
+    "photo": "tour-kebun.jpg",
+    "credit": "medcom.id",
+    "photoUrl": "https://www.medcom.id/foto/rona/ob3AMx5K-mengunjungi-kebun-raya-baturaden-di-banyumas",
+    "lat": -7.304173,
+    "lng": 109.230511,
+    "coordSrc": "https://kebunrayabaturraden.id/?page_id=6476"
+  },
+  {
+    "id": "tour-offroad",
+    "name": "Jagawana Off-Road",
+    "area": "Baturraden",
+    "address": "Kemutug Lor, Baturraden",
+    "desc": "Rute jip 4×4 melewati medan menanjak dan kubangan di kawasan Baturraden. Tanyakan pilihan lintasan dan lama perjalanan kepada pengelola sebelum berangkat.",
+    "tags": [
+      "Petualangan",
+      "Jip",
+      "Alam"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=mitra-jagawana-off-road",
+    "photo": "tour-offroad.jpg",
+    "credit": "genpi.co",
+    "photoUrl": "https://www.genpi.co/amp/travel/74723/pacu-adrenalin-dengan-off-road-di-wana-wisata-baturraden"
+  },
+  {
+    "id": "tour-forest",
+    "name": "The Forest Island",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden Km 6, Pandak",
+    "desc": "Taman rekreasi air di jalur menuju Baturraden ini memiliki kolam tertutup khusus perempuan. Tersedia pula sudut foto untuk keluarga.",
+    "tags": [
+      "Keluarga",
+      "Kolam renang",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=the-forest-island",
+    "photo": "tour-forest.jpg",
+    "credit": "berita.rri.co.id",
+    "photoUrl": "https://berita.rri.co.id/purwokerto/regional/2281488/pengelola-wisata-andalkan-pekerja-freelance-hadapi-lonjakan-pengunjung-lebaran"
+  },
+  {
+    "id": "tour-telu",
+    "name": "Curug Telu",
+    "area": "Baturraden",
+    "address": "Karangsalam, Baturraden",
+    "desc": "Tiga aliran air terjun menjadi tujuan utama jalur ini. Sisakan tenaga untuk perjalanan pulang karena jalan yang semula menurun harus didaki kembali.",
+    "tags": [
+      "Alam",
+      "Air terjun",
+      "Trekking"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=curug-telu",
+    "photo": "tour-telu.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata",
+    "lat": -7.319912,
+    "lng": 109.241953,
+    "plusCode": "M6JR+2QP"
+  },
+  {
+    "id": "tour-damar",
+    "name": "Damar Payung Adventure",
+    "area": "Sumbang",
+    "address": "Genting, Kotayasa",
+    "desc": "Di sini kamu bisa menyusuri aliran sungai dengan ban pelampung. Hubungi pengelola untuk memastikan kondisi arus dan ketersediaan pemandu sebelum datang.",
+    "tags": [
+      "Petualangan",
+      "Arung ban",
+      "Alam"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=damar-payung-adventure",
+    "photo": "tour-damar.jpg",
+    "credit": "travel.detik.com",
+    "photoUrl": "https://travel.detik.com/domestic-destination/d-5155569/river-tubing-seru-di-banyumas-siap-siap-jantungan",
+    "lat": -7.329537,
+    "lng": 109.244984,
+    "plusCode": "M6CV+5XQ"
+  },
+  {
+    "id": "tour-dedamaran",
+    "name": "De Damaran",
+    "area": "Baturraden",
+    "address": "Kemutug Lor, Baturraden",
+    "desc": "Pepohonan pinus dan damar menaungi kawasan bermain anak. Kereta mini dan area permainan air bisa diselingi dengan melihat Air Terjun Gumawang.",
+    "tags": [
+      "Keluarga",
+      "Taman bermain",
+      "Alam"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=de-damaran",
+    "photo": "tour-dedamaran.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata",
+    "lat": -7.313312,
+    "lng": 109.233266,
+    "plusCode": "M6PM+M8C"
+  },
+  {
+    "id": "tour-tengtung",
+    "name": "Bukit Tengtung",
+    "area": "Baturraden",
+    "address": "Munggangsari, Karangsalam",
+    "desc": "Bukit di Karangsalam ini menghadap bentang lereng pegunungan. Datang saat cuaca cerah untuk melihat matahari terbit atau tanyakan pilihan berkemah kepada pengelola.",
+    "tags": [
+      "Alam",
+      "Camping",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=bukit-tengtung",
+    "photo": "tour-tengtung.jpg",
+    "credit": "jateng.idntimes.com",
+    "photoUrl": "https://jateng.idntimes.com/travel/destination/bukit-tengtung-baturaden-banyumas-camping-dengan-view-gunung-slamet-c1c2-01-rg9hj-9l5bb0"
+  },
+  {
+    "id": "tour-wana",
+    "name": "Wanawisata Baturraden",
+    "area": "Baturraden",
+    "address": "Jl. Bumi Perkemahan Wana Wisata, Baturraden",
+    "desc": "Jalur di antara pohon pinus dan taman labirin menawarkan dua cara menikmati kawasan hutan. Rencanakan satu pemberhentian lagi di Kebun Raya yang berdekatan.",
+    "tags": [
+      "Alam",
+      "Keluarga",
+      "Jalan kaki"
+    ],
+    "src": "https://visitjawatengah.jatengprov.go.id/id/regency/kabupaten-banyumas/destinasi-wisata/wanawisata-baturraden",
+    "photo": "tour-wana.jpg",
+    "credit": "genpi.co",
+    "photoUrl": "https://www.genpi.co/travel/77804/wana-wisata-baturraden-sajikan-pemandangan-menawan"
+  },
+  {
+    "id": "tour-tiga",
+    "name": "Pancuran Telu",
+    "area": "Baturraden",
+    "address": "Kawasan Lokawisata Baturraden",
+    "desc": "Tiga pancuran di kawasan Lokawisata mengalirkan air panas alami dengan kandungan belerang. Di dekatnya ada petilasan yang juga dikunjungi peziarah.",
+    "tags": [
+      "Air panas",
+      "Alam",
+      "Religi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=pancuran-telu",
+    "photo": "tour-tiga.jpg",
+    "credit": "yukdolan.com",
+    "photoUrl": "https://yukdolan.com/lokawisata-baturraden/",
+    "lat": -7.309937,
+    "lng": 109.226016,
+    "plusCode": "M6RG+2CC"
+  },
+  {
+    "id": "tour-song",
+    "name": "Curug Song",
+    "area": "Kebasen",
+    "address": "Kalisalak, Kebasen",
+    "desc": "Hutan pinus dan jati mengelilingi air terjun ini. Selain berjalan ke curug, pengunjung bisa memilih kolam renang atau mencoba wahana luncur gantung.",
+    "tags": [
+      "Air terjun",
+      "Keluarga",
+      "Kolam renang"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=curug-song",
+    "photo": "tour-song.jpg",
+    "credit": "regional.kompas.com",
+    "photoUrl": "https://regional.kompas.com/read/2023/10/03/194706678/curug-song-di-banyumas-daya-tarik-aktivitas-harga-tiket-dan-jam-buka?page=all",
+    "lat": -7.539137,
+    "lng": 109.238172,
+    "plusCode": "F66Q+87V"
+  },
+  {
+    "id": "tour-cipendok",
+    "name": "Curug Cipendok",
+    "area": "Cilongok",
+    "address": "Karangtengah, Cilongok",
+    "desc": "Air terjun setinggi sekitar 92 meter ini jatuh di antara tebing berhutan. Siapkan pelindung kamera karena percikan air bisa terbawa angin sampai ke area pandang.",
+    "tags": [
+      "Air terjun",
+      "Alam",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=curug-cipendok",
+    "photo": "tour-cipendok.jpg",
+    "credit": "visitjawatengah.jatengprov.go.id",
+    "photoUrl": "https://visitjawatengah.jatengprov.go.id/id/artikel/legenda-curug-cipendok-banyumas",
+    "lat": -7.340837,
+    "lng": 109.128422,
+    "plusCode": "M45H+M97"
+  },
+  {
+    "id": "tour-kumpe",
+    "name": "Telaga Kumpe",
+    "area": "Cilongok",
+    "address": "Dusun III, Gununglurah",
+    "desc": "Sampan membawa pengunjung melintasi telaga kecil di Gununglurah. Kalau ingin tetap di tepi air, coba memancing atau memberi makan ikan di area yang diizinkan.",
+    "tags": [
+      "Alam",
+      "Perahu",
+      "Memancing"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=telaga-kumpe",
+    "photo": "tour-kumpe.jpg",
+    "credit": "idntimes.com",
+    "photoUrl": "https://www.idntimes.com/travel/destination/telaga-kumpe-banyumas-info-lokasi-htm-dan-aktivitas-menariknya-01-mth91-c5lqpv",
+    "lat": -7.350437,
+    "lng": 109.146078,
+    "plusCode": "J4XW+RCG"
+  },
+  {
+    "id": "tour-kaliori",
+    "name": "Gua Maria Kaliori",
+    "area": "Kalibagor",
+    "address": "Dusun V, Kaliori",
+    "desc": "Tujuan ziarah Katolik ini berada di perbukitan Kaliori. Luangkan waktu untuk berjalan dengan tenang dan beri ruang bagi pengunjung yang sedang berdoa.",
+    "tags": [
+      "Religi",
+      "Jalan kaki"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=goa-maria-kaliori",
+    "photo": "tour-kaliori.jpg",
+    "credit": "visitjawatengah.jatengprov.go.id",
+    "photoUrl": "https://visitjawatengah.jatengprov.go.id/id/regency/kabupaten-banyumas/destinasi-wisata/goa-maria-kaliori",
+    "lat": -7.495787,
+    "lng": 109.303641,
+    "plusCode": "G833+MFJ"
+  },
+  {
+    "id": "tour-dream",
+    "name": "Dream Land Water Park",
+    "area": "Ajibarang",
+    "address": "Pancasan, Ajibarang",
+    "desc": "Taman rekreasi air ini memiliki kolam anak dan danau. Keluarga bisa memilih bermain di kolam atau menjelajah danau dengan rumah perahu.",
+    "tags": [
+      "Keluarga",
+      "Kolam renang",
+      "Perahu"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=dreamland",
+    "photo": "tour-dream.jpg",
+    "credit": "radarbanyumas.disway.id",
+    "photoUrl": "https://radarbanyumas.disway.id/lintas-serba-serbi/read/82089/dreamland-water-park-ajibarang-destinasi-wisata-air-di-banyumas-yang-memikat/15",
+    "lat": -7.422063,
+    "lng": 109.075703,
+    "plusCode": "H3HG+57G"
+  },
+  {
+    "id": "tour-ger",
+    "name": "Germanggis",
+    "area": "Cilongok",
+    "address": "Jl. Curug Cipendok, Karangtengah",
+    "desc": "Dari area kemah di jalur menuju Cipendok, pengunjung bisa memandang perbukitan sekitar Karangtengah. Kamu juga bisa datang untuk berfoto tanpa menginap.",
+    "tags": [
+      "Alam",
+      "Camping",
+      "Fotografi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=agro-wisata-germanggis",
+    "photo": "tour-ger.jpg",
+    "credit": "visitcentraljava.com",
+    "photoUrl": "https://visitcentraljava.com/petualangan-terukir-dalam-lensa/banyumas/wisata-banyumas-banyumas/"
+  },
+  {
+    "id": "tour-gomblang",
+    "name": "Curug Gomblang",
+    "area": "Kedungbanteng",
+    "address": "Kalisalak, Kedungbanteng",
+    "desc": "Air terjun dikelilingi hutan tropis yang rimbun. Bawa bekal untuk piknik dan sisihkan waktu untuk menelusuri jalur di sela pepohonan.",
+    "tags": [
+      "Air terjun",
+      "Alam",
+      "Piknik"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=curug-gomblang",
+    "photo": "tour-gomblang.jpg",
+    "credit": "jateng.idntimes.com",
+    "photoUrl": "https://jateng.idntimes.com/travel/destination/wisata-curug-gomblang-masih-asri-dengan-dikelilingi-hutan-damar-c1c2-01-ylzzj-7kfmvl",
+    "lat": -7.323709,
+    "lng": 109.181389,
+    "coordSrc": "https://www.hotelsekitar.com/lokasi/curug_gomblang/-7.3237089/109.1813886"
+  },
+  {
+    "id": "tour-melung",
+    "name": "Pagubugan Melung",
+    "area": "Kedungbanteng",
+    "address": "Desa Melung, Kedungbanteng",
+    "desc": "Kolam di tengah persawahan menghadap teras-teras hijau di kaki Slamet. Selesai berenang, cari tempat teduh di salah satu gubuk di tepi sawah.",
+    "tags": [
+      "Kolam renang",
+      "Alam",
+      "Keluarga"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=pagubugan-melung",
+    "photo": "tour-melung.jpg",
+    "credit": "desawisatabanyumas.com",
+    "photoUrl": "https://desawisatabanyumas.com/desa-wisata/desa-wisata-melung",
+    "lat": -7.333587,
+    "lng": 109.207422,
+    "plusCode": "M684+HX7"
+  },
+  {
+    "id": "tour-batur",
+    "name": "Kebun Buah Batur Agung",
+    "area": "Kedungbanteng",
+    "address": "Dusun II, Baseh",
+    "desc": "Saat panen, pengunjung bisa memetik buah langsung dari pohonnya. Di luar musim buah, tersedia kolam renang dan area kemah di kawasan kebun.",
+    "tags": [
+      "Edukasi",
+      "Kolam renang",
+      "Camping"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=kebun-buah-batur-agung",
+    "photo": "tour-batur.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=kebun-buah-batur-agung",
+    "lat": -7.33656,
+    "lng": 109.183186,
+    "coordSrc": "https://www.hotelsekitar.com/lokasi/wisata_batur_agung_semaya/-7.3365598/109.183186"
+  },
+  {
+    "id": "tour-kalibacin",
+    "name": "Tirta Husada Kalibacin",
+    "area": "Rawalo",
+    "address": "Tambaknegara, Rawalo",
+    "desc": "Pemandian ini dibuka untuk umum sejak 1872. Perhatikan prasasti beraksara Jawa di bangunan lama sebelum menuju bagian kolam.",
+    "tags": [
+      "Sejarah",
+      "Kolam renang",
+      "Keluarga"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=tirta-husada-kalibacin",
+    "photo": "tour-kalibacin.jpg",
+    "credit": "visitjawatengah.jatengprov.go.id",
+    "photoUrl": "https://visitjawatengah.jatengprov.go.id/id/regency/kabupaten-banyumas/destinasi-wisata/tirta-husada-kalibacin",
+    "lat": -7.523012,
+    "lng": 109.197109,
+    "plusCode": "F5GW+QRX"
+  },
+  {
+    "id": "tour-heritage",
+    "name": "Banyumas Heritage City Garden",
+    "area": "Banyumas",
+    "address": "Sudagaran, Banyumas",
+    "desc": "Mulai jelajah Kota Lama Banyumas dari taman yang pernah menjadi lokasi Festival Banjoemas Kota Lama. Museum Wayang Sendang Mas juga berada di Desa Sudagaran.",
+    "tags": [
+      "Taman",
+      "Sejarah",
+      "Budaya"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/event/detail?o=festival-banjoemas-kota-lama",
+    "photo": "tour-heritage.jpg",
+    "credit": "radarbanyumas.disway.id",
+    "photoUrl": "https://radarbanyumas.disway.id/banyumas/read/70696/lampu-hias-kota-lama-banyumas-berbentuk-pewayangan-dan-batik-banyumas",
+    "lat": -7.513887,
+    "lng": 109.293859,
+    "plusCode": "F7PV+CGX"
+  },
+  {
+    "id": "tour-gamelan",
+    "name": "Oemah Gamelan",
+    "area": "Banyumas",
+    "address": "Pekunden Tengah, Pekunden",
+    "desc": "Pusat kegiatan seni di Pekunden ini mengenalkan irama gamelan Banyumasan. Hubungi pengelola desa untuk menanyakan jadwal latihan atau lokakarya bagi pengunjung.",
+    "tags": [
+      "Budaya",
+      "Musik",
+      "Edukasi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=oemah-gamelan",
+    "photo": "tour-gamelan.jpg",
+    "credit": "radarbanyumas.disway.id",
+    "photoUrl": "https://radarbanyumas.disway.id/banyumas/read/18231/dari-eropa-ke-banyumas-bule-italia-belajar-calung-di-desa-pekunden"
+  }
+]

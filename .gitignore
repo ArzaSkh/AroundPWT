@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+/dist/
+/outputs/
+/public/guide.js
+/app/guide.css
+/check.jpg
+/desktop.jpg
+/mobile.jpg

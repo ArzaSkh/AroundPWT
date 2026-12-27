@@ -1,0 +1,898 @@
+[
+  {
+    "id": "cafe-starbucks-overste-isdiman",
+    "price": "Rp50.000–Rp75.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/starbucks-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.42042,
+    "lng": 109.24459,
+    "coordSrc": "https://eatout.id/tempat/starbucks-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-praketa",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/praketa-unsoed-hr-bunyamin",
+    "lat": -7.40359,
+    "lng": 109.24483,
+    "coordSrc": "https://eatout.id/tempat/praketa-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-taman-coffee",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/taman-coffee-unsoed-hr-bunyamin",
+    "lat": -7.40651,
+    "lng": 109.24904,
+    "coordSrc": "https://eatout.id/tempat/taman-coffee-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-warkop-sriwedari",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/warkop-sriwedari-unsoed-hr-bunyamin",
+    "lat": -7.40958,
+    "lng": 109.24655,
+    "coordSrc": "https://eatout.id/tempat/warkop-sriwedari-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-at-cafe-campus",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/at-cafe-campus-unsoed-hr-bunyamin",
+    "lat": -7.40565,
+    "lng": 109.24528,
+    "coordSrc": "https://eatout.id/tempat/at-cafe-campus-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-koffie-time",
+    "price": "Rp45.000–Rp120.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/koffie-time-unsoed-hr-bunyamin",
+    "lat": -7.40736,
+    "lng": 109.24532,
+    "coordSrc": "https://eatout.id/tempat/koffie-time-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-unsoed-campus-cafe",
+    "price": "≤ Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/unsoed-campus-cafe-unsoed-hr-bunyamin",
+    "lat": -7.40282,
+    "lng": 109.24563,
+    "coordSrc": "https://eatout.id/tempat/unsoed-campus-cafe-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-teaming-x-auntie",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/teaming-x-auntie-unsoed-hr-bunyamin",
+    "lat": -7.40633,
+    "lng": 109.24956,
+    "coordSrc": "https://eatout.id/tempat/teaming-x-auntie-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-pitstop-coffee-shop",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/pitstop-coffee-shop-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-belikopi-bunyamin",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/belikopi-unsoed-hr-bunyamin",
+    "lat": -7.40746,
+    "lng": 109.24534,
+    "coordSrc": "https://eatout.id/tempat/belikopi-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-singgah-coffee-book",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/singgah-coffee-book-unsoed-hr-bunyamin",
+    "lat": -7.39984,
+    "lng": 109.24115,
+    "coordSrc": "https://eatout.id/tempat/singgah-coffee-book-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-warkop-sumringah",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/warkop-sumringah-unsoed-hr-bunyamin",
+    "lat": -7.40497,
+    "lng": 109.24505,
+    "coordSrc": "https://eatout.id/tempat/warkop-sumringah-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-radio-dalam-kopi",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/radio-dalam-kopi-unsoed-hr-bunyamin",
+    "lat": -7.40835,
+    "lng": 109.24537,
+    "coordSrc": "https://eatout.id/tempat/radio-dalam-kopi-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-soedirman-adventure-coffee",
+    "price": "Rp45.000–Rp120.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/soedirman-adventure-coffee-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-warak-koffie",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/warak-koffie-unsoed-hr-bunyamin",
+    "lat": -7.39839,
+    "lng": 109.24568,
+    "coordSrc": "https://eatout.id/tempat/warak-koffie-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-kopi-arasta-wisata-niaga",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kopi-arasta-hotel-wisata-niaga-purwokerto-kota-gorsatria",
+    "lat": -7.42531,
+    "lng": 109.23678,
+    "coordSrc": "https://eatout.id/tempat/kopi-arasta-hotel-wisata-niaga-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kedai-semoga-bahagia",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kedai-semoga-bahagia-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-elskoffie",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/elskoffie-purwokerto-kota-gorsatria",
+    "lat": -7.4174,
+    "lng": 109.25195,
+    "coordSrc": "https://eatout.id/tempat/elskoffie-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-society-coffee-house",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/society-coffee-house-purwokerto-kota-gorsatria",
+    "lat": -7.4177,
+    "lng": 109.25218,
+    "coordSrc": "https://eatout.id/tempat/society-coffee-house-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-milos-coffee",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/milos-coffee-purwokerto-kota-gorsatria",
+    "lat": -7.42194,
+    "lng": 109.24395,
+    "coordSrc": "https://eatout.id/tempat/milos-coffee-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-omahe-kopi-kuno",
+    "price": "Rp50.000–Rp75.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/omahe-kopi-kuno-purwokerto-kota-gorsatria",
+    "lat": -7.42009,
+    "lng": 109.24421,
+    "coordSrc": "https://eatout.id/tempat/omahe-kopi-kuno-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-teras-coffee-eatery",
+    "lat": -7.41733,
+    "lng": 109.24949,
+    "coordSrc": "https://eatout.id/tempat/teras-coffee-eatery-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-cold-n-brew-purwokerto",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/cold-n-brew-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.42734,
+    "lng": 109.23741,
+    "coordSrc": "https://eatout.id/tempat/cold-n-brew-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-ruang-temu",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/ruang-temu-purwokerto-kota-gorsatria",
+    "lat": -7.4142,
+    "lng": 109.23081,
+    "coordSrc": "https://eatout.id/tempat/ruang-temu-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kopi-kenangan-ruko-suharso",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kopi-kenangan-ruko-suharso-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.41768,
+    "lng": 109.25181,
+    "coordSrc": "https://eatout.id/tempat/kopi-kenangan-ruko-suharso-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kopi-leci",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kopi-leci-purwokerto-kota-gorsatria",
+    "lat": -7.42552,
+    "lng": 109.25108,
+    "coordSrc": "https://eatout.id/tempat/kopi-leci-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-alas-house",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/alas-house-purwokerto-kota-gorsatria",
+    "lat": -7.4207,
+    "lng": 109.25128,
+    "coordSrc": "https://eatout.id/tempat/alas-house-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-sahabat-kedai-kopi",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/sahabat-kedai-kopi-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-mimosa-coffee-kitchen-dessert",
+    "lat": -7.4159,
+    "lng": 109.2401,
+    "coordSrc": "https://eatout.id/tempat/mimosa-coffee-kitchen-dessert-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-lataran-purwokerto",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/lataran-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.41677,
+    "lng": 109.25398,
+    "coordSrc": "https://eatout.id/tempat/lataran-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-personaa-kopi",
+    "lat": -7.42692,
+    "lng": 109.24378,
+    "coordSrc": "https://eatout.id/en/tempat/personaa-kopi-purwokerto-1-purwokerto-kota-gorsatria",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/en/tempat/personaa-kopi-purwokerto-1-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-et-al-coffee",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/et-al-coffee-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.43335,
+    "lng": 109.24861,
+    "coordSrc": "https://eatout.id/tempat/et-al-coffee-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-joy-coffee-eatery",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/joy-coffee-eatery-roastery-coffee-purwokerto-kota-gorsatria",
+    "lat": -7.42897,
+    "lng": 109.25393,
+    "coordSrc": "https://eatout.id/tempat/joy-coffee-eatery-roastery-coffee-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-arasta-alpha",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/arasta-alpha-overste-isdiman-purwokerto-kota-gorsatria",
+    "lat": -7.41993,
+    "lng": 109.24447,
+    "coordSrc": "https://eatout.id/tempat/arasta-alpha-overste-isdiman-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kaktus-cafe-resto",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kaktus-cafe-resto-purwokerto-kota-gorsatria",
+    "lat": -7.45174,
+    "lng": 109.24185,
+    "coordSrc": "https://eatout.id/tempat/kaktus-cafe-resto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-social-house",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/social-house-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-duanja-coffee-spaces",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/duanja-coffee-spaces-purwokerto-kota-gorsatria",
+    "lat": -7.42206,
+    "lng": 109.23009,
+    "coordSrc": "https://eatout.id/tempat/duanja-coffee-spaces-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-coffee-brake",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/coffee-brake-purwokerto-kota-gorsatria",
+    "lat": -7.41587,
+    "lng": 109.25424,
+    "coordSrc": "https://eatout.id/tempat/coffee-brake-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-punks-house",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/punks-house-purwokerto-kota-gorsatria",
+    "lat": -7.41794,
+    "lng": 109.22997,
+    "coordSrc": "https://eatout.id/tempat/punks-house-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-goki-cafe",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/goki-cafe-purwokerto-kota-gorsatria",
+    "lat": -7.42447,
+    "lng": 109.22187,
+    "coordSrc": "https://eatout.id/tempat/goki-cafe-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-lungguh-coffee-eatery",
+    "price": "Rp50.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/lungguh-coffee-eatery-purwokerto-kota-gorsatria",
+    "lat": -7.42151,
+    "lng": 109.22634,
+    "coordSrc": "https://eatout.id/tempat/lungguh-coffee-eatery-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-sky-7-cafe",
+    "price": "Rp50.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/sky-7-cafe-purwokerto-kota-gorsatria",
+    "lat": -7.42509,
+    "lng": 109.22194,
+    "coordSrc": "https://eatout.id/tempat/sky-7-cafe-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-soedoet-kaupi",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/soedoet-kaupi-purwokerto-kota-gorsatria",
+    "lat": -7.41912,
+    "lng": 109.2268,
+    "coordSrc": "https://eatout.id/tempat/soedoet-kaupi-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kedai-budiman",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kedai-budiman-purwokerto-kota-gorsatria",
+    "lat": -7.41973,
+    "lng": 109.22888,
+    "coordSrc": "https://eatout.id/tempat/kedai-budiman-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-w-up-cafe",
+    "price": "Rp50.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/w-up-cafe-food-coffee-purwokerto-kota-gorsatria",
+    "lat": -7.42466,
+    "lng": 109.22185,
+    "coordSrc": "https://eatout.id/tempat/w-up-cafe-food-coffee-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kioskopi-pasar-pon",
+    "price": "Rp45.000–Rp120.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kioskopi-pasar-pon-purwokerto-kota-gorsatria",
+    "lat": -7.4234,
+    "lng": 109.22096,
+    "coordSrc": "https://eatout.id/tempat/kioskopi-pasar-pon-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kopi-pemuda",
+    "price": "≤ Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kopi-pemuda-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.41888,
+    "lng": 109.22353,
+    "coordSrc": "https://eatout.id/tempat/kopi-pemuda-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-komunikasih-coffee-resto",
+    "price": "Rp50.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/komunikasih-coffee-resto-purwokerto-kota-gorsatria",
+    "lat": -7.42591,
+    "lng": 109.22297,
+    "coordSrc": "https://eatout.id/tempat/komunikasih-coffee-resto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-teorema-coffee",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/teorema-coffee-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.41684,
+    "lng": 109.23038,
+    "coordSrc": "https://eatout.id/tempat/teorema-coffee-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "cafe-kanna-coffee-eatery",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kanna-coffee-eatery-baturraden",
+    "lat": -7.31856,
+    "lng": 109.22817,
+    "coordSrc": "https://eatout.id/tempat/kanna-coffee-eatery-baturraden"
+  },
+  {
+    "id": "cafe-ebony-cafe",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/ebony-cafe-baturraden",
+    "lat": -7.3371,
+    "lng": 109.23025,
+    "coordSrc": "https://eatout.id/tempat/ebony-cafe-baturraden"
+  },
+  {
+    "id": "cafe-caub-gazebo-baturraden",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/caub-gazebo-baturraden-baturraden"
+  },
+  {
+    "id": "cafe-massapi",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/massapi-baturraden",
+    "lat": -7.31291,
+    "lng": 109.23438,
+    "coordSrc": "https://eatout.id/tempat/massapi-baturraden"
+  },
+  {
+    "id": "cafe-lembah-patih",
+    "price": "Rp25.000–Rp100.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/lembah-patih-baturraden",
+    "lat": -7.31887,
+    "lng": 109.24082,
+    "coordSrc": "https://eatout.id/tempat/lembah-patih-baturraden"
+  },
+  {
+    "id": "cafe-starview-cafe-resto",
+    "price": "Rp25.000–Rp75.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/starview-cafe-resto-baturraden",
+    "lat": -7.32496,
+    "lng": 109.23325,
+    "coordSrc": "https://eatout.id/tempat/starview-cafe-resto-baturraden"
+  },
+  {
+    "id": "cafe-polaris-coffee-resto",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/polaris-coffee-resto-baturraden",
+    "lat": -7.35801,
+    "lng": 109.23935,
+    "coordSrc": "https://eatout.id/tempat/polaris-coffee-resto-baturraden"
+  },
+  {
+    "id": "cafe-silver-roof-cafe",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/silver-roof-cafe-baturraden",
+    "lat": -7.31457,
+    "lng": 109.23856,
+    "coordSrc": "https://eatout.id/tempat/silver-roof-cafe-baturraden"
+  },
+  {
+    "id": "cafe-kopi-alas-kalipagu",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kopi-alas-kalipagu-baturraden",
+    "lat": -7.32024,
+    "lng": 109.21541,
+    "coordSrc": "https://eatout.id/tempat/kopi-alas-kalipagu-baturraden"
+  },
+  {
+    "id": "cafe-new-kalarasa-resto-coffee",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kalarasa-cafe-and-resto-baturraden",
+    "lat": -7.33643,
+    "lng": 109.24054,
+    "coordSrc": "https://eatout.id/tempat/kalarasa-cafe-and-resto-baturraden"
+  },
+  {
+    "id": "cafe-letter-house-cafe",
+    "price": "Rp50.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/letter-house-cafe-sokaraja-purwokerto-kota-gorsatria",
+    "lat": -7.44367,
+    "lng": 109.31207,
+    "coordSrc": "https://eatout.id/tempat/letter-house-cafe-sokaraja-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-kaliandra-baturraden",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/kaliandra-baturaden-baturraden",
+    "lat": -7.34549,
+    "lng": 109.22606,
+    "coordSrc": "https://eatout.id/tempat/kaliandra-baturaden-baturraden"
+  },
+  {
+    "id": "food-mampir-pawon",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/mampir-pawon-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.42094,
+    "lng": 109.25119,
+    "coordSrc": "https://eatout.id/tempat/mampir-pawon-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-lodeh-iwak-kali",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/lodeh-iwak-kali-purwokerto-kota-gorsatria",
+    "lat": -7.43078,
+    "lng": 109.24278,
+    "coordSrc": "https://eatout.id/tempat/lodeh-iwak-kali-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-gubug-makan-mang-engking",
+    "price": "Rp50.000–Rp125.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/gubug-makan-mang-engking-purwokerto-unsoed-hr-bunyamin",
+    "lat": -7.39809,
+    "lng": 109.24628,
+    "coordSrc": "https://eatout.id/tempat/gubug-makan-mang-engking-purwokerto-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "food-djago-jowo",
+    "price": "Rp25.000–Rp75.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/djago-jowo-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.41916,
+    "lng": 109.2515,
+    "coordSrc": "https://eatout.id/tempat/djago-jowo-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-warung-putri-gunung",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/warung-makan-putri-gunung-baturraden-baturraden",
+    "lat": -7.32996,
+    "lng": 109.23447,
+    "coordSrc": "https://eatout.id/tempat/warung-makan-putri-gunung-baturraden-baturraden"
+  },
+  {
+    "id": "food-d-garden-hall-resto",
+    "price": "Rp25.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/d-garden-hall-resto-purwokerto-unsoed-hr-bunyamin",
+    "lat": -7.41559,
+    "lng": 109.2543,
+    "coordSrc": "https://eatout.id/tempat/d-garden-hall-resto-purwokerto-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "food-joglo-indah",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/joglo-indah-unsoed-hr-bunyamin",
+    "lat": -7.40776,
+    "lng": 109.23263,
+    "coordSrc": "https://eatout.id/tempat/joglo-indah-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "food-ambalika-restaurant",
+    "price": "Rp125.000–Rp150.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/ambalika-restaurant-purwokerto-kota-gorsatria",
+    "lat": -7.4153,
+    "lng": 109.23857,
+    "coordSrc": "https://eatout.id/tempat/ambalika-restaurant-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-mie-gacoan-purwokerto",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/mie-gacoan-purwokerto-unsoed-hr-bunyamin",
+    "lat": -7.41414,
+    "lng": 109.25393,
+    "coordSrc": "https://eatout.id/tempat/mie-gacoan-purwokerto-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "food-sbc-spesial-cah-kangkung",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/sbc-spesial-cah-kangkung-purwokerto-unsoed-hr-bunyamin",
+    "lat": -7.41209,
+    "lng": 109.25392,
+    "coordSrc": "https://eatout.id/tempat/sbc-spesial-cah-kangkung-purwokerto-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "food-spesial-soto-boyolali-hj-hesti",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/spesial-soto-boyolali-ssb-hj-hesti-widodo-purwokerto-purwokerto-kota-gorsatria",
+    "lat": -7.41723,
+    "lng": 109.24799,
+    "coordSrc": "https://eatout.id/tempat/spesial-soto-boyolali-ssb-hj-hesti-widodo-purwokerto-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-angkringan-bae",
+    "price": "≤ Rp25.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/angkringan-bae-purwokerto-kota-gorsatria",
+    "lat": -7.41612,
+    "lng": 109.25423,
+    "coordSrc": "https://eatout.id/tempat/angkringan-bae-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "food-pringsewu-baturraden",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/pringsewu-baturraden-baturraden",
+    "lat": -7.31807,
+    "lng": 109.22849,
+    "coordSrc": "https://eatout.id/tempat/pringsewu-baturraden-baturraden"
+  },
+  {
+    "id": "food-gor-foodfest",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/gor-foodfest-purwokerto-kota-gorsatria",
+    "lat": -7.41739,
+    "lng": 109.25339,
+    "coordSrc": "https://eatout.id/tempat/gor-foodfest-purwokerto-kota-gorsatria"
+  },
+  {
+    "id": "hotel-aston-purwokerto-hotel-conference-center",
+    "price": "Mulai Rp721.138/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-luminor-hotel-purwokerto",
+    "price": "Mulai Rp513.602/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-dominic-hotel",
+    "price": "Mulai Rp303.938/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-hotel-wisata-niaga",
+    "price": "Mulai Rp336.776/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-cor-hotel-purwokerto",
+    "price": "Mulai Rp302.228/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-elsotel-purwokerto",
+    "price": "Mulai Rp470.995/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-amoris-hotel",
+    "price": "Mulai Rp282.761/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-hotel-surya-yudha",
+    "price": "Mulai Rp297.171/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-meotel-purwokerto",
+    "price": "Mulai Rp342.620/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-braga-hotel",
+    "price": "Mulai Rp236.359/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-halona-guest-house",
+    "price": "Mulai Rp185.871/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925",
+    "lat": -7.42552,
+    "lng": 109.23289,
+    "coordSrc": "https://id.geoview.info/halona_guest_house_jendral_sudirman%2C20850912317w"
+  },
+  {
+    "id": "hotel-the-lenny-inn",
+    "price": "Mulai Rp173.942/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925",
+    "lat": -7.418103,
+    "lng": 109.243805,
+    "coordSrc": "https://www.hotelsekitar.com/hotel/18965830"
+  },
+  {
+    "id": "hotel-fixon-capsule-hotel",
+    "price": "Mulai Rp87.705/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-hotel-wijaya",
+    "price": "Mulai Rp112.120/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925"
+  },
+  {
+    "id": "hotel-java-heritage-hotel",
+    "price": "Mulai Rp743.206/malam",
+    "priceSrc": "https://id.trip.com/hotels/star4/city/id/purwokerto.html"
+  },
+  {
+    "id": "hotel-bobocabin-baturraden",
+    "price": "Mulai Rp517.000/malam",
+    "priceSrc": "https://www.tiket.com/id-id/homes/indonesia/bobocabin-baturraden-purwokerto-609001693966228709"
+  },
+  {
+    "id": "hotel-grand-karlita-hotel",
+    "price": "Mulai Rp404.672/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-110001540914706925",
+    "lat": -7.4372756,
+    "lng": 109.2440199,
+    "coordSrc": "https://grandkarlitahotel.com/contact-us/"
+  },
+  {
+    "id": "hotel-queen-garden-hotel",
+    "price": "Mulai Rp525.787/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/baturaden-108001534490371471",
+    "lat": -7.312466,
+    "lng": 109.23819,
+    "coordSrc": "https://www.hotelsekitar.com/hotel/406837"
+  },
+  {
+    "id": "hotel-hotel-puri-wisata",
+    "price": "Mulai Rp360.217/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/baturaden-108001534490371471"
+  },
+  {
+    "id": "hotel-green-valley-resort",
+    "lat": -7.3375,
+    "lng": 109.23081,
+    "coordSrc": "https://indonesia.worldplaces.me/id/hotel-resorts-in-purwokerto/42816671-green-valley-resort-baturaden.html"
+  },
+  {
+    "id": "hotel-hotel-besar",
+    "lat": -7.4279634,
+    "lng": 109.2471614,
+    "coordSrc": "https://opengovca.com/place/ChIJf-0ezJpeZS4R1qyrsWqyz8o",
+    "price": "Mulai Rp199.836/malam • Standard",
+    "priceSrc": "https://www.traveloka.com/id-id/hotel/indonesia/area/south-purwokerto-106684?viewType=list"
+  },
+  {
+    "id": "hotel-atrium-resort-hotel",
+    "lat": -7.4521482,
+    "lng": 109.2816258,
+    "coordSrc": "https://opengovca.com/place/ChIJxZ__TZteZS4RkI1HfpurVwM"
+  },
+  {
+    "id": "hotel-nirwana-resort-baturraden",
+    "lat": -7.31651,
+    "lng": 109.23124,
+    "coordSrc": "https://mapcarta.com/N2071475217"
+  },
+  {
+    "id": "hotel-natura-rumah-singgah",
+    "lat": -7.42558,
+    "lng": 109.2662,
+    "coordSrc": "https://www.gujjutours.com/en/hotels/purwokerto-221552/natura-rumah-singgah-guest-house-580048"
+  },
+  {
+    "id": "hotel-hotel-rosalia",
+    "lat": -7.315391,
+    "lng": 109.229385,
+    "coordSrc": "https://www.hotelsekitar.com/hotel/15347658",
+    "price": "Mulai Rp364.793/malam",
+    "priceSrc": "https://id.trip.com/hotels/purwokerto-hotel-detail-28150746/rosalia-hotel-baturaden/"
+  },
+  {
+    "id": "food-lombok-idjo",
+    "lat": -7.41813,
+    "lng": 109.24944,
+    "coordSrc": "https://indonesia.worldplaces.me/view-place/51768364-lombok-idjo-purwokerto-jalan-gelora-indah-ii-no-7.html"
+  },
+  {
+    "id": "food-iga-sapi-merdeka",
+    "lat": -7.41734,
+    "lng": 109.25175,
+    "coordSrc": "https://ingatrasa.com/tempat/2842-iga-sapi-merdeka",
+    "price": "Rp50.000–Rp75.000 per orang",
+    "priceSrc": "https://ingatrasa.com/tempat/2842-iga-sapi-merdeka"
+  },
+  {
+    "id": "food-red-chili-restaurant",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://eatout.id/tempat/red-chili-restaurant-unsoed-hr-bunyamin",
+    "lat": -7.38377,
+    "lng": 109.24187,
+    "coordSrc": "https://eatout.id/tempat/red-chili-restaurant-unsoed-hr-bunyamin"
+  },
+  {
+    "id": "cafe-milestones-coffee-house-casual-dining",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://restaurantguru.com/amp/Milestones-Coffee-House-Purwokerto"
+  },
+  {
+    "id": "cafe-fore-coffee-sudirman",
+    "price": "Rp25.000–Rp50.000 per orang",
+    "priceSrc": "https://restaurantguru.com/amp/Fore-Coffee-Palma-Sudirman-Purwokerto-Purwokerto"
+  },
+  {
+    "id": "cafe-quattro-caf",
+    "price": "Rp25.000–Rp125.000 per orang",
+    "priceSrc": "https://purwokertohitz.com/cafe-di-purwokerto-hits/"
+  },
+  {
+    "id": "cafe-nama-coffee-eatery",
+    "price": "Rp21.000–Rp38.000 • kopi pesan antar",
+    "priceSrc": "https://menukuliner.net/menu/638063/nama-coffee-eatery-purwokerto"
+  },
+  {
+    "id": "cafe-kopi-roti-d-warko",
+    "price": "Rp17.600 • es blend pesan antar",
+    "priceSrc": "https://menukuliner.net/menu/832053/kopi-roti-dwarko-purwokerto-timur"
+  },
+  {
+    "id": "tour-kemambang",
+    "price": "Rp3.000 per orang",
+    "priceSrc": "https://serayunews.com/5-destinasi-wisata-ramah-anak-di-purwokerto-pilihan-seru-dan-edukatif-dengan-tiket-murah"
+  },
+  {
+    "id": "tour-village",
+    "price": "Rp25.000 per orang",
+    "priceSrc": "https://travelspromo.com/htm-wisata/the-village-baturraden-purwokerto/"
+  },
+  {
+    "id": "tour-small",
+    "price": "Rp20.000 per orang",
+    "priceSrc": "https://travelspromo.com/htm-wisata/small-world-baturaden-purwokerto/"
+  },
+  {
+    "id": "tour-bayan",
+    "price": "Rp15.000 per orang",
+    "priceSrc": "https://travelspromo.com/htm-wisata/curug-bayan-banyumas/"
+  },
+  {
+    "id": "tour-pitu",
+    "price": "Rp15.000 • di luar akses kawasan",
+    "priceSrc": "https://www.kemenparekraf-wisatabaturaden.org/destinations/pancuran-pitu.html"
+  },
+  {
+    "id": "tour-andhang",
+    "price": "Rp2.500 anak • Rp5.000 dewasa",
+    "priceSrc": "https://serayunews.com/5-destinasi-wisata-ramah-anak-di-purwokerto-pilihan-seru-dan-edukatif-dengan-tiket-murah"
+  },
+  {
+    "id": "tour-kebun",
+    "price": "Rp20.000 hari biasa • Rp25.000 akhir pekan",
+    "priceSrc": "https://travelspromo.com/htm-wisata/kebun-raya-baturraden/"
+  },
+  {
+    "id": "tour-forest",
+    "price": "Rp10.000–Rp15.000 per orang",
+    "priceSrc": "https://travelspromo.com/htm-wisata/the-forest-island-purwokerto/"
+  },
+  {
+    "id": "tour-telu",
+    "price": "Rp7.000 per orang",
+    "priceSrc": "https://rri.co.id/purwokerto/wisata/2911008/destinasi-wisata-alam-curug-telu-tawarkan-beragam-keindahan"
+  },
+  {
+    "id": "tour-song",
+    "price": "Rp13.000 • parkir terpisah",
+    "priceSrc": "https://rri.co.id/wisata/2497600/curug-song-wisata-alam-favorit-masyarakat-di-banyumas"
+  },
+  {
+    "id": "tour-cipendok",
+    "price": "Mulai Rp10.000 per orang",
+    "priceSrc": "https://satusatu.com/inspiration/id/curug-cipendok/"
+  },
+  {
+    "id": "tour-kumpe",
+    "price": "Rp7.500 hari biasa • Rp10.000 hari libur",
+    "priceSrc": "https://www.perhutani.co.id/tersembunyi-di-hutan-gunung-slamet-indahnya-telaga-kumpe-jarang-yang-tahu/"
+  },
+  {
+    "id": "tour-gomblang",
+    "price": "Rp10.000 per orang",
+    "priceSrc": "https://travelspromo.com/htm-wisata/curug-gomblang-banyumas/"
+  },
+  {
+    "id": "tour-melung",
+    "price": "Rp10.000 per orang",
+    "priceSrc": "https://visitjawatengah.jatengprov.go.id/id/destinasi-wisata/melung-kedungbanteng-banyumas"
+  },
+  {
+    "id": "jenggala",
+    "price": "Rp15.000 per orang",
+    "priceSrc": "https://mercusuarnews.co/jateng/banyumas-raya/banyumas/syahdu-dan-asri-curug-jenggala-baturraden-jadi-pilihan-favorit-wisata-healing-di-banyumas/"
+  },
+  {
+    "id": "loka",
+    "price": "Reguler Rp20.000 hari biasa • Rp25.000 hari libur",
+    "priceSrc": "https://www.obnews.co/Index/flowNewsDetail/id/19149170.html"
+  },
+  {
+    "id": "food-es-duren-kombinasi",
+    "lat": -7.417463,
+    "lng": 109.249672,
+    "coordSrc": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=es-duren-kombinasi-purwokerto"
+  },
+  {
+    "id": "food-sop-dan-sate-kambing-sudi-mampir",
+    "lat": -7.418812,
+    "lng": 109.244359,
+    "coordSrc": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=kedai-sop-dan-sate-kambing-sudi-mampir"
+  },
+  {
+    "id": "food-madhang-maning-park",
+    "lat": -7.431188,
+    "lng": 109.232438,
+    "coordSrc": "https://www.google.com/maps/search/?api=1&query=Madhang%20Maning%20Park%2C%20Purwokerto&query_place_id=ChIJ6Qo-nVVfZS4RFRgbCVA4HVo"
+  },
+  {
+    "id": "food-se-i-sapi-kana",
+    "lat": -7.417787,
+    "lng": 109.253422,
+    "coordSrc": "https://www.google.com/maps/search/?api=1&query=Se%27i%20Sapi%20Kana%2C%20Purwokerto&query_place_id=ChIJT24qYJNeZS4RdxdFBwSP6gA"
+  },
+  {
+    "id": "hotel-grand-kanaya-baturraden",
+    "price": "Mulai Rp348.075/malam • Deluxe Twin",
+    "priceSrc": "https://www.traveloka.com/id-id/hotel/indonesia/area/purwokerto-107858/cheap-hotels-in-purwokerto/5"
+  },
+  {
+    "id": "hotel-hotel-asri-baru",
+    "price": "Mulai Rp348.541/kamar/malam",
+    "priceSrc": "https://www.tiket.com/id-id/hotel/indonesia/area/purwokerto-timur-108001534490353271/page-2"
+  },
+  {
+    "id": "tour-dream",
+    "price": "Rp20.000 Senin–Jumat • Rp30.000 Sabtu–Minggu",
+    "priceSrc": "https://renangloka.com/pool/dream-land-water-park/"
+  },
+  {
+    "id": "tour-ger",
+    "price": "Rp10.000 per orang",
+    "priceSrc": "https://www.jogjasuper.co.id/purwokerto/wisata/agro-wisata-germanggis/"
+  }
+]

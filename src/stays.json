@@ -1,0 +1,727 @@
+[
+  {
+    "id": "hotel-java-heritage-hotel",
+    "name": "Java Heritage Hotel",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Angka No. 71, Sokanegara, Purwokerto Timur",
+    "desc": "Kamar Aquatic menghadap ke kolam. Untuk akses langsung dari kamar, cek tipe Junior Pool atau Executive Pool.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=java-heritage-hotel-purwokerto",
+    "booking": "https://javaheritagehotel.com/",
+    "photo": "vp-h2.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=java-heritage-hotel-purwokerto"
+  },
+  {
+    "id": "hotel-bobocabin-baturraden",
+    "name": "Bobocabin Baturraden",
+    "area": "Baturraden",
+    "address": "Jl. Pancuran 7, Dusun III Berubahan, Kemutug Lor, Baturraden",
+    "desc": "Kabin di jalur Pancuran 7 dengan ranjang king dan jendela pintar yang bisa diatur dari dalam.",
+    "tags": [
+      "Glamping",
+      "Kabin"
+    ],
+    "src": "https://bobobox.com/bobocabin/jawa-tengah/bobocabin-baturraden-1026/",
+    "booking": "https://bobobox.com/bobocabin/jawa-tengah/bobocabin-baturraden-1026/",
+    "photo": "vp-h38.jpg",
+    "credit": "bobobox.com",
+    "photoUrl": "https://bobobox.com/blog/id/aktivitas-di-baturraden/"
+  },
+  {
+    "id": "hotel-luminor-hotel-purwokerto",
+    "name": "Luminor Hotel Purwokerto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Soedirman No. 324, Purwokerto Timur",
+    "desc": "Kolam Infinity Sky Pool ada di lantai tiga, di atas deretan pertokoan Jalan Jenderal Soedirman.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=luminor-hotel",
+    "photo": "vp-h23.jpg",
+    "credit": "waringinhospitality.com",
+    "photoUrl": "https://www.waringinhospitality.com/id/hotel/luminor-hotel-purwokerto"
+  },
+  {
+    "id": "hotel-green-valley-resort",
+    "name": "Green Valley Resort",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden, Dusun III, Karangtengah, Baturraden",
+    "desc": "Kamar Deluxe menghadap kolam, sedangkan tipe Executive menyuguhkan pemandangan lembah. Ada kolam tersendiri untuk anak.",
+    "tags": [
+      "Resort",
+      "Keluarga",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=green-valley",
+    "photo": "vp-h11.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=green-valley"
+  },
+  {
+    "id": "hotel-aston-purwokerto-hotel-conference-center",
+    "name": "Aston Purwokerto Hotel & Conference Center",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Overste Isdiman No. 33, Bancarkembar, Purwokerto Utara",
+    "desc": "Pilihan kamar di kawasan Glempang mencakup Deluxe sampai Presidential Suite. Tersedia kamar bebas rokok.",
+    "tags": [
+      "Hotel",
+      "Bebas rokok",
+      "Kolam renang",
+      "Parkir",
+      "Restoran"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=aston-imperium-purwokerto",
+    "photo": "vp-newh4.jpg",
+    "credit": "id.hotels.com",
+    "photoUrl": "https://id.hotels.com/ho402502/aston-imperium-purwokerto-hotel-convention-center-purwokerto-indonesia/"
+  },
+  {
+    "id": "hotel-elsotel-purwokerto",
+    "name": "ELSOTEL Purwokerto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Soeharso No. 43, Purwokerto Timur",
+    "desc": "Restoran Asarasa menyajikan sarapan pukul 06.00–10.00. Kalau datang lebih awal, tanyakan ketersediaan kamar ke resepsionis.",
+    "tags": [
+      "Hotel",
+      "Sarapan",
+      "Restoran"
+    ],
+    "src": "https://elsotel.id/kontak-kami/",
+    "booking": "https://elsotel.id/",
+    "photo": "vp-h40.jpg",
+    "credit": "elsotel.id",
+    "photoUrl": "https://elsotel.id/about-us/?lang=en"
+  },
+  {
+    "id": "hotel-grand-kanaya-baturraden",
+    "name": "Grand Kanaya Baturraden",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden Barat No. 163, Baturraden",
+    "desc": "Pilihan untuk perjalanan keluarga di jalur barat Baturraden. Ada fasilitas berenang dan ruang untuk pertemuan rombongan.",
+    "tags": [
+      "Resort",
+      "Keluarga",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC",
+      "Ruang rapat"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=grand-kanaya-baturaden",
+    "photo": "vp-h10.jpg",
+    "credit": "traveloka.com",
+    "photoUrl": "https://www.traveloka.com/id-id/hotel/indonesia/grand-kanaya-baturraden-3000010018958"
+  },
+  {
+    "id": "hotel-grand-karlita-hotel",
+    "name": "Grand Karlita Hotel",
+    "area": "Purwokerto Selatan",
+    "address": "Jl. S. Parman No. 102, Karangbawang, Purwokerto Selatan",
+    "desc": "Tipe Superior berukuran 32 m² dan Deluxe 36 m². Ada juga Junior Suite untuk tamu yang perlu ruang lebih besar.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=grand-karlita",
+    "photo": "vp-h21.jpg",
+    "credit": "expedia.co.id",
+    "photoUrl": "https://www.expedia.co.id/Purwokerto-Hotels-Grand-Karlita-Purwokerto.h65310214.Hotel-Information"
+  },
+  {
+    "id": "hotel-queen-garden-hotel",
+    "name": "Queen Garden Hotel",
+    "area": "Baturraden",
+    "address": "Jl. Perhutani, Dusun Munggangsari, Karangsalam, Baturraden",
+    "desc": "Dari Karangsalam, selingi perjalanan keliling Baturraden dengan berenang di kolam terbuka hotel.",
+    "tags": [
+      "Hotel",
+      "Keluarga",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=queen-garden",
+    "photo": "vp-h16.jpg",
+    "credit": "booking.com",
+    "photoUrl": "https://www.booking.com/hotel/id/queen-garden.nl.html"
+  },
+  {
+    "id": "hotel-cor-hotel-purwokerto",
+    "name": "COR Hotel Purwokerto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Soedirman No. 508–511, Kauman Lama, Purwokerto Timur",
+    "desc": "Hotel di ruas pertokoan Jalan Jenderal Soedirman dengan kolam renang dan tempat makan di dalam gedung.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=cor-hotel",
+    "photo": "vp-newh9.jpg",
+    "credit": "cor.dominicgroups.com",
+    "photoUrl": "https://cor.dominicgroups.com/rooms"
+  },
+  {
+    "id": "hotel-dominic-hotel",
+    "name": "Dominic Hotel",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Komisaris Bambang Suprapto No. 35, Purwokerto Lor, Purwokerto Timur",
+    "desc": "Hotel delapan lantai ini punya kamar Superior, Deluxe, Suite dan President Suite serta fasilitas pertemuan.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=dominic-hotel",
+    "photo": "vp-h31.jpg",
+    "credit": "dominic.dominicgroups.com",
+    "photoUrl": "https://dominic.dominicgroups.com/galery/2"
+  },
+  {
+    "id": "hotel-hotel-besar",
+    "name": "Hotel Besar",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Soedirman No. 732, Kauman Lama, Purwokerto Timur",
+    "desc": "Hotel yang berdiri pada 1930 ini masih punya taman. Tipe Suite menawarkan balkon, sedangkan Junior Suite Opal punya teras pribadi.",
+    "tags": [
+      "Hotel",
+      "Sejarah",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-besar",
+    "photo": "vp-newh11.jpg",
+    "credit": "expedia.com",
+    "photoUrl": "https://www.expedia.com/Purwokerto-Hotels-Hotel-Besar-Purwokerto.h14864198.Hotel-Information"
+  },
+  {
+    "id": "hotel-atrium-resort-hotel",
+    "name": "Atrium Resort & Hotel",
+    "area": "Sokaraja",
+    "address": "Jl. Suparjo Rustam, Sokaraja Kulon, Sokaraja",
+    "desc": "Menginap di jalur menuju Sokaraja dengan pilihan kamar Standard, Deluxe dan Suite serta kolam di kompleks hotel.",
+    "tags": [
+      "Resort",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=atrium-resort-hotel",
+    "photo": "vp-h34.jpg",
+    "credit": "klook.com",
+    "photoUrl": "https://www.klook.com/en-US/hotels/detail/321175-atrium-resort--hotel/"
+  },
+  {
+    "id": "hotel-hotel-surya-yudha",
+    "name": "Hotel Surya Yudha",
+    "area": "Purwokerto Selatan",
+    "address": "Jl. Gerilya Barat No. 30A, Karangpucung, Purwokerto Selatan",
+    "desc": "Pilihan di sisi selatan kota untuk yang datang melalui terminal bus dan ingin menginap di hotel berkolam renang.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-surya-yudha",
+    "photo": "vp-h4.jpg",
+    "credit": "hotelsuryayudha.com",
+    "photoUrl": "https://www.hotelsuryayudha.com/index.html"
+  },
+  {
+    "id": "hotel-hotel-wisata-niaga",
+    "name": "Hotel Wisata Niaga",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Merdeka No. 5, Kranji, Purwokerto Timur",
+    "desc": "Tersedia kamar dengan area duduk terpisah. Cek paket kamar saat memesan karena fasilitas sarapan dapat berbeda.",
+    "tags": [
+      "Hotel",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=wisata-niaga",
+    "booking": "https://www.wisataniagahotel.com/",
+    "photo": "vp-newh14.jpg",
+    "credit": "booking.com",
+    "photoUrl": "https://www.booking.com/hotel/id/wisata-niaga.html"
+  },
+  {
+    "id": "hotel-meotel-purwokerto",
+    "name": "Meotel Purwokerto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Soeparno No. 1, Arcawinangun, Purwokerto Timur",
+    "desc": "Cocok untuk agenda di sekitar Arcawinangun. Restoran hotel juga menyediakan pilihan sarapan sebelum berangkat.",
+    "tags": [
+      "Hotel",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC",
+      "Ruang rapat"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=meotel",
+    "photo": "vp-h0.jpg",
+    "credit": "traveloka.com",
+    "photoUrl": "https://www.traveloka.com/id-id/hotel/indonesia/meotel-purwokerto-by-dafam-3000010017687"
+  },
+  {
+    "id": "hotel-samara-homestay",
+    "name": "Samara Homestay",
+    "area": "Baturraden",
+    "address": "Dusun I, Rempoah, Baturraden",
+    "desc": "Penginapan di Desa Rempoah dengan resepsionis 24 jam. Konfirmasi waktu tiba jika akan masuk larut malam.",
+    "tags": [
+      "Homestay",
+      "Resepsionis 24 jam",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://www.traveloka.com/id-id/hotel/indonesia/samara-homestay-9000001135835",
+    "photo": "vp-newh16.jpg",
+    "credit": "traveloka.com",
+    "photoUrl": "https://www.traveloka.com/id-id/hotel/indonesia/samara-homestay-9000001135835"
+  },
+  {
+    "id": "hotel-nirwana-resort-baturraden",
+    "name": "Nirwana Resort Baturraden",
+    "area": "Baturraden",
+    "address": "Dusun III Berubahan, Kemutug Lor, Baturraden",
+    "desc": "Penginapan di lingkungan hijau Kemutug Lor untuk keluarga atau rombongan yang ingin menjelajahi kawasan wisata Baturraden.",
+    "tags": [
+      "Resort",
+      "Keluarga",
+      "Kolam renang",
+      "Parkir",
+      "Sarapan",
+      "Restoran"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=nirwana-resort",
+    "photo": "vp-h12.jpg",
+    "credit": "tripadvisor.co.id",
+    "photoUrl": "https://www.tripadvisor.co.id/Hotel_Review-g1062752-d7317153-Reviews-Nirwana_Resort-Baturaden_Central_Java_Java.html"
+  },
+  {
+    "id": "hotel-natura-rumah-singgah",
+    "name": "Natura Rumah Singgah",
+    "area": "Purwokerto Timur",
+    "address": "Perumahan Mersi 21 No. 17, Jl. Adipati, Mersi, Purwokerto Timur",
+    "desc": "Wisma bergaya butik di kawasan perumahan Mersi dengan opsi kamar Standard dan Deluxe.",
+    "tags": [
+      "Guest house",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=natura-rumah-singgah",
+    "photo": "vp-newh18.jpg",
+    "credit": "expedia.com",
+    "photoUrl": "https://www.expedia.com/Purwokerto-Hotels-Natura-Rumah-Singgah-Guest-House.h15231065.Hotel-Information"
+  },
+  {
+    "id": "hotel-fixon-capsule-hotel",
+    "name": "FixOn Capsule Hotel",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Prof. Dr. HR Boenyamin, Sumampir Wetan, Pabuaran, Purwokerto Utara",
+    "desc": "Pilihan kamar kapsul di jalur Pabuaran untuk pelancong solo. Resepsionis melayani tamu sepanjang hari.",
+    "tags": [
+      "Kapsul",
+      "Resepsionis 24 jam",
+      "Wi-Fi",
+      "Parkir"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=fixon-hotel",
+    "photo": "vp-newh19.jpg",
+    "credit": "booking.com",
+    "photoUrl": "https://www.booking.com/hotel/id/fixon-capsule.id.html"
+  },
+  {
+    "id": "hotel-d-ben-hotel",
+    "name": "D’Ben Hotel",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Kranji No. 58, Kranji, Purwokerto Timur",
+    "desc": "Pilih tempat tidur ganda atau dua ranjang terpisah. Kamar dilengkapi tirai kedap cahaya dan meja.",
+    "tags": [
+      "Hotel",
+      "Hemat",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=dben-hotel",
+    "photo": "vp-h5.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/penginapan"
+  },
+  {
+    "id": "hotel-double-tree-guest-house",
+    "name": "Double Tree Guest House",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Gumbreg No. 17, Mersi, Purwokerto Timur",
+    "desc": "Penginapan bernuansa rumah di Jalan Gumbreg, cocok kalau perlu bermalam di kawasan Mersi dan membawa kendaraan sendiri.",
+    "tags": [
+      "Guest house",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=double-tree-guest-house",
+    "photo": "vp-h6.jpg",
+    "credit": "oyorooms.com",
+    "photoUrl": "https://www.oyorooms.com/id/103502/"
+  },
+  {
+    "id": "hotel-hotel-asri-baru",
+    "name": "Hotel Asri Baru",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Kauman Lama, Purwokerto Lor, Purwokerto Timur",
+    "desc": "Dari Kauman Lama, lanjutkan perjalanan ke Masjid Agung Baitussalam dan alun-alun. Tersedia juga fasilitas rapat.",
+    "tags": [
+      "Hotel",
+      "Hemat",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-asri-baru",
+    "photo": "vp-newh22.jpg",
+    "credit": "booking.com",
+    "photoUrl": "https://www.booking.com/hotel/id/asri-baru-kabupaten-banyumas1.id.html"
+  },
+  {
+    "id": "hotel-hotel-anggrek",
+    "name": "Hotel Anggrek",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Dr. Soeparno No. 100, Karangwangkal, Purwokerto Utara",
+    "desc": "Tanyakan ketersediaan kamar yang menghadap sawah. Lokasinya dekat kampus Unsoed dan kawasan GOR Satria.",
+    "tags": [
+      "Hotel",
+      "Hemat",
+      "Dekat kampus",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-angrrek",
+    "photo": "vp-h8.jpg",
+    "credit": "tiket.com",
+    "photoUrl": "https://www.tiket.com/id-id/hotel/indonesia/hotel-anggrek-purwokerto-807001751612840955"
+  },
+  {
+    "id": "hotel-hotel-artha",
+    "name": "Hotel Artha",
+    "area": "Purwokerto Selatan",
+    "address": "Jl. Raya Pengasinan No. 333, Tanjung, Purwokerto Selatan",
+    "desc": "Kamar Deluxe menyediakan meja kerja dan pancuran air hangat. Hotel juga mencantumkan fasilitas kebugaran.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-artha"
+  },
+  {
+    "id": "hotel-hotel-rosalia",
+    "name": "Hotel Rosalia",
+    "area": "Baturraden",
+    "address": "Jl. Pariwisata Baturraden, Karangmangu, Baturraden",
+    "desc": "Di jalur wisata Karangmangu, tersedia kamar dengan meja kerja dan kamar mandi pribadi serta restoran hotel.",
+    "tags": [
+      "Hotel",
+      "Kolam renang",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-rosalia",
+    "photo": "vp-h13.jpg",
+    "credit": "rosalia.dominicgroups.com",
+    "photoUrl": "https://rosalia.dominicgroups.com/galery/47"
+  },
+  {
+    "id": "hotel-hotel-legen-1",
+    "name": "Hotel Legen 1",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden Km 12, Kemutug Lor, Baturraden",
+    "desc": "Bisa menjadi tempat bermalam bagi rombongan yang menuju wisata alam di jalur Kemutug Lor.",
+    "tags": [
+      "Hotel",
+      "Keluarga",
+      "Wi-Fi",
+      "Parkir"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=legen-1"
+  },
+  {
+    "id": "hotel-hotel-puri-wisata",
+    "name": "Hotel Puri Wisata",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden, Dusun II, Karangmangu, Baturraden",
+    "desc": "Penginapan di jalur Karangmangu dengan lahan parkir dan meja penerima tamu yang buka 24 jam.",
+    "tags": [
+      "Hotel",
+      "Resepsionis 24 jam",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=puri-wisata",
+    "photo": "vp-h15.jpg",
+    "credit": "traveloka.com",
+    "photoUrl": "https://www.traveloka.com/id-id/hotel/indonesia/hotel-puriwisata-baturaden-3000010007396"
+  },
+  {
+    "id": "hotel-hotel-new-aprilla",
+    "name": "Hotel New Aprilla",
+    "area": "Baturraden",
+    "address": "Jl. Wisata Baturraden, Baturraden",
+    "desc": "Kamar dengan AC, televisi dan pancuran pribadi di kawasan wisata Baturraden.",
+    "tags": [
+      "Hotel",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-new-aprilla-2",
+    "photo": "vp-newh28.jpg",
+    "credit": "oyorooms.com",
+    "photoUrl": "https://www.oyorooms.com/id/109912/"
+  },
+  {
+    "id": "hotel-halona-guest-house",
+    "name": "Halona Guest House",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Soedirman No. 373, Brubahan, Sokanegara, Purwokerto Timur",
+    "desc": "Juga dikenal dengan nama Halona Residence. Pilihan penginapan sederhana di ruas utama Sokanegara.",
+    "tags": [
+      "Guest house",
+      "Hemat",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=halona-guest-house",
+    "photo": "vp-newh29.jpg",
+    "credit": "housity.net",
+    "photoUrl": "https://housity.net/hotel/halona-residence/"
+  },
+  {
+    "id": "hotel-hotel-teratai-mas",
+    "name": "Hotel Teratai Mas",
+    "area": "Purwokerto Selatan",
+    "address": "Jl. DI Panjaitan No. 144, Pancurawis, Purwokerto Selatan",
+    "desc": "Sekitar satu kilometer dari Terminal Bulupitu. Tersedia kamar Ekonomi A dengan dua tempat tidur tunggal.",
+    "tags": [
+      "Hotel",
+      "Dekat terminal",
+      "Wi-Fi",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-teratai-mas",
+    "photo": "vp-newh30.jpg",
+    "credit": "id.trip.com",
+    "photoUrl": "https://id.trip.com/hotels/purwokerto-hotel-detail-69437252/hotel-teratai-mas/"
+  },
+  {
+    "id": "hotel-hotel-budi",
+    "name": "Hotel Budi",
+    "area": "Purwokerto Barat",
+    "address": "Jl. Stasiun No. 1, Bantarsoka, Purwokerto Barat",
+    "desc": "Penginapan sederhana di Jalan Stasiun untuk pelancong yang turun dari kereta dan ingin bermalam di Bantarsoka.",
+    "tags": [
+      "Hotel",
+      "Hemat",
+      "Dekat stasiun",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-budi",
+    "photo": "vp-newh31.jpg",
+    "credit": "radarbanyumas.disway.id",
+    "photoUrl": "https://radarbanyumas.disway.id/purwokerto/read/87109/hotel-budi-purwokerto-penginapan-50-ribu-dengan-fasilitas-nyaman-di-kota-purwokerto"
+  },
+  {
+    "id": "hotel-hotel-pagoda",
+    "name": "Hotel Pagoda",
+    "area": "Purwokerto Barat",
+    "address": "Jl. RA Wiryaatmaja No. 41–43, Kedungwuluh, Purwokerto Barat",
+    "desc": "Pilihan di Jalan Bank, satu kawasan dengan Museum BRI. Akses ke stasiun dan alun-alun juga mudah.",
+    "tags": [
+      "Hotel",
+      "Dekat stasiun",
+      "Wi-Fi",
+      "Parkir"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-pagoda",
+    "photo": "vp-newh32.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/penginapan"
+  },
+  {
+    "id": "hotel-the-lenny-inn",
+    "name": "The Lenny Inn",
+    "area": "Purwokerto Timur",
+    "address": "Gg. Banowati No. 23, Jatiwinangun, Purwokerto Timur",
+    "desc": "Lokasinya masuk gang di kawasan Jatiwinangun. Tersedia pilihan sarapan sebelum memulai perjalanan.",
+    "tags": [
+      "Hotel",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=lenny-lin",
+    "photo": "vp-newh33.jpg",
+    "credit": "airpaz.com",
+    "photoUrl": "https://www.airpaz.com/en/hotel/the-lenny-inn.5914253"
+  },
+  {
+    "id": "hotel-hotel-wijaya",
+    "name": "Hotel Wijaya",
+    "area": "Purwokerto Selatan",
+    "address": "Jl. Gerilya No. 12, Karangklesem, Purwokerto Selatan",
+    "desc": "Singgah di jalur Gerilya dengan pilihan kamar ber-AC dan kamar mandi pribadi.",
+    "tags": [
+      "Hotel",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-wijaya-2",
+    "photo": "vp-newh34.jpg",
+    "credit": "tiket.com",
+    "photoUrl": "https://www.tiket.com/id-id/hotel/indonesia/hotel-wijaya-purwokerto-804001745172939389"
+  },
+  {
+    "id": "hotel-wisma-lotus",
+    "name": "Wisma Lotus",
+    "area": "Purwokerto Timur",
+    "address": "Gg. Cempaka No. 7, Sokayasa, Purwokerto Wetan, Purwokerto Timur",
+    "desc": "Tamu bisa berkumpul di ruang bersama yang memiliki televisi. Wi-Fi tersedia di area publik.",
+    "tags": [
+      "Wisma",
+      "Resepsionis 24 jam",
+      "Wi-Fi",
+      "Parkir",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=wisma-lotus"
+  },
+  {
+    "id": "hotel-hotel-mutiara",
+    "name": "Hotel Mutiara",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Kolonel Sugiri No. 50, Purwanegara, Purwokerto Utara",
+    "desc": "Pilihan di Purwanegara dengan TV layar datar dan kamar mandi pribadi di dalam kamar.",
+    "tags": [
+      "Hotel",
+      "Wi-Fi",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-mutiara-2",
+    "photo": "vp-newh36.jpg",
+    "credit": "oyorooms.com",
+    "photoUrl": "https://www.oyorooms.com/id/103186/"
+  },
+  {
+    "id": "hotel-amoris-hotel",
+    "name": "Amoris Hotel",
+    "area": "Sokaraja",
+    "address": "Jl. Suparjo Rustam No. 169, Sokaraja Kulon, Sokaraja",
+    "desc": "Hotel di sisi barat Sokaraja dengan layanan resepsionis 24 jam dan fasilitas akses bagi tamu penyandang disabilitas.",
+    "tags": [
+      "Hotel",
+      "Resepsionis 24 jam",
+      "Wi-Fi",
+      "Parkir",
+      "Sarapan",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=hotel-amoris",
+    "photo": "vp-newh37.jpg",
+    "credit": "traveloka.com",
+    "photoUrl": "https://www.traveloka.com/en-ph/hotel/indonesia/amoris-hotel-3000010032316"
+  },
+  {
+    "id": "hotel-astro-hotel",
+    "name": "Astro Hotel",
+    "area": "Sokaraja",
+    "address": "Jl. Suparjo Rustam Km 4, Sokaraja Tengah, Sokaraja",
+    "desc": "Untuk perjalanan melalui Sokaraja Tengah, hotel ini menyediakan beberapa pilihan kamar dan restoran di lokasi.",
+    "tags": [
+      "Hotel",
+      "Parkir",
+      "Restoran",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=astro-hotel"
+  },
+  {
+    "id": "hotel-braga-hotel",
+    "name": "Braga Hotel",
+    "area": "Sokaraja",
+    "address": "Jl. Suparjo Rustam No. 78, Sokaraja Kulon, Sokaraja",
+    "desc": "Hotel dengan tipe kamar Deluxe dan tirai kedap cahaya. Konfirmasi ketersediaan kamar ber-AC saat memesan.",
+    "tags": [
+      "Hotel",
+      "Parkir",
+      "Sarapan",
+      "AC"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/penginapan/detail?o=braga-hotel",
+    "photo": "vp-newh39.jpg",
+    "credit": "traveloka.com",
+    "photoUrl": "https://www.traveloka.com/id-id/hotel/indonesia/braga-hotel-purwokerto-1000001121441"
+  }
+]

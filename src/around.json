@@ -1,0 +1,1962 @@
+{
+ "add": [
+  {
+   "id": "ap5",
+   "name": "Lentera Coffee Purwokerto",
+   "category": "cafe",
+   "area": "Purwokerto Selatan",
+   "address": "Berkoh, Jl. Jend. Sudirman No.778, Kauman Lama, Purwokerto Lor, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53147, Indonesia",
+   "hours": "Sen 09.00–00.00, Sel 09.00–17.00, Rab 18.00–00.00, Kam 16.00–00.00, Jum 18.00–00.00, Sab 18.00–03.00, Min 18.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Lentera%20Coffee%20Purwokerto%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJc-37DwBfZS4RMCbAUyhslKg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lentera%20Coffee%20Purwokerto%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJc-37DwBfZS4RMCbAUyhslKg",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Selatan, Jl. Jend. Sudirman No.778."
+  },
+  {
+   "id": "ap12",
+   "name": "Warung Kopi Nasori (WARKOP NASORI)",
+   "category": "cafe",
+   "area": "Purwokerto Barat",
+   "address": "004, RT 006, GG1, Jl. Pemuda, Pesayangan, Kedungwuluh, Purwokerto Barat, Banyumas Regency, Central Java 53131, Indonesia",
+   "hours": "08.00–16.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Warung%20Kopi%20Nasori%20(WARKOP%20NASORI)%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJbyzHn2deZS4RAFKaGe0ktN4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Warung%20Kopi%20Nasori%20(WARKOP%20NASORI)%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJbyzHn2deZS4RAFKaGe0ktN4",
+   "tags": [
+    "Warkop"
+   ],
+   "desc": "Warkop di Purwokerto Barat, Jl. Pemuda."
+  },
+  {
+   "id": "ap13",
+   "name": "Pakis House",
+   "category": "cafe",
+   "area": "Purwokerto Barat",
+   "address": "Jl. Tanjlig No.20, RT.03/RW.07, Karangjengkol, Kedungwuluh, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53131, Indonesia",
+   "hours": "10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Pakis%20House%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJXTZqLbZfZS4RdI6kHaMfr5s",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pakis%20House%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJXTZqLbZfZS4RdI6kHaMfr5s",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Barat, Jl. Tanjlig No.20."
+  },
+  {
+   "id": "ap15",
+   "name": "GREY Resto & Coffee",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Jatisari No.22, Karangmiri, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53125, Indonesia",
+   "hours": "Sen 11.00–23.00, Sel 11.00–23.00, Rab 11.00–23.00, Kam 11.00–23.00, Jum 11.00–23.00, Sab 11.00–00.00, Min 11.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=GREY%20Resto%20%26%20Coffee%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJrUbytv5eZS4RbZ_5IFn0Kbs",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=GREY%20Resto%20%26%20Coffee%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJrUbytv5eZS4RbZ_5IFn0Kbs",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Jatisari No.22."
+  },
+  {
+   "id": "ap16",
+   "name": "Kopi Lepen Purwokerto",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Kalisari, RT.004/RW.003, Kalisari, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53125, Indonesia",
+   "hours": "09.00–20.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kopi%20Lepen%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJq-sqvqdfZS4ReOjvNkdTyeM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Lepen%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJq-sqvqdfZS4ReOjvNkdTyeM",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Kalisari."
+  },
+  {
+   "id": "ap17",
+   "name": "Teras Jatisari",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Jatisari No.15, Karangmiri, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53125, Indonesia",
+   "hours": "06.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Teras%20Jatisari%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJRwvB-6hfZS4R_tUj_CAs05k",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teras%20Jatisari%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJRwvB-6hfZS4R_tUj_CAs05k",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Jatisari No.15."
+  },
+  {
+   "id": "ap18",
+   "name": "Nihloh Cafe",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Jatisari, Karangmiri, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53125, Indonesia",
+   "hours": "Sen 09.00–21.00, Sel 09.00–21.00, Rab 09.00–21.00, Kam 09.00–21.00, Jum 09.00–21.00, Sab 10.00–22.00, Min 10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Nihloh%20Cafe%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJy2E6HwBfZS4RpmINy0-rP_g",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nihloh%20Cafe%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJy2E6HwBfZS4RpmINy0-rP_g",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Jatisari."
+  },
+  {
+   "id": "ap19",
+   "name": "626 Coffee Hub",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Riyanto No.29, RT.03/RW.04, Karangmiri, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53125, Indonesia",
+   "hours": "00.00–24.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=626%20Coffee%20Hub%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJ42g6pQpfZS4RvErPp8xQucw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=626%20Coffee%20Hub%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJ42g6pQpfZS4RvErPp8xQucw",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Riyanto No.29."
+  },
+  {
+   "id": "ap20",
+   "name": "Adaptasi Kopi",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "J62P+V5R, Sumampir Kulon, Sumampir, Purwokerto Utara, Banyumas Regency, Central Java, Indonesia",
+   "hours": "09.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Adaptasi%20Kopi%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJtbCJFPFeZS4RKzCQCZTS79w",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Adaptasi%20Kopi%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJtbCJFPFeZS4RKzCQCZTS79w",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara."
+  },
+  {
+   "id": "ap25",
+   "name": "Cafe ADVOCAFE",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. A Jaelani No.mor 60, Karangwangkal, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53123, Indonesia",
+   "hours": "12.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Cafe%20ADVOCAFE%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJEUen62tfZS4RE0tLiFYkkDI",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20ADVOCAFE%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJEUen62tfZS4RE0tLiFYkkDI",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. A Jaelani No.mor 60."
+  },
+  {
+   "id": "ap27",
+   "name": "Teh Tarik Jodi Unsoed",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. DR. Soeparno, Brubahan, Karangwangkal, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53122, Indonesia",
+   "hours": "Sen 11.00–20.00, Sel 11.00–20.00, Kam 11.00–20.00, Jum 11.00–20.00, Sab 11.00–20.00, Min 11.00–20.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Teh%20Tarik%20Jodi%20Unsoed%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJdbhXPOpfZS4RklgxwMHUjeI",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teh%20Tarik%20Jodi%20Unsoed%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJdbhXPOpfZS4RklgxwMHUjeI",
+   "tags": [
+    "Teh"
+   ],
+   "desc": "Teh di Purwokerto Utara, Jl. DR. Soeparno."
+  },
+  {
+   "id": "ap34",
+   "name": "Onest Cafe",
+   "category": "cafe",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Adipati Mersi, Mersi, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53112, Indonesia",
+   "hours": "08.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Onest%20Cafe%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJ3X42F3BfZS4Rv_OPLmfnOOU",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Onest%20Cafe%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJ3X42F3BfZS4Rv_OPLmfnOOU",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Timur, Jl. Adipati Mersi."
+  },
+  {
+   "id": "ap35",
+   "name": "Semesta Coffee",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "Jl. Tegal Sari, Dusun III, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "07.30–02.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Semesta%20Coffee%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJc6y-ws1fZS4RlMuEh_EMijA",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Semesta%20Coffee%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJc6y-ws1fZS4RlMuEh_EMijA",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kembaran, Jl. Tegal Sari."
+  },
+  {
+   "id": "ap36",
+   "name": "Que Coffee",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "Jl. Raden Patah No.08, RT.03/RW.10, Dusun III, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "Sen 10.00–00.00, Sel 10.00–00.00, Rab 10.00–00.00, Kam 10.00–00.00, Jum 10.00–00.00, Sab 06.00–00.00, Min 06.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Que%20Coffee%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJK6ASbQBfZS4RILj2U3frHoc",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Que%20Coffee%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJK6ASbQBfZS4RILj2U3frHoc",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kembaran, Jl. Raden Patah No.08."
+  },
+  {
+   "id": "ap37",
+   "name": "Membrano kopi aceh",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "H7R9+5M3, Dusun II, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "Sen 15.00–00.00, Sel 15.00–00.00, Rab 15.00–00.00, Kam 15.00–00.00, Jum 15.00–00.00, Sab 15.00–03.00, Min 15.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Membrano%20kopi%20aceh%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJnTLO-7pfZS4R4Av-CwLSD_I",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Membrano%20kopi%20aceh%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJnTLO-7pfZS4R4Av-CwLSD_I",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kembaran."
+  },
+  {
+   "id": "ap38",
+   "name": "Samara Cafe and Eatery",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "Jl. Sunan Bonang, Dusun II, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "Sen 10.00–23.00, Sel 10.00–23.00, Rab 10.00–23.00, Kam 10.00–23.00, Jum 10.00–23.00, Sab 10.00–23.00, Min 10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Samara%20Cafe%20and%20Eatery%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJXc08XABfZS4Rii06pQT9Hhc",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Samara%20Cafe%20and%20Eatery%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJXc08XABfZS4Rii06pQT9Hhc",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kembaran, Jl. Sunan Bonang."
+  },
+  {
+   "id": "ap39",
+   "name": "Uno Cafe",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "Jl. Sunan Bonang, Dusun II, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "12.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Uno%20Cafe%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJP7Vzt25fZS4RZHFpU_XXQdM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Uno%20Cafe%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJP7Vzt25fZS4RZHFpU_XXQdM",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kembaran, Jl. Sunan Bonang."
+  },
+  {
+   "id": "ap40",
+   "name": "Warkop Dkw",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "Jl. Tegal Mulya No.1, RW.no 2, Tegalmulya, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "06.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Warkop%20Dkw%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJQchcMwBfZS4R-aRO8gST5Zo",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Warkop%20Dkw%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJQchcMwBfZS4R-aRO8gST5Zo",
+   "tags": [
+    "Warkop"
+   ],
+   "desc": "Warkop di Kembaran, Jl. Tegal Mulya No.1."
+  },
+  {
+   "id": "ap41",
+   "name": "Kopi Prapatan",
+   "category": "cafe",
+   "area": "Kembaran",
+   "address": "Jl. Sunan Bonang No.blok A, RW.4, Dusun III, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53182, Indonesia",
+   "hours": "07.00–01.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kopi%20Prapatan%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJ_XGZcwBfZS4R3cLiwrx7yx0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Prapatan%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJ_XGZcwBfZS4R3cLiwrx7yx0",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kembaran, Jl. Sunan Bonang No.blok A."
+  },
+  {
+   "id": "ap42",
+   "name": "Kopi Kenangan - SPBU 44.531.23 Karanglewas (Container)",
+   "category": "cafe",
+   "area": "Purwokerto Barat",
+   "address": "SPBU 44.531.23 Karanglewas (Container, Jl. Yos Sudarso No.141, Karanglewas Lor, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53135, Indonesia",
+   "hours": "08.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kopi%20Kenangan%20-%20SPBU%2044.531.23%20Karanglewas%20(Container)%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJ_8pMXbpfZS4Rlo0DNUQ77ro",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Kenangan%20-%20SPBU%2044.531.23%20Karanglewas%20(Container)%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJ_8pMXbpfZS4Rlo0DNUQ77ro",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Barat, Jl. Yos Sudarso No.141."
+  },
+  {
+   "id": "ap43",
+   "name": "Riverside Coffee Shop",
+   "category": "cafe",
+   "area": "Purwokerto Barat",
+   "address": "Cimeleng Jalan Patimura No.70 Karanglewas, Dusun II, kali logawa, Purwokerto Barat, Banyumas Regency, Central Java 53161, Indonesia",
+   "hours": "07.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Riverside%20Coffee%20Shop%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJJ36GBSJeZS4Reu_Mb0wFCxA",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Riverside%20Coffee%20Shop%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJJ36GBSJeZS4Reu_Mb0wFCxA",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Barat."
+  },
+  {
+   "id": "ap44",
+   "name": "Heiji Coffee",
+   "category": "cafe",
+   "area": "Kedungbanteng",
+   "address": "Jl. R. Soepeno, Dusun III, Beji, Kec. Kedungbanteng, Kabupaten Banyumas, Jawa Tengah 53152, Indonesia",
+   "hours": "Sen 10.00–23.00, Sel 10.00–23.00, Rab 10.00–23.00, Kam 10.00–23.00, Jum 22.00–23.00, Sab 10.00–23.00, Min 10.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Heiji%20Coffee%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJlY8DlypfZS4RIUGf_mp2aYY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Heiji%20Coffee%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJlY8DlypfZS4RIUGf_mp2aYY",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kedungbanteng, Jl. R. Soepeno."
+  },
+  {
+   "id": "ap45",
+   "name": "Kopidoi",
+   "category": "cafe",
+   "area": "Karanglewas",
+   "address": "Jl. Djajadiwangsa, Dusun II, Karanglewas Kidul, Kec. Karanglewas, Kabupaten Banyumas, Jawa Tengah 53161, Indonesia",
+   "hours": "Sen 07.00–23.00, Sel 07.00–21.00, Rab 07.00–21.00, Kam 07.00–21.00, Jum 07.00–21.00, Sab 07.00–23.00, Min 07.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kopidoi%2C%20Karanglewas%2C%20Banyumas&query_place_id=ChIJB0PZTB1fZS4ROr1_gS9qE7w",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kopidoi%2C%20Karanglewas%2C%20Banyumas&query_place_id=ChIJB0PZTB1fZS4ROr1_gS9qE7w",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Karanglewas, Jl. Djajadiwangsa."
+  },
+  {
+   "id": "ap46",
+   "name": "kopidia",
+   "category": "cafe",
+   "area": "Kedungbanteng",
+   "address": "Jl. Raya Beji Karangsalam No.6b, RT.06/RW.2, Dusun III, Karangsalam Kidul, Kec. Kedungbanteng, Kabupaten Banyumas, Jawa Tengah 53152, Indonesia",
+   "hours": "13.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=kopidia%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJt_PUpN9fZS4RT8YOion1JdE",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=kopidia%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJt_PUpN9fZS4RT8YOion1JdE",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kedungbanteng, Jl. Raya Beji Karangsalam No.6b."
+  },
+  {
+   "id": "ap47",
+   "name": "Kwalong Kopi Shop",
+   "category": "cafe",
+   "area": "Kedungbanteng",
+   "address": "Dusun II, Karangsalam Kidul, Kedungbanteng, Banyumas Regency, Central Java 53152, Indonesia",
+   "hours": "18.30–03.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kwalong%20Kopi%20Shop%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJdxleL_5fZS4RbkdKbtoEhfo",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kwalong%20Kopi%20Shop%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJdxleL_5fZS4RbkdKbtoEhfo",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Kedungbanteng."
+  },
+  {
+   "id": "ap48",
+   "name": "Next Coffee Pasir Kidul",
+   "category": "cafe",
+   "area": "Karanglewas",
+   "address": "Jl. Kertawibawa, Dusun Satu, Pasir Lor, Kec. Karanglewas, Kabupaten Banyumas, Jawa Tengah 53161, Indonesia",
+   "hours": "10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Next%20Coffee%20Pasir%20Kidul%2C%20Karanglewas%2C%20Banyumas&query_place_id=ChIJPa0YEgBfZS4R6hrT4gS2ro4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Next%20Coffee%20Pasir%20Kidul%2C%20Karanglewas%2C%20Banyumas&query_place_id=ChIJPa0YEgBfZS4R6hrT4gS2ro4",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Karanglewas, Jl. Kertawibawa."
+  },
+  {
+   "id": "ap51",
+   "name": "Saung Suluh Baturaden",
+   "category": "cafe",
+   "area": "Baturraden",
+   "address": "Jalan Raya, Dusun I, Karangtengah, Baturaden, Banyumas Regency, Central Java 53151, Indonesia",
+   "hours": "Sel 11.00–21.00, Rab 11.00–21.00, Kam 11.00–21.00, Jum 11.00–21.00, Sab 11.00–22.00, Min 11.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Saung%20Suluh%20Baturaden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJUf_Jr3f1by4RURgwsOIeKvU",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saung%20Suluh%20Baturaden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJUf_Jr3f1by4RURgwsOIeKvU",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Baturraden, Jalan Raya."
+  },
+  {
+   "id": "ap53",
+   "name": "Kebon pondok kopi dan seni",
+   "category": "cafe",
+   "area": "Purwokerto Lor",
+   "address": "Jl. Raya Baturaden, Dusun I, Karangtengah, Purwokerto Lor, Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "09.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kebon%20pondok%20kopi%20dan%20seni%2C%20Purwokerto%20Lor%2C%20Banyumas&query_place_id=ChIJDWdnXvVeZS4RZMA84XTJ0fI",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kebon%20pondok%20kopi%20dan%20seni%2C%20Purwokerto%20Lor%2C%20Banyumas&query_place_id=ChIJDWdnXvVeZS4RZMA84XTJ0fI",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Lor, Jl. Raya Baturaden."
+  },
+  {
+   "id": "ap54",
+   "name": "Duduk Melingkar Coffee House",
+   "category": "cafe",
+   "area": "Baturraden",
+   "address": "Dusun II, Karangsalam, Baturaden, Banyumas Regency, Central Java 53151, Indonesia",
+   "hours": "09.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Duduk%20Melingkar%20Coffee%20House%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJ64IwsUD1by4RnizY2XaNWcc",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Duduk%20Melingkar%20Coffee%20House%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJ64IwsUD1by4RnizY2XaNWcc",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Baturraden."
+  },
+  {
+   "id": "ap57",
+   "name": "Umah Emak Warung Makan dan Kedai Kopi",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Kenanga No.21, RT.03/RW.01, Lokasari, Grendeng, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53122, Indonesia",
+   "hours": "Sen 12.00–23.00, Sel 12.00–23.00, Rab 12.00–23.00, Kam 12.00–23.00, Jum 12.00–00.00, Sab 12.00–00.00, Min 12.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Umah%20Emak%20Warung%20Makan%20dan%20Kedai%20Kopi%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJyUR4fO9fZS4RfWt52tQGPm8",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Umah%20Emak%20Warung%20Makan%20dan%20Kedai%20Kopi%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJyUR4fO9fZS4RfWt52tQGPm8",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Kenanga No.21."
+  },
+  {
+   "id": "ap59",
+   "name": "Kolektif.kopi",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "H7X3+78M, Gg. Durian Raya, Lokasari, Grendeng, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53122, Indonesia",
+   "hours": "00.00–24.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kolektif.kopi%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJFUiRHeReZS4RBSp8LEWw1b0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kolektif.kopi%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJFUiRHeReZS4RBSp8LEWw1b0",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara."
+  },
+  {
+   "id": "ap60",
+   "name": "Campus 663 coffe and livin",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Kampus No.663, RT.02/RW.07, Dukuhbandong, Grendeng, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53122, Indonesia",
+   "hours": "Sen 12.30–21.00, Sel 12.30–21.00, Rab 12.30–21.00, Kam 12.30–21.00, Jum 10.00–18.00, Sab 12.30–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Campus%20663%20coffe%20and%20livin%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJkdNPHNVfZS4RMrqSpCRvH24",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Campus%20663%20coffe%20and%20livin%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJkdNPHNVfZS4RMrqSpCRvH24",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Kampus No.663."
+  },
+  {
+   "id": "ap62",
+   "name": "Pi'O Coffe",
+   "category": "cafe",
+   "area": "Sokaraja",
+   "address": "Jl protokol, dusun II, Dusun I, Karangnanas, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "Sel 19.00–02.30, Rab 19.00–02.30, Kam 19.00–02.30, Jum 19.00–02.30, Sab 19.00–02.30, Min 19.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Pi'O%20Coffe%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJhV4DTehdZS4R5yAAG6VHB6A",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pi'O%20Coffe%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJhV4DTehdZS4R5yAAG6VHB6A",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Sokaraja."
+  },
+  {
+   "id": "ap64",
+   "name": "Balarama Kopi",
+   "category": "cafe",
+   "area": "Sokaraja",
+   "address": "Purwokerto Jl. Brawijaya No.10, RT.01/RW.01, Dusun I, Banjarsari Kidul, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "09.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Balarama%20Kopi%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJTw8PHABbZS4R18ZlMEW2qQk",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Balarama%20Kopi%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJTw8PHABbZS4R18ZlMEW2qQk",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Sokaraja."
+  },
+  {
+   "id": "ap65",
+   "name": "Bento Kopi Purwokerto",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Pabuwaran, Pabuaran, Purwokerto Utara, Banyumas Regency, Central Java 53124, Indonesia",
+   "hours": "09.00–01.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bento%20Kopi%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJjQCcLxNfZS4RZjKCZsFBuRY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bento%20Kopi%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJjQCcLxNfZS4RZjKCZsFBuRY",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara."
+  },
+  {
+   "id": "ap66",
+   "name": "Coffee At Home",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Moh. Besar No.16, Kertasari, Pabuaran, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53124, Indonesia",
+   "hours": "10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Coffee%20At%20Home%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJUTof-ehfZS4RJ7VbA31x90k",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Coffee%20At%20Home%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJUTof-ehfZS4RJ7VbA31x90k",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Moh. Besar No.16."
+  },
+  {
+   "id": "ap67",
+   "name": "Suluk Dhaharan",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Gn. Galunggung, Pabuwaran, Pabuaran, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53122, Indonesia",
+   "hours": "10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Suluk%20Dhaharan%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJEZQ9OdFfZS4RaYJTwvysHvs",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suluk%20Dhaharan%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJEZQ9OdFfZS4RaYJTwvysHvs",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Gn. Galunggung."
+  },
+  {
+   "id": "ap68",
+   "name": "Kopi Kami, untuk Kamu",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Raya Baturaden, Pabuwaran, Pabuaran, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53124, Indonesia",
+   "hours": "11.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kopi%20Kami%2C%20untuk%20Kamu%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJL_kcT9JfZS4RNQRgvVXtkOQ",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Kami%2C%20untuk%20Kamu%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJL_kcT9JfZS4RNQRgvVXtkOQ",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Raya Baturaden."
+  },
+  {
+   "id": "ap69",
+   "name": "serasaspace.pwt",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Gn. Galunggung No.29, Pabuwaran, Pabuaran, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53124, Indonesia",
+   "hours": "12.00–01.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=serasaspace.pwt%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJsTyzDgBfZS4RXfWeZij8aGw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=serasaspace.pwt%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJsTyzDgBfZS4RXfWeZij8aGw",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Gn. Galunggung No.29."
+  },
+  {
+   "id": "ap70",
+   "name": "Kedai Koe",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Raya Baturaden No.188, Pabuwaran, Pabuaran, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53124, Indonesia",
+   "hours": "17.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kedai%20Koe%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJAVDN_wJfZS4RW44c4PHLlKk",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kedai%20Koe%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJAVDN_wJfZS4RW44c4PHLlKk",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara, Jl. Raya Baturaden No.188."
+  },
+  {
+   "id": "ap71",
+   "name": "Ja~di Coffee",
+   "category": "cafe",
+   "area": "Purwokerto Utara",
+   "address": "J62W+H3X, Sumampir Wetan, Pabuaran, Purwokerto Utara, Banyumas Regency, Central Java 53122, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ja~di%20Coffee%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJv6SHZgBfZS4RwZ2iLPez9E4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ja~di%20Coffee%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJv6SHZgBfZS4RwZ2iLPez9E4",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Utara."
+  },
+  {
+   "id": "ap74",
+   "name": "Kopi Kenangan - Ruko Arcawinangun Purwokerto",
+   "category": "cafe",
+   "area": "Purwokerto Timur",
+   "address": "H7J6+FF3, Ruko Jl. Senopati, Kejawar, Arcawinangun, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53113, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kopi%20Kenangan%20-%20Ruko%20Arcawinangun%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJaVR1UiVfZS4RBOZKq_KpQq4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Kenangan%20-%20Ruko%20Arcawinangun%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJaVR1UiVfZS4RBOZKq_KpQq4",
+   "tags": [
+    "Kafe"
+   ],
+   "desc": "Kafe di Purwokerto Timur."
+  },
+  {
+   "id": "ap76",
+   "name": "Privato Suite",
+   "category": "stay",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Adipati Mersi No.72, Kepetek, Mersi, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53112, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Privato%20Suite%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=23380834",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Privato%20Suite%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=23380834",
+   "tags": [
+    "Penginapan"
+   ],
+   "desc": "Penginapan di Purwokerto Timur, Jl. Adipati Mersi No.72."
+  },
+  {
+   "id": "ap77",
+   "name": "Wyn Inn Hotel",
+   "category": "stay",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Raga Semangsang No.32b, Purwokerto, Sokanegara, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53115, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Wyn%20Inn%20Hotel%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=32892723",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wyn%20Inn%20Hotel%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=32892723",
+   "tags": [
+    "Hotel"
+   ],
+   "desc": "Hotel di Purwokerto Timur, Jl. Raga Semangsang No.32b."
+  },
+  {
+   "id": "ap78",
+   "name": "44 Guest House Syariah",
+   "category": "stay",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Sekolah Teknik No.44, Jatiwinangun, Purwokerto, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53116, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=44%20Guest%20House%20Syariah%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=34285271",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=44%20Guest%20House%20Syariah%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=34285271",
+   "tags": [
+    "Guest house"
+   ],
+   "desc": "Guest house di Purwokerto Timur, Jl. Sekolah Teknik No.44."
+  },
+  {
+   "id": "ap79",
+   "name": "Hotel Oemah Kota Purwokerto",
+   "category": "stay",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Slamet Riyadi Belakang Supermall No.39, Pereng, Kranjimuntang, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53115, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oemah%20Kota%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=34580121",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Oemah%20Kota%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=34580121",
+   "tags": [
+    "Hotel"
+   ],
+   "desc": "Hotel di Purwokerto Timur, Jl. Slamet Riyadi Belakang Supermall No.39."
+  },
+  {
+   "id": "ap82",
+   "name": "Hayden Inn",
+   "category": "stay",
+   "area": "Purwokerto Timur",
+   "address": "Jln.Gelora Indah I Gang Baseball/Gang ll no :3 RT.:06 Rw:/RW.02 Kel, Arcawinangun, Purwokerto Lor, Purwokerto Timur, Banyumas Regency, Central Java 53114, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Hayden%20Inn%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=19270282",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hayden%20Inn%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=19270282",
+   "tags": [
+    "Penginapan"
+   ],
+   "desc": "Penginapan di Purwokerto Timur."
+  },
+  {
+   "id": "ap83",
+   "name": "Semasa Villa Purwokerto",
+   "category": "stay",
+   "area": "Purwokerto Timur",
+   "address": "Gg. Anggrek No.64, RT.1/RW.1, Sokayasa, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53146, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Semasa%20Villa%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJY9_CLWFfZS4RBEkwEXHk38I",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Semasa%20Villa%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJY9_CLWFfZS4RBEkwEXHk38I",
+   "tags": [
+    "Vila"
+   ],
+   "desc": "Vila di Purwokerto Timur."
+  },
+  {
+   "id": "ap87",
+   "name": "Kenanga Guest House Purwokerto",
+   "category": "stay",
+   "area": "Purwokerto Utara",
+   "address": "Perumahan Jl. Sumampir Residence No.02 Blok B1, RT.07, Sumampir Kulon, Sumampir, Purwokerto Utara, Banyumas Regency, Central Java 53125, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kenanga%20Guest%20House%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJj4ghnBxfZS4RLboAdF3qRkY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kenanga%20Guest%20House%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJj4ghnBxfZS4RLboAdF3qRkY",
+   "tags": [
+    "Guest house"
+   ],
+   "desc": "Guest house di Purwokerto Utara."
+  },
+  {
+   "id": "ap89",
+   "name": "Teras Kamsuna Pool Villa Baturaden",
+   "category": "stay",
+   "area": "Baturraden",
+   "address": "Jl. Dusun II, Dusun II, Karangsalam, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Teras%20Kamsuna%20Pool%20Villa%20Baturaden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJNSwKNgD1by4Rmi2j-2I3e6k",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teras%20Kamsuna%20Pool%20Villa%20Baturaden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJNSwKNgD1by4Rmi2j-2I3e6k",
+   "tags": [
+    "Vila"
+   ],
+   "desc": "Vila di Baturraden, Jl. Dusun II."
+  },
+  {
+   "id": "ap90",
+   "name": "Villa Latar Gunung Baturraden",
+   "category": "stay",
+   "area": "Baturraden",
+   "address": "Jl. Raya Desa Kemutug Lor No.Desa, RT.001/RW.005, Dusun II, Kemutug Lor, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Villa%20Latar%20Gunung%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJGzCZFAD1by4Rwq7Cmlayoxk",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa%20Latar%20Gunung%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJGzCZFAD1by4Rwq7Cmlayoxk",
+   "tags": [
+    "Vila"
+   ],
+   "desc": "Vila di Baturraden, Jl. Raya Desa Kemutug Lor No.Desa."
+  },
+  {
+   "id": "ap91",
+   "name": "Salam_kintamani Villa",
+   "category": "stay",
+   "area": "Baturraden",
+   "address": "M6JR+25J, Dusun II, Karangsalam, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Salam_kintamani%20Villa%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJTzTUBAD1by4Rr1I8ZXuMuXY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salam_kintamani%20Villa%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJTzTUBAD1by4Rr1I8ZXuMuXY",
+   "tags": [
+    "Vila"
+   ],
+   "desc": "Vila di Baturraden."
+  },
+  {
+   "id": "ap92",
+   "name": "Azzura House Baturraden",
+   "category": "stay",
+   "area": "Baturraden",
+   "address": "J68M+J4G, Dusun II Prompong, Kutasari, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Azzura%20House%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJF0x1dgBfZS4Rud7v254uvpM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Azzura%20House%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJF0x1dgBfZS4Rud7v254uvpM",
+   "tags": [
+    "Penginapan"
+   ],
+   "desc": "Penginapan di Baturraden."
+  },
+  {
+   "id": "ap93",
+   "name": "Villa kelg. Theo's Baturraden",
+   "category": "stay",
+   "area": "Baturraden",
+   "address": "Jl. Raya Desa Kemutug Lor, RT.004/RW.003, Dusun II Dukuh, Kemutug Lor, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Villa%20kelg.%20Theo's%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJo4DdQYL1by4RBs1hI-usuNg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa%20kelg.%20Theo's%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJo4DdQYL1by4RBs1hI-usuNg",
+   "tags": [
+    "Vila"
+   ],
+   "desc": "Vila di Baturraden, Jl. Raya Desa Kemutug Lor."
+  },
+  {
+   "id": "ap95",
+   "name": "Sunrise Villa",
+   "category": "stay",
+   "area": "Sumbang",
+   "address": "Dusun II, Banjarsari Kulon, Sumbang, Banyumas Regency, Central Java 53183, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Sunrise%20Villa%2C%20Sumbang%2C%20Banyumas&query_place_id=ChIJoWy5PgBfZS4RmLRS4TAtzKc",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sunrise%20Villa%2C%20Sumbang%2C%20Banyumas&query_place_id=ChIJoWy5PgBfZS4RmLRS4TAtzKc",
+   "tags": [
+    "Vila"
+   ],
+   "desc": "Vila di Sumbang."
+  },
+  {
+   "id": "ap97",
+   "name": "Griya Karangsuci Homestay",
+   "category": "stay",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Letjen Pol Soemarto VI, Jl. Gunung Dieng) Karangsuci No.459, Karangjambu, Purwanegara, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53127, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Griya%20Karangsuci%20Homestay%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJldzFLldeZS4RFIVKZ-O2Z8k",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Griya%20Karangsuci%20Homestay%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJldzFLldeZS4RFIVKZ-O2Z8k",
+   "tags": [
+    "Homestay"
+   ],
+   "desc": "Homestay di Purwokerto Utara, Jl. Letjen Pol Soemarto VI."
+  },
+  {
+   "id": "ap98",
+   "name": "Zavira House Purwokerto",
+   "category": "stay",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Jatisari No.68, Pakembaran, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53125, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Zavira%20House%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJay99AwBfZS4RzMKWkU2N5wg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Zavira%20House%20Purwokerto%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJay99AwBfZS4RzMKWkU2N5wg",
+   "tags": [
+    "Penginapan"
+   ],
+   "desc": "Penginapan di Purwokerto Utara, Jl. Jatisari No.68."
+  },
+  {
+   "id": "ap100",
+   "name": "Soto Sutri 1 Sokaraja",
+   "category": "food",
+   "area": "Sokaraja",
+   "address": "Jl. Pramuka No.09, Dusun II, Sokaraja Kulon, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "07.30–16.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Soto%20Sutri%201%20Sokaraja%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJfW1I5fRbZS4R0b5SBm0prWQ",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Soto%20Sutri%201%20Sokaraja%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJfW1I5fRbZS4R0b5SBm0prWQ",
+   "tags": [
+    "Soto"
+   ],
+   "desc": "Soto di Sokaraja, Jl. Pramuka No.09."
+  },
+  {
+   "id": "ap101",
+   "name": "Raja Soto Lama H.Suradi",
+   "category": "food",
+   "area": "Sokaraja",
+   "address": "Jl. Jend. Sudirman No.47, Dusun I, Sokaraja Tengah, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "07.30–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Raja%20Soto%20Lama%20H.Suradi%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJCWY0fY1bZS4RORErN-R3DT4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Raja%20Soto%20Lama%20H.Suradi%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJCWY0fY1bZS4RORErN-R3DT4",
+   "tags": [
+    "Soto"
+   ],
+   "desc": "Soto di Sokaraja, Jl. Jend. Sudirman No.47."
+  },
+  {
+   "id": "ap103",
+   "name": "Bakso & Soto \"Sami Asih\"",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "Jl. Pramuka No.23, Sodagaran, Purwokerto Kulon, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53141, Indonesia",
+   "hours": "Sen 09.00–20.30, Sel 09.00–20.30, Rab 09.00–20.30, Kam 09.00–20.30, Sab 09.00–20.30, Min 09.00–20.30",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bakso%20%26%20Soto%20%22Sami%20Asih%22%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=10359004",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bakso%20%26%20Soto%20%22Sami%20Asih%22%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=10359004",
+   "tags": [
+    "Bakso"
+   ],
+   "desc": "Bakso di Purwokerto Selatan, Jl. Pramuka No.23."
+  },
+  {
+   "id": "ap105",
+   "name": "Soto Belimbing",
+   "category": "food",
+   "area": "Sokaraja",
+   "address": "G7WP+4WF, Dusun I, Sokaraja Kulon, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "Sen 09.00–17.00, Sel 09.00–17.00, Rab 09.00–17.00, Kam 09.00–17.00, Jum 09.00–17.00, Sab 08.00–17.00, Min 09.00–14.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Soto%20Belimbing%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJ03pC6vRbZS4R8nmKPJFtDEU",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Soto%20Belimbing%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJ03pC6vRbZS4R8nmKPJFtDEU",
+   "tags": [
+    "Soto"
+   ],
+   "desc": "Soto di Sokaraja."
+  },
+  {
+   "id": "ap106",
+   "name": "Soto Kecik Sokaraja",
+   "category": "food",
+   "area": "Sokaraja",
+   "address": "Jl. Jend. Sudirman No.115, Dusun II Sokaraja Tengah, Sokaraja Tengah, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "00.00–24.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Soto%20Kecik%20Sokaraja%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJ2XJknYxbZS4RYTNP1OQz_aM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Soto%20Kecik%20Sokaraja%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJ2XJknYxbZS4RYTNP1OQz_aM",
+   "tags": [
+    "Soto"
+   ],
+   "desc": "Soto di Sokaraja, Jl. Jend. Sudirman No.115."
+  },
+  {
+   "id": "ap107",
+   "name": "Bakso dan Mie Ayam Ceker Pak Sariman Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "Jl. Perintis Kemerdekaan Jl. Sidanegara II No.18, Penisian, Purwokerto Kulon, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53141, Indonesia",
+   "hours": "09.30–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bakso%20dan%20Mie%20Ayam%20Ceker%20Pak%20Sariman%20Purwokerto%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJfU3hcQBfZS4RoMdOpibRv4w",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bakso%20dan%20Mie%20Ayam%20Ceker%20Pak%20Sariman%20Purwokerto%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJfU3hcQBfZS4RoMdOpibRv4w",
+   "tags": [
+    "Bakso"
+   ],
+   "desc": "Bakso di Purwokerto Selatan, Jl. Perintis Kemerdekaan Jl. Sidanegara II No.18."
+  },
+  {
+   "id": "ap108",
+   "name": "Mie Ayam Bakso Asli Wonogiri",
+   "category": "food",
+   "area": "Banyumas",
+   "address": "Jl. Pramuka Banyumas - Purwokerto Road No.4b, Mruyung, Sudagaran, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53192, Indonesia",
+   "hours": "10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20Bakso%20Asli%20Wonogiri%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJN84Lba1EZS4RVgs2CTEXVcw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20Bakso%20Asli%20Wonogiri%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJN84Lba1EZS4RVgs2CTEXVcw",
+   "tags": [
+    "Mie ayam"
+   ],
+   "desc": "Mie ayam di Banyumas, Jl. Pramuka Banyumas - Purwokerto Road No.4b."
+  },
+  {
+   "id": "ap109",
+   "name": "Mie Ayam & Bakso Tanjlig Pak Kisman",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "H6MH+CQJ, Karangjengkol, Sokanegara, Purwokerto Timur, Banyumas Regency, Central Java 53131, Indonesia",
+   "hours": "Sen 11.00–21.00, Sel 11.00–21.00, Rab 11.00–21.00, Kam 11.00–21.00, Sab 11.00–21.00, Min 10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20%26%20Bakso%20Tanjlig%20Pak%20Kisman%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJMx4q4l1eZS4RGNd03NSpQHU",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20%26%20Bakso%20Tanjlig%20Pak%20Kisman%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJMx4q4l1eZS4RGNd03NSpQHU",
+   "tags": [
+    "Mie ayam"
+   ],
+   "desc": "Mie ayam di Purwokerto Timur."
+  },
+  {
+   "id": "ap110",
+   "name": "Mi Ayam Pak Wanto Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "Jl. Pramuka No.18, Kongsen, Purwokerto Kulon, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53141, Indonesia",
+   "hours": "09.30–15.30",
+   "src": "https://www.google.com/maps/search/?api=1&query=Mi%20Ayam%20Pak%20Wanto%20Purwokerto%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJS5GJB4VeZS4R6dh2FlymV-0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mi%20Ayam%20Pak%20Wanto%20Purwokerto%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJS5GJB4VeZS4R6dh2FlymV-0",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Selatan, Jl. Pramuka No.18."
+  },
+  {
+   "id": "ap111",
+   "name": "Mie Ayam dan Bakso Tunggal Rasa",
+   "category": "food",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Prof. Dr. Suharso No.12, Glempang, Bancarkembar, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53115, Indonesia",
+   "hours": "10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20dan%20Bakso%20Tunggal%20Rasa%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJ53Cyt5JeZS4RayuyzojgXQ0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20dan%20Bakso%20Tunggal%20Rasa%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJ53Cyt5JeZS4RayuyzojgXQ0",
+   "tags": [
+    "Mie ayam"
+   ],
+   "desc": "Mie ayam di Purwokerto Utara, Jl. Prof. Dr. Suharso No.12."
+  },
+  {
+   "id": "ap112",
+   "name": "Bakso dan mie ayam lotus mersi",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Adipati Mersi No.21, Mersi, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53112, Indonesia",
+   "hours": "10.00–21.15",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bakso%20dan%20mie%20ayam%20lotus%20mersi%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJJ_x-ZAFfZS4RfjgBdYj51wk",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bakso%20dan%20mie%20ayam%20lotus%20mersi%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJJ_x-ZAFfZS4RfjgBdYj51wk",
+   "tags": [
+    "Bakso"
+   ],
+   "desc": "Bakso di Purwokerto Timur, Jl. Adipati Mersi No.21."
+  },
+  {
+   "id": "ap113",
+   "name": "Bakso Soto Mie Ayam Pak Yanto Pasar Pon",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "H6GC+JG8, Jalan Bumiayu-Purwokerto Rejasari, Pasiraja Kidul, Bantarsoka, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53133, Indonesia",
+   "hours": "09.00–21.15",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bakso%20Soto%20Mie%20Ayam%20Pak%20Yanto%20Pasar%20Pon%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJxzQMJW9eZS4R3_sIEUUQzpI",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bakso%20Soto%20Mie%20Ayam%20Pak%20Yanto%20Pasar%20Pon%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJxzQMJW9eZS4R3_sIEUUQzpI",
+   "tags": [
+    "Bakso"
+   ],
+   "desc": "Bakso di Purwokerto Barat, Jalan Bumiayu-Purwokerto Rejasari."
+  },
+  {
+   "id": "ap114",
+   "name": "Sate Kambing Pak Yani",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "H64Q+RJ7, Jl. Prof. M. Yamin Jl. M. Yamin Gg. VI, RT.5/RW.4, Karangklesem, Karangpucung, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53144, Indonesia",
+   "hours": "10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Pak%20Yani%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJD8jneyxcZS4RQx0LnZNatAY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Pak%20Yani%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJD8jneyxcZS4RQx0LnZNatAY",
+   "tags": [
+    "Sate"
+   ],
+   "desc": "Sate di Purwokerto Selatan, Jl. Prof. M. Yamin Jl. M. Yamin Gg. VI."
+  },
+  {
+   "id": "ap115",
+   "name": "Rumah Makan Sate Kambing Tiga Saudara",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Komisaris Bambang Suprapto No.44, Cigrobak, Purwokerto Lor, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "09.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Rumah%20Makan%20Sate%20Kambing%20Tiga%20Saudara%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJwz6GlZFeZS4R_82fwWLA_5w",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rumah%20Makan%20Sate%20Kambing%20Tiga%20Saudara%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJwz6GlZFeZS4R_82fwWLA_5w",
+   "tags": [
+    "Sate"
+   ],
+   "desc": "Sate di Purwokerto Timur, Jl. Komisaris Bambang Suprapto No.44."
+  },
+  {
+   "id": "ap116",
+   "name": "Sate Kambing Hot Plate Dua Saudara",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "Jl. Yos Sudarso No.4, Pagedangan, Rejasari, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53134, Indonesia",
+   "hours": "09.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Hot%20Plate%20Dua%20Saudara%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJPTIR5RReZS4Rv9u127BtSwY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Hot%20Plate%20Dua%20Saudara%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJPTIR5RReZS4Rv9u127BtSwY",
+   "tags": [
+    "Sate"
+   ],
+   "desc": "Sate di Purwokerto Barat, Jl. Yos Sudarso No.4."
+  },
+  {
+   "id": "ap118",
+   "name": "Sate Kambing Muda Khas Randudongkal",
+   "category": "food",
+   "area": "Banyumas",
+   "address": "Jl. Pramuka Banyumas - Purwokerto Road, Karangpucung, Kejawar, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53192, Indonesia",
+   "hours": "Sen 10.00–21.00, Sel 10.00–21.00, Rab 10.00–21.00, Kam 10.00–21.00, Sab 10.00–21.00, Min 10.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Muda%20Khas%20Randudongkal%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJXc-cEgBFZS4R9DvlKPht_eg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Muda%20Khas%20Randudongkal%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJXc-cEgBFZS4R9DvlKPht_eg",
+   "tags": [
+    "Sate"
+   ],
+   "desc": "Sate di Banyumas, Jl. Pramuka Banyumas - Purwokerto Road."
+  },
+  {
+   "id": "ap119",
+   "name": "Sate Kambing Suhada",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "H6CV+FG8, Kongsen, Purwokerto Kulon, Purwokerto Selatan, Banyumas Regency, Central Java 53141, Indonesia",
+   "hours": "Sen 16.30–23.00, Sel 16.30–23.00, Rab 16.30–23.00, Kam 16.30–23.00, Jum 16.30–23.00, Sab 16.30–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Suhada%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJFyZFpYVeZS4RRM3IKC_2hS8",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sate%20Kambing%20Suhada%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJFyZFpYVeZS4RRM3IKC_2hS8",
+   "tags": [
+    "Sate"
+   ],
+   "desc": "Sate di Purwokerto Selatan."
+  },
+  {
+   "id": "ap120",
+   "name": "Warung Sate Sawunggalih Banaran",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "Jl. Yos Sudarso No.30, Dusun I, Pasir Kidul, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53135, Indonesia",
+   "hours": "06.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Warung%20Sate%20Sawunggalih%20Banaran%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJqWssOBReZS4RF2-mIiua2go",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Warung%20Sate%20Sawunggalih%20Banaran%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJqWssOBReZS4RF2-mIiua2go",
+   "tags": [
+    "Sate"
+   ],
+   "desc": "Sate di Purwokerto Barat, Jl. Yos Sudarso No.30."
+  },
+  {
+   "id": "ap121",
+   "name": "Furama Chinese Food & Cuisine",
+   "category": "food",
+   "area": "Purwokerto Utara",
+   "address": "Ruko, Permata Hijau Raya Jl. Dr. Angka No.8-9, Glempang, Bancarkembar, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53121, Indonesia",
+   "hours": "Sel 10.00–22.00, Rab 10.00–22.00, Kam 10.00–22.00, Jum 10.00–22.00, Sab 10.00–22.00, Min 07.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Furama%20Chinese%20Food%20%26%20Cuisine%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=6354449",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Furama%20Chinese%20Food%20%26%20Cuisine%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=6354449",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Utara."
+  },
+  {
+   "id": "ap122",
+   "name": "Ta Wan - Rita SuperMall Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Jend. Soedirman No.296 Ground Floor, Pereng, Sokanegara, Purwokerto Timur, Banyumas Regency, Central Java 53116, Indonesia",
+   "hours": "10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ta%20Wan%20-%20Rita%20SuperMall%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJgwSvLJdfZS4Rs1fNMt7Wafw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ta%20Wan%20-%20Rita%20SuperMall%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJgwSvLJdfZS4Rs1fNMt7Wafw",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Timur, Jl. Jend. Soedirman No.296 Ground Floor."
+  },
+  {
+   "id": "ap123",
+   "name": "RM. Cahaya Mas Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Overste Isdiman No.10, Cigrobak, Purwokerto Lor, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "Sen 09.00–14.00, Sel 09.00–14.00, Rab 09.00–14.00, Kam 09.00–14.00, Jum 09.00–14.00, Sab 09.00–14.00, Min 09.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=RM.%20Cahaya%20Mas%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=5970258",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=RM.%20Cahaya%20Mas%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=5970258",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Timur, Jl. Overste Isdiman No.10."
+  },
+  {
+   "id": "ap125",
+   "name": "Tjiega bakmie dan kopi",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Kranji No.42, Brubahan, Purwanegara, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53116, Indonesia",
+   "hours": "10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Tjiega%20bakmie%20dan%20kopi%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJTy8XOGpfZS4R7BMlnVXDmwo",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tjiega%20bakmie%20dan%20kopi%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJTy8XOGpfZS4R7BMlnVXDmwo",
+   "tags": [
+    "Bakmi"
+   ],
+   "desc": "Bakmi di Purwokerto Timur, Jl. Kranji No.42."
+  },
+  {
+   "id": "ap126",
+   "name": "Kubaro Dimsum & Pangsit",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "Jl. B K R, Pesayangan, Kedungwuluh, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53131, Indonesia",
+   "hours": "Sen 17.00–21.00, Sel 17.00–21.00, Rab 17.00–21.00, Kam 17.00–21.00, Jum 17.00–21.00, Sab 17.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kubaro%20Dimsum%20%26%20Pangsit%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJTfjMIZhfZS4Re7-KD4nu17E",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kubaro%20Dimsum%20%26%20Pangsit%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJTfjMIZhfZS4Re7-KD4nu17E",
+   "tags": [
+    "Dimsum"
+   ],
+   "desc": "Dimsum di Purwokerto Barat, Jl. B K R."
+  },
+  {
+   "id": "ap127",
+   "name": "Tjemara Noodle Bar - Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Gg. Bulu Tangkis No.11, Mangunjaya, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Tjemara%20Noodle%20Bar%20-%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJyTvLJY9fZS4RoHL5qi0OCgU",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tjemara%20Noodle%20Bar%20-%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJyTvLJY9fZS4RoHL5qi0OCgU",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Timur."
+  },
+  {
+   "id": "ap128",
+   "name": "Gudeg Besek \"Pak Bima\"",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Supriyadi Gg. Satria No.3, Sokayasa, Purwokerto Wetan, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53146, Indonesia",
+   "hours": "05.30–12.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Besek%20%22Pak%20Bima%22%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=23703783",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Besek%20%22Pak%20Bima%22%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=23703783",
+   "tags": [
+    "Gudeg"
+   ],
+   "desc": "Gudeg di Purwokerto Timur, Jl. Supriyadi Gg. Satria No.3."
+  },
+  {
+   "id": "ap129",
+   "name": "Gudeg Bu Anik Pasar Wage",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Brigjen. Katamso No.135, Cigrobak, Purwokerto Lor, Purwokero, Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "00.00–10.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Bu%20Anik%20Pasar%20Wage%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=15055966",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Bu%20Anik%20Pasar%20Wage%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=15055966",
+   "tags": [
+    "Gudeg"
+   ],
+   "desc": "Gudeg di Purwokerto Timur, Jl. Brigjen. Katamso No.135."
+  },
+  {
+   "id": "ap130",
+   "name": "Gudeg Magelang Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jalan Jenderal Suprapto No.15 Purwokerto Kulon, Jl. Kauman Lama, Kauman Lama, Purwokerto Lor, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53141, Indonesia",
+   "hours": "06.00–15.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Magelang%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJYeEbY49eZS4RojUj52ILSy0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Magelang%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJYeEbY49eZS4RojUj52ILSy0",
+   "tags": [
+    "Gudeg"
+   ],
+   "desc": "Gudeg di Purwokerto Timur, Jalan Jenderal Suprapto No.15 Purwokerto Kulon."
+  },
+  {
+   "id": "ap131",
+   "name": "PECEL PINCUK Bpk. TOYIB",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "H776+RC3, Jl.Jensud Timur Utara Kantor Bulog Berkoh, Purwokerto Selatan, Berkoh, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53146, Indonesia",
+   "hours": "06.30–20.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=PECEL%20PINCUK%20Bpk.%20TOYIB%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJb1gaa6BeZS4RNJzEMKKmQnE",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=PECEL%20PINCUK%20Bpk.%20TOYIB%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJb1gaa6BeZS4RNJzEMKKmQnE",
+   "tags": [
+    "Pecel"
+   ],
+   "desc": "Pecel di Purwokerto Selatan, Jl.Jensud Timur Utara Kantor Bulog Berkoh."
+  },
+  {
+   "id": "ap132",
+   "name": "Gudeg Jogja Pak Dar",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "H6MM+M59, Jl. Dr. Angka, Karangjengkol, Sokanegara, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53115, Indonesia",
+   "hours": "05.00–16.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Jogja%20Pak%20Dar%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=18892137",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Jogja%20Pak%20Dar%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=18892137",
+   "tags": [
+    "Gudeg"
+   ],
+   "desc": "Gudeg di Purwokerto Timur, Jl. Dr. Angka."
+  },
+  {
+   "id": "ap133",
+   "name": "Warung Pecel & Mendoan Bu Slamet",
+   "category": "food",
+   "area": "Banyumas",
+   "address": "F7JV+VGC, Jl. Pramuka Banyumas - Purwokerto Road, Mruyung, Sudagaran, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53192, Indonesia",
+   "hours": "17.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Warung%20Pecel%20%26%20Mendoan%20Bu%20Slamet%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJR2C6S61EZS4Ru72FXNl_bjg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Warung%20Pecel%20%26%20Mendoan%20Bu%20Slamet%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJR2C6S61EZS4Ru72FXNl_bjg",
+   "tags": [
+    "Pecel"
+   ],
+   "desc": "Pecel di Banyumas, Jl. Pramuka Banyumas - Purwokerto Road."
+  },
+  {
+   "id": "ap134",
+   "name": "Gudeg Asli Kauman Lama",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "H6FX+J72, Jl. Kauman Lama, Kauman Lama, Purwokerto Lor, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "03.30–11.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Asli%20Kauman%20Lama%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJISrOGI1fZS4R0vWeuRzuPcw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Asli%20Kauman%20Lama%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJISrOGI1fZS4R0vWeuRzuPcw",
+   "tags": [
+    "Gudeg"
+   ],
+   "desc": "Gudeg di Purwokerto Timur, Jl. Kauman Lama."
+  },
+  {
+   "id": "ap135",
+   "name": "Warung Seafood Haji Soleh",
+   "category": "food",
+   "area": "Purwokerto Utara",
+   "address": "H6RP+PPW, Jl. Brigjend. Encung, Pakembaran, Bancarkembar, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53127, Indonesia",
+   "hours": "Sen 10.00–21.00, Sel 10.00–21.00, Rab 10.00–21.00, Kam 10.00–21.00, Jum 12.30–22.00, Sab 10.00–22.00, Min 10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Warung%20Seafood%20Haji%20Soleh%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJzSYVwvdeZS4RPBL1bJHu6XY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Warung%20Seafood%20Haji%20Soleh%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJzSYVwvdeZS4RPBL1bJHu6XY",
+   "tags": [
+    "Seafood"
+   ],
+   "desc": "Seafood di Purwokerto Utara, Jl. Brigjend. Encung."
+  },
+  {
+   "id": "ap137",
+   "name": "Seafood Mekar Sari",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "H7M3+VMM, Jl. DR. Soeparno, Arcawinangun, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53113, Indonesia",
+   "hours": "12.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Seafood%20Mekar%20Sari%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJtbxLQ-teZS4RGq0jv3qBuiw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Seafood%20Mekar%20Sari%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJtbxLQ-teZS4RGq0jv3qBuiw",
+   "tags": [
+    "Seafood"
+   ],
+   "desc": "Seafood di Purwokerto Timur, Jl. DR. Soeparno."
+  },
+  {
+   "id": "ap138",
+   "name": "Kampung Seafood Purwokerto",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Supriyadi, Sokayasa, Purwokerto Wetan, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53146, Indonesia",
+   "hours": "13.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kampung%20Seafood%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJ4TJqTABfZS4RQgmDp0jlSdE",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kampung%20Seafood%20Purwokerto%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJ4TJqTABfZS4RQgmDp0jlSdE",
+   "tags": [
+    "Seafood"
+   ],
+   "desc": "Seafood di Purwokerto Timur, Jl. Supriyadi."
+  },
+  {
+   "id": "ap139",
+   "name": "Ikan Bakar Sederhana",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "H65X+CRR, Jl. Hos. Notosuwiryo, Kruwet, Teluk, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53145, Indonesia",
+   "hours": "09.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ikan%20Bakar%20Sederhana%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJYwTGbiZcZS4Ro_B6FhPEFTg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ikan%20Bakar%20Sederhana%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJYwTGbiZcZS4Ro_B6FhPEFTg",
+   "tags": [
+    "Ikan bakar"
+   ],
+   "desc": "Ikan bakar di Purwokerto Selatan, Jl. Hos. Notosuwiryo."
+  },
+  {
+   "id": "ap140",
+   "name": "Dapur Kerang",
+   "category": "food",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Gn. Slamet, Pabuwaran, Grendeng, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53122, Indonesia",
+   "hours": "16.00–23.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Dapur%20Kerang%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJFay-QJNeZS4RW1KqMVEpYnE",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dapur%20Kerang%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJFay-QJNeZS4RW1KqMVEpYnE",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Utara, Jl. Gn. Slamet."
+  },
+  {
+   "id": "ap141",
+   "name": "Sawah Atok Restoran",
+   "category": "food",
+   "area": "Purwokerto Utara",
+   "address": "Jl. Profesor DR. HR Boenyamin No.163, Sumampir Wetan, Pabuaran, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53121, Indonesia",
+   "hours": "11.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Sawah%20Atok%20Restoran%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJX4bEPwBfZS4Rxb4qKlI17js",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sawah%20Atok%20Restoran%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJX4bEPwBfZS4Rxb4qKlI17js",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Utara, Jl. Profesor DR. HR Boenyamin No.163."
+  },
+  {
+   "id": "ap143",
+   "name": "Ayam Goreng Kalibogor",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "Jl. Yos Sudarso No.34, Pagedangan, Rejasari, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53134, Indonesia",
+   "hours": "10.00–20.30",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Kalibogor%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJKX6kTBZeZS4R0P9PijpcqGw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Kalibogor%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJKX6kTBZeZS4R0P9PijpcqGw",
+   "tags": [
+    "Ayam goreng"
+   ],
+   "desc": "Ayam goreng di Purwokerto Barat, Jl. Yos Sudarso No.34."
+  },
+  {
+   "id": "ap145",
+   "name": "Ayam Goreng Sae Niki",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Masjid No.8, Purwokerto, Sokanegara, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53115, Indonesia",
+   "hours": "09.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Sae%20Niki%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJw-IDZ55fZS4RTm9P2sbjb9g",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Sae%20Niki%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJw-IDZ55fZS4RTm9P2sbjb9g",
+   "tags": [
+    "Ayam goreng"
+   ],
+   "desc": "Ayam goreng di Purwokerto Timur, Jl. Masjid No.8."
+  },
+  {
+   "id": "ap146",
+   "name": "Ayam Goreng Oemah Wangi",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "Jl. Kyai H. Wahid Hasim No.95, Windusara, Karangklesem, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53144, Indonesia",
+   "hours": "11.00–21.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Oemah%20Wangi%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJozeeJwBdZS4R_KYqeJDAAac",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Oemah%20Wangi%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJozeeJwBdZS4R_KYqeJDAAac",
+   "tags": [
+    "Ayam goreng"
+   ],
+   "desc": "Ayam goreng di Purwokerto Selatan, Jl. Kyai H. Wahid Hasim No.95."
+  },
+  {
+   "id": "ap148",
+   "name": "Ayam Goreng Pajengsari",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "Jl. Mayjend. Sutoyo No.43, Sawangan, Kedungwuluh, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53131, Indonesia",
+   "hours": "Sen 10.00–21.00, Sel 10.00–21.00, Rab 10.00–21.00, Kam 10.00–21.00, Jum 10.00–21.00, Sab 10.00–22.00, Min 10.00–22.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Pajengsari%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJfwbC1tFfZS4RdwW_gbdpRoA",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Pajengsari%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJfwbC1tFfZS4RdwW_gbdpRoA",
+   "tags": [
+    "Ayam goreng"
+   ],
+   "desc": "Ayam goreng di Purwokerto Barat, Jl. Mayjend. Sutoyo No.43."
+  },
+  {
+   "id": "ap149",
+   "name": "Kedai Nasi Oplos AAH",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jalan Kombas Jl. Komisaris Bambang Suprapto Gg. 2, RT.002/RW.002, Mangunjaya, Purwokerto Lor, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53114, Indonesia",
+   "hours": "18.00–00.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kedai%20Nasi%20Oplos%20AAH%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJz84Y85FeZS4R_5aPrq2jH-E",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kedai%20Nasi%20Oplos%20AAH%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJz84Y85FeZS4R_5aPrq2jH-E",
+   "tags": [
+    "Rumah makan"
+   ],
+   "desc": "Rumah makan di Purwokerto Timur, Jalan Kombas Jl. Komisaris Bambang Suprapto Gg. 2."
+  },
+  {
+   "id": "ap150",
+   "name": "Nasi Goreng Nylekitho",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Penatusan No.33, Purwokerto Wetan, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53111, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Nylekitho%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJS5hxT51fZS4RAiSQfMVr_T0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Nylekitho%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJS5hxT51fZS4RAiSQfMVr_T0",
+   "tags": [
+    "Nasi goreng"
+   ],
+   "desc": "Nasi goreng di Purwokerto Timur, Jl. Penatusan No.33."
+  },
+  {
+   "id": "ap151",
+   "name": "Nasi Goreng Raos Jaya",
+   "category": "food",
+   "area": "Kembaran",
+   "address": "RS JIH, Jl. KH. Ahmad Dahlan Timur, Dusun I, Dukuhwaluh, Kec. Kembaran, Kabupaten Banyumas, Jawa Tengah 53113, Indonesia",
+   "hours": "19.00–01.30",
+   "src": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Raos%20Jaya%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJuRAxKR5fZS4R1tc7YD7uZIU",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Raos%20Jaya%2C%20Kembaran%2C%20Banyumas&query_place_id=ChIJuRAxKR5fZS4R1tc7YD7uZIU",
+   "tags": [
+    "Nasi goreng"
+   ],
+   "desc": "Nasi goreng di Kembaran, Jl. KH. Ahmad Dahlan Timur."
+  },
+  {
+   "id": "ap152",
+   "name": "Nasi Goreng Pak Maman (ex depan PLN)",
+   "category": "food",
+   "area": "Purwokerto Barat",
+   "address": "H6G9+J8P, Jl. Jend. Sudirman, Pasiraja Kidul, Bantarsoka, Kec. Purwokerto Bar., Kabupaten Banyumas, Jawa Tengah 53133, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Pak%20Maman%20(ex%20depan%20PLN)%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJ-6j4AABfZS4RZkWGf7XqdWw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Pak%20Maman%20(ex%20depan%20PLN)%2C%20Purwokerto%20Barat%2C%20Banyumas&query_place_id=ChIJ-6j4AABfZS4RZkWGf7XqdWw",
+   "tags": [
+    "Nasi goreng"
+   ],
+   "desc": "Nasi goreng di Purwokerto Barat, Jl. Jend. Sudirman."
+  },
+  {
+   "id": "ap153",
+   "name": "Nasi Goreng Suramadu",
+   "category": "food",
+   "area": "Purwokerto Timur",
+   "address": "Jl. Prof. Dr. Suharso, Arcawinangun, Kec. Purwokerto Tim., Kabupaten Banyumas, Jawa Tengah 53113, Indonesia",
+   "hours": "17.00–02.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Suramadu%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJJZVkopZeZS4R06NH_htVjkA",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Suramadu%2C%20Purwokerto%20Timur%2C%20Banyumas&query_place_id=ChIJJZVkopZeZS4R06NH_htVjkA",
+   "tags": [
+    "Nasi goreng"
+   ],
+   "desc": "Nasi goreng di Purwokerto Timur, Jl. Prof. Dr. Suharso."
+  },
+  {
+   "id": "ap155",
+   "name": "Nasi Goreng Margondak",
+   "category": "food",
+   "area": "Purwokerto Selatan",
+   "address": "Gg. Perintis, Pancurawis, Purwokerto Kidul, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53147, Indonesia",
+   "hours": "18.15–03.00",
+   "src": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Margondak%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJZX48NidcZS4RNNPjHQPlG6c",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Goreng%20Margondak%2C%20Purwokerto%20Selatan%2C%20Banyumas&query_place_id=ChIJZX48NidcZS4RNNPjHQPlG6c",
+   "tags": [
+    "Nasi goreng"
+   ],
+   "desc": "Nasi goreng di Purwokerto Selatan."
+  },
+  {
+   "id": "ap159",
+   "name": "Curug Kanesia",
+   "category": "tour",
+   "area": "Baturraden",
+   "address": "M6JJ+R4W, Dusun II Dukuh, Karangmangu, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Curug%20Kanesia%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJY4T6bwH1by4RF-MNBhTZvxA",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Curug%20Kanesia%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJY4T6bwH1by4RF-MNBhTZvxA",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Baturraden."
+  },
+  {
+   "id": "ap161",
+   "name": "Bhumi Bambu Baturraden",
+   "category": "tour",
+   "area": "Baturraden",
+   "address": "Dusun II, Karangsalam, Baturaden, Banyumas Regency, Central Java 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bhumi%20Bambu%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJu6MPMir1by4RpDuroLCAVpY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bhumi%20Bambu%20Baturraden%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJu6MPMir1by4RpDuroLCAVpY",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Baturraden."
+  },
+  {
+   "id": "ap162",
+   "name": "Wisata & Gubug Curug Grojogan Ratu",
+   "category": "tour",
+   "area": "Baturraden",
+   "address": "M6PQ+GJ2, Dusun II, Karangsalam, Kec. Baturaden, Kabupaten Banyumas, Jawa Tengah 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Wisata%20%26%20Gubug%20Curug%20Grojogan%20Ratu%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJcUNGLKv1by4RIDyystmFPhw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wisata%20%26%20Gubug%20Curug%20Grojogan%20Ratu%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJcUNGLKv1by4RIDyystmFPhw",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Baturraden."
+  },
+  {
+   "id": "ap166",
+   "name": "The Nice Playland Purwokerto",
+   "category": "tour",
+   "area": "Sokaraja",
+   "address": "Jl. Suparjo Rustam No.5, Dusun III, Sokaraja Kulon, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=The%20Nice%20Playland%20Purwokerto%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJT1NqVgBdZS4RIQ3pY16b8qI",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Nice%20Playland%20Purwokerto%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJT1NqVgBdZS4RIQ3pY16b8qI",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Sokaraja, Jl. Suparjo Rustam No.5."
+  },
+  {
+   "id": "ap170",
+   "name": "Wisata Buken",
+   "category": "tour",
+   "area": "Sumbang",
+   "address": "Jl. Banjarsari Kulon, Dusun II, Banjarsari Kulon, Kec. Sumbang, Kabupaten Banyumas, Jawa Tengah 53183, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Wisata%20Buken%2C%20Sumbang%2C%20Banyumas&query_place_id=ChIJ_____3xfZS4RvLrKab7uM4w",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wisata%20Buken%2C%20Sumbang%2C%20Banyumas&query_place_id=ChIJ_____3xfZS4RvLrKab7uM4w",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Sumbang, Jl. Banjarsari Kulon."
+  },
+  {
+   "id": "ap171",
+   "name": "Desa Wisata Tambaknegara",
+   "category": "tour",
+   "area": "Rawalo",
+   "address": "Gunung, Tambaknegara, Rawalo, Banyumas Regency, Central Java 53173, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Tambaknegara%2C%20Rawalo%2C%20Banyumas&query_place_id=ChIJu0jFWp9DZS4RoPyGQ8Ri5Hg",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Tambaknegara%2C%20Rawalo%2C%20Banyumas&query_place_id=ChIJu0jFWp9DZS4RoPyGQ8Ri5Hg",
+   "tags": [
+    "Desa wisata"
+   ],
+   "desc": "Desa wisata di Rawalo."
+  },
+  {
+   "id": "ap172",
+   "name": "Kolam Renang dan Outbound Joglo Jembaran Purwokerto",
+   "category": "tour",
+   "area": "Kedungbanteng",
+   "address": "komplek persawahan, RT.03/RW.04, Dusun I, Karangnangka, Kec. Kedungbanteng, Kabupaten Banyumas, Jawa Tengah 53152, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kolam%20Renang%20dan%20Outbound%20Joglo%20Jembaran%20Purwokerto%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJQ65k56lfZS4Rb5SK-8QRwv8",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kolam%20Renang%20dan%20Outbound%20Joglo%20Jembaran%20Purwokerto%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJQ65k56lfZS4Rb5SK-8QRwv8",
+   "tags": [
+    "Kolam renang"
+   ],
+   "desc": "Kolam renang di Kedungbanteng."
+  },
+  {
+   "id": "ap173",
+   "name": "Desa Wisata Pekunden",
+   "category": "tour",
+   "area": "Banyumas",
+   "address": "Sekolah Dasar Negeri Pakunden, Jl. Jaya Sirayu No.71, Pekunden Tengah, Pekunden, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53192, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Pekunden%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJMfrkuGxbZS4RPNLfJKgTcQQ",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Pekunden%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJMfrkuGxbZS4RPNLfJKgTcQQ",
+   "tags": [
+    "Desa wisata"
+   ],
+   "desc": "Desa wisata di Banyumas, Jl. Jaya Sirayu No.71."
+  },
+  {
+   "id": "ap174",
+   "name": "Wana Pramuka",
+   "category": "tour",
+   "area": "Cilongok",
+   "address": "J5Q6+WJQ, desa, Dusun III, Sokawera, Kec. Cilongok, Kabupaten Banyumas, Jawa Tengah 53162, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Wana%20Pramuka%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJwwiSc6phZS4RMXaf8aBDGv0",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wana%20Pramuka%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJwwiSc6phZS4RMXaf8aBDGv0",
+   "tags": [
+    "Kemah"
+   ],
+   "desc": "Kemah di Cilongok."
+  },
+  {
+   "id": "ap175",
+   "name": "Wisata Pereng Cilongok",
+   "category": "tour",
+   "area": "Cilongok",
+   "address": "Jl. Bedolan, Kalimanggis Utara, Cilongok, Kec. Cilongok, Kabupaten Banyumas, Jawa Tengah 53162, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Wisata%20Pereng%20Cilongok%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJJQCKRDNhZS4RPnAwp8iLOx4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wisata%20Pereng%20Cilongok%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJJQCKRDNhZS4RPnAwp8iLOx4",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Cilongok, Jl. Bedolan."
+  },
+  {
+   "id": "ap176",
+   "name": "CAUB (Camp Area Umbul Bengkok)",
+   "category": "tour",
+   "area": "Baturraden",
+   "address": "Dusun II, Karangsalam, Baturaden, Banyumas Regency, Central Java 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=CAUB%20(Camp%20Area%20Umbul%20Bengkok)%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJa0TYWG71by4R9mLJyZ6QBcs",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=CAUB%20(Camp%20Area%20Umbul%20Bengkok)%2C%20Baturraden%2C%20Banyumas&query_place_id=ChIJa0TYWG71by4R9mLJyZ6QBcs",
+   "tags": [
+    "Kemah"
+   ],
+   "desc": "Kemah di Baturraden."
+  },
+  {
+   "id": "ap179",
+   "name": "Baturraden Adventure Forest",
+   "category": "tour",
+   "area": "Baturraden",
+   "address": "Dusun II Pandak, Karangsalam, Baturaden, Banyumas Regency, Central Java 53151, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Baturraden%20Adventure%20Forest%2C%20Baturraden%2C%20Banyumas&query_place_id=8647350",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Baturraden%20Adventure%20Forest%2C%20Baturraden%2C%20Banyumas&query_place_id=8647350",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Baturraden."
+  },
+  {
+   "id": "ap181",
+   "name": "TamanBK Watu Blencong",
+   "category": "tour",
+   "area": "Kedungbanteng",
+   "address": "Dusun lll peninis RT.02/05, Dusun III, Windujaya, Kec. Kedungbanteng, Kabupaten Banyumas, Jawa Tengah 53152, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=TamanBK%20Watu%20Blencong%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJh80SrIj1by4RBDdvlfICbxo",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=TamanBK%20Watu%20Blencong%2C%20Kedungbanteng%2C%20Banyumas&query_place_id=ChIJh80SrIj1by4RBDdvlfICbxo",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Kedungbanteng."
+  },
+  {
+   "id": "ap182",
+   "name": "Arcelio Aquapark",
+   "category": "tour",
+   "area": "Purwokerto Utara",
+   "address": "Jl.HR Bunyamin, Pakembaran, Bancarkembar, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53121, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Arcelio%20Aquapark%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJWzqDCyBfZS4RoNiKMr9QDms",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arcelio%20Aquapark%2C%20Purwokerto%20Utara%2C%20Banyumas&query_place_id=ChIJWzqDCyBfZS4RoNiKMr9QDms",
+   "tags": [
+    "Kolam renang"
+   ],
+   "desc": "Kolam renang di Purwokerto Utara, Jl.HR Bunyamin."
+  },
+  {
+   "id": "ap183",
+   "name": "Curug Ceheng Purwokerto",
+   "category": "tour",
+   "area": "Sumbang",
+   "address": "M7G7+HJG, Gandatapa I, Gandatapa, Kec. Sumbang, Kabupaten Banyumas, Jawa Tengah 53183, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Curug%20Ceheng%20Purwokerto%2C%20Sumbang%2C%20Banyumas&query_place_id=ChIJRYWqfcb1by4RfNfp5rlqNjw",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Curug%20Ceheng%20Purwokerto%2C%20Sumbang%2C%20Banyumas&query_place_id=ChIJRYWqfcb1by4RfNfp5rlqNjw",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Sumbang."
+  },
+  {
+   "id": "ap187",
+   "name": "Museum Pusaka Dawuhan",
+   "category": "tour",
+   "area": "Banyumas",
+   "address": "F7M4+M74, Curug, Binangun, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53192, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Museum%20Pusaka%20Dawuhan%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJ2U5dt8tcZS4RbM2E_viyXlA",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museum%20Pusaka%20Dawuhan%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJ2U5dt8tcZS4RbM2E_viyXlA",
+   "tags": [
+    "Sejarah"
+   ],
+   "desc": "Sejarah di Banyumas."
+  },
+  {
+   "id": "ap188",
+   "name": "Bale Pustaka",
+   "category": "tour",
+   "area": "Kebasen",
+   "address": "F6XH+54H, Kalibacin, Mandirancan, Kec. Kebasen, Kabupaten Banyumas, Jawa Tengah 53172, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Bale%20Pustaka%2C%20Kebasen%2C%20Banyumas&query_place_id=ChIJNU8iSiJdZS4R3DfI-P_UhmY",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bale%20Pustaka%2C%20Kebasen%2C%20Banyumas&query_place_id=ChIJNU8iSiJdZS4R3DfI-P_UhmY",
+   "tags": [
+    "Sejarah"
+   ],
+   "desc": "Sejarah di Kebasen."
+  },
+  {
+   "id": "ap190",
+   "name": "Museum Prasejarah Sokaraja Kidul",
+   "category": "tour",
+   "area": "Sokaraja",
+   "address": "Jl. Amad II No.184, Dusun II Sokaraja Kidul, Sokaraja Kidul, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Museum%20Prasejarah%20Sokaraja%20Kidul%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJB3w8GQBbZS4R1yRYcTSzU9A",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museum%20Prasejarah%20Sokaraja%20Kidul%2C%20Sokaraja%2C%20Banyumas&query_place_id=ChIJB3w8GQBbZS4R1yRYcTSzU9A",
+   "tags": [
+    "Sejarah"
+   ],
+   "desc": "Sejarah di Sokaraja, Jl. Amad II No.184."
+  },
+  {
+   "id": "ap191",
+   "name": "Kepatihan Banyumas",
+   "category": "tour",
+   "area": "Banyumas",
+   "address": "Jl. Kulon No.13, RT.05/RW.02, Mruyung, Sudagaran, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53192, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kepatihan%20Banyumas%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJTwQtHFNbZS4R-jzqZLQAds4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kepatihan%20Banyumas%2C%20Banyumas%2C%20Banyumas&query_place_id=ChIJTwQtHFNbZS4R-jzqZLQAds4",
+   "tags": [
+    "Sejarah"
+   ],
+   "desc": "Sejarah di Banyumas, Jl. Kulon No.13."
+  },
+  {
+   "id": "ap195",
+   "name": "Staychil Gununglurah",
+   "category": "tour",
+   "area": "Cilongok",
+   "address": "J5P3+W68, Dusun III, Gununglurah, Kec. Cilongok, Kabupaten Banyumas, Jawa Tengah 53162, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Staychil%20Gununglurah%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJPQmXFgBhZS4RulzRTdV82u4",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Staychil%20Gununglurah%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJPQmXFgBhZS4RulzRTdV82u4",
+   "tags": [
+    "Rekreasi"
+   ],
+   "desc": "Rekreasi di Cilongok."
+  },
+  {
+   "id": "ap196",
+   "name": "Kolam Renang Karang Tirta",
+   "category": "tour",
+   "area": "Cilongok",
+   "address": "Jalan Curug Cipendok Lebaksiu, Dusun I Karangtengah, Karangtengah, Kec. Cilongok, Kabupaten Banyumas, Jawa Tengah 53162, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Kolam%20Renang%20Karang%20Tirta%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJ_5meUS5hZS4RMcwiozahJcM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kolam%20Renang%20Karang%20Tirta%2C%20Cilongok%2C%20Banyumas&query_place_id=ChIJ_5meUS5hZS4RMcwiozahJcM",
+   "tags": [
+    "Kolam renang"
+   ],
+   "desc": "Kolam renang di Cilongok, Jalan Curug Cipendok Lebaksiu."
+  },
+  {
+   "id": "ap197",
+   "name": "Curug Nangga",
+   "category": "tour",
+   "area": "Pekuncen",
+   "address": "J2JP+VJ9, Hutan, Petahunan, Kec. Pekuncen, Kabupaten Banyumas, Jawa Tengah 53164, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Curug%20Nangga%2C%20Pekuncen%2C%20Banyumas&query_place_id=ChIJLZUcoYNiZS4RpilZyRgMtlQ",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Curug%20Nangga%2C%20Pekuncen%2C%20Banyumas&query_place_id=ChIJLZUcoYNiZS4RpilZyRgMtlQ",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Pekuncen."
+  },
+  {
+   "id": "ap198",
+   "name": "Curug Gong",
+   "category": "tour",
+   "area": "Jatilawang",
+   "address": "C4J8+RGM, Jl. Mudal, Kalisalak, Pekuncen, Kec. Jatilawang, Kabupaten Banyumas, Jawa Tengah 53174, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Curug%20Gong%2C%20Jatilawang%2C%20Banyumas&query_place_id=ChIJb5g4W39pZS4R1ir6a8Vznak",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Curug%20Gong%2C%20Jatilawang%2C%20Banyumas&query_place_id=ChIJb5g4W39pZS4R1ir6a8Vznak",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Jatilawang, Jl. Mudal."
+  },
+  {
+   "id": "ap199",
+   "name": "Curug Kali Kawung",
+   "category": "tour",
+   "area": "Pekuncen",
+   "address": "M3PM+9RQ, Hutan, Krajan, Kec. Pekuncen, Kabupaten Banyumas, Jawa Tengah 53164, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Curug%20Kali%20Kawung%2C%20Pekuncen%2C%20Banyumas&query_place_id=ChIJ1dKSsHuJby4RQzm-jUow0to",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Curug%20Kali%20Kawung%2C%20Pekuncen%2C%20Banyumas&query_place_id=ChIJ1dKSsHuJby4RQzm-jUow0to",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Pekuncen."
+  },
+  {
+   "id": "ap201",
+   "name": "Curug Penganten",
+   "category": "tour",
+   "area": "Pekuncen",
+   "address": "J2JJ+XF2, Hutan, Petahunan, Kec. Pekuncen, Kabupaten Banyumas, Jawa Tengah 53164, Indonesia",
+   "hours": "",
+   "src": "https://www.google.com/maps/search/?api=1&query=Curug%20Penganten%2C%20Pekuncen%2C%20Banyumas&query_place_id=ChIJeyU60mJjZS4RczU2sCWxLDc",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Curug%20Penganten%2C%20Pekuncen%2C%20Banyumas&query_place_id=ChIJeyU60mJjZS4RczU2sCWxLDc",
+   "tags": [
+    "Air terjun"
+   ],
+   "desc": "Air terjun di Pekuncen."
+  }
+ ],
+ "news": [
+  [
+   "Des 2026",
+   "Pembangunan",
+   "Margasana–Menganti dan Tumiyang–Menggala mendekati tahap akhir",
+   "Dua ruas jalan daerah masuk program IJD. Target pada laporan ini adalah akhir Desember, sementara penyelesaian masih perlu dikonfirmasi.",
+   "https://radarbanyumas.disway.id/purwokerto/read/158733/dua-ruas-jalan-ijd-di-banyumas-hampir-rampung-perbaikan-akses-penopang-ketahanan-pangan",
+   "",
+   "Pengerjaan",
+   "Jalan Margasana Menganti"
+  ],
+  [
+   "1 Des 2026",
+   "Pembangunan",
+   "Pasar Sokaraja membenahi atap dan drainase",
+   "Pekerjaan di pasar mencakup bagian atas bangunan serta saluran air. Pedagang dan pembeli bisa mengecek akses terbaru ke pengelola pasar.",
+   "https://banyumasekspres.id/revitalisasi-pasar-sokaraja-banyumas-habiskan-rp5-miliar-atap-hingga-drainase-diperbaiki/",
+   "",
+   "Revitalisasi",
+   "Pasar Sokaraja"
+  ],
+  [
+   "2026",
+   "Wisata",
+   "Banyumas bersiap menyambut wisatawan akhir tahun",
+   "Dinas pariwisata menyiapkan destinasi untuk periode Natal dan Tahun Baru. Periksa pengumuman pengelola sebelum berangkat.",
+   "https://jateng.antaranews.com/berita/653227/banyumas-menyiapkan-destinasi-wisata-sambut-libur-natal-dan-tahun-baru",
+   "",
+   "Persiapan",
+   ""
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Titik pengumpulan sampah disiapkan di alun-alun",
+   "Fasilitas ini dirancang untuk menerima sampah anorganik yang sudah dipilah. Jadwal layanan belum terkonfirmasi dalam laporan ini.",
+   "https://rri.co.id/purwokerto/regional/2827370/waste-station-alun-alun-purwokerto-disambut-positif-siap-diresmikan-november",
+   "",
+   "Direncanakan",
+   "Alun-Alun Purwokerto"
+  ],
+  [
+   "17 Okt 2026",
+   "Pembangunan",
+   "Gedung dua madrasah memasuki tahap interior",
+   "Bangunan MAN 1 dan MAN 2 Banyumas telah berdiri. Penataan bagian dalam masih berlanjut saat berita ini terbit.",
+   "https://banyumasekspres.id/pembangunan-gedung-man-1-dan-man-2-banyumas-selesai-interior-masih-disempurnakan/",
+   "",
+   "Penyelesaian",
+   "MAN 1 Banyumas"
+  ],
+  [
+   "16 Okt 2026",
+   "Pembangunan",
+   "Jalur pejalan kaki di sekitar RS Margono ditata",
+   "Penataan trotoar di kawasan rumah sakit mengambil inspirasi dari Malioboro. Laporan menyebut anggaran sekitar Rp2,1 miliar.",
+   "https://banyumasekspres.id/trotoar-rsms-purwokerto-ditata-ala-malioboro-proyek-habiskan-rp21-miliar/",
+   "",
+   "Pengerjaan",
+   "RSUD Margono Soekarjo"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Laboratorium IPA baru untuk SMPN 8",
+   "Sekolah menyiapkan pengganti laboratorium lama. APBD Banyumas mengalokasikan Rp320 juta pada tahap pertama.",
+   "https://banyumasekspres.id/lab-ipa-smp-negeri-8-purwokerto-dibangun-tahap-pertama-dianggarkan-320-juta/",
+   "",
+   "Tahap awal",
+   "SMP Negeri 8 Purwokerto"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Penataan Jalan Vihara dimulai dari drainase",
+   "DPU mengawali pembenahan jalur pedestrian dekat Pasar Wage dengan menata saluran air di Jalan Vihara.",
+   "https://radarbanyumas.disway.id/amp/155886/infrastuktur-jalan-vihara-purwokerto-mulai-ditata-lebih-nyaman-bagi-pejalan-kaki",
+   "",
+   "Tahap awal",
+   "Jalan Vihara Purwokerto"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Pembangunan SMPN 10 rampung dalam empat tahap",
+   "Ruang kelas dan laboratorium menjadi bagian dari tahap terakhir pembangunan sekolah ini.",
+   "https://banyumasekspres.id/smpn-10-purwokerto-resmi-rampung-dibangun-tahap-iv-tambah-rkb-dan-laboratorium/",
+   "",
+   "Selesai",
+   "SMP Negeri 10 Purwokerto"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Penataan pedagang di Jalan Bung Karno masuk rencana",
+   "Pemkab mengusulkan kawasan kolam retensi untuk menampung pedagang. Lokasi berjualan saat ini perlu dicek langsung.",
+   "https://radarbanyumas.disway.id/purwokerto/read/155201/565-pedagang-bung-karno-bakal-ditata-pemkab-relokasi-pkl-ke-kolam-retensi-banyumas",
+   "",
+   "Direncanakan",
+   "Jalan Bung Karno Purwokerto"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Pekerjaan Jembatan Lopasir dimulai",
+   "Pembangunan ini ditujukan untuk memulihkan akses antara Desa Adisara dan Karanglewas setelah jembatan lama runtuh.",
+   "https://www.banyumaskab.go.id/detail/berita2/321",
+   "",
+   "Tahap awal",
+   "Adisara Jatilawang"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Joglo Pasanggrahan Hayati diresmikan di Unsoed",
+   "Fakultas Biologi mendapatkan ruang kegiatan baru berbentuk joglo. Untuk berkunjung, cek akses dengan pihak kampus.",
+   "https://banyumas.suaramerdeka.com/pendidikan/0917225493/rektor-unsoed-resmikan-joglo-pasanggrahan-hayati-di-fakultas-biologi",
+   "",
+   "Diresmikan",
+   "Fakultas Biologi Unsoed"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Penggantian Jembatan Pelus diusulkan",
+   "DPU mengajukan penggantian jembatan di ruas Jalan Senopati, Purwokerto Timur, ke Kementerian Pekerjaan Umum. Belum ada jadwal konstruksi pada laporan ini.",
+   "https://jateng.bpk.go.id/jembatan-sungai-pelus-purwokerto-timur-bakal-diganti-dpu-banyumas-ajukan-anggaran-15-miliar/",
+   "",
+   "Usulan",
+   "Jalan Senopati Purwokerto"
+  ],
+  [
+   "20 Apr 2026",
+   "Pembangunan",
+   "Area rumput alun-alun dibuka untuk pengunjung",
+   "Pengunjung bisa menggunakan area rumput saat kebijakan ini diumumkan. Perhatikan tanda pembatas dan petunjuk petugas di lapangan.",
+   "https://rri.co.id/purwokerto/regional/2347461/area-rumput-alun-alun-purwokerto-dibuka-dijaga-ya",
+   "",
+   "Dibuka",
+   "Alun-Alun Purwokerto"
+  ],
+  [
+   "2026",
+   "Pembangunan",
+   "Kelanjutan pembangunan masjid di Jalan Bung Karno",
+   "Pemkab merencanakan kelanjutan pekerjaan masjid di depan kawasan Menara Teratai. Rencana pendanaan belum menjadi tanggal pembukaan.",
+   "https://www.suaramerdeka.com/jawa-tengah/0416877713/pemkab-banyumas-siapkan-rp-100-miliar-untuk-lanjutkan-proyek-masjid-di-purwokerto-nama-baru-sedang-dipertimbangkan",
+   "",
+   "Direncanakan",
+   "Masjid Seribu Bulan Purwokerto"
+  ]
+ ]
+}

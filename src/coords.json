@@ -1,0 +1,38 @@
+[
+  {
+    "id": "alun",
+    "lat": -7.424477,
+    "lng": 109.229916,
+    "src": "https://download.garuda.kemdikbud.go.id/article.php?article=2066186&title=Pencarian+Rute+Terbaik+pada+Obyek+Wisata+di+Kabupaten+Banyumas+Menggunakan+Algoritma+Genetika+Metode+TSP&val=7664#page=3"
+  },
+  {
+    "id": "bri",
+    "lat": -7.423794,
+    "lng": 109.225483,
+    "src": "https://download.garuda.kemdikbud.go.id/article.php?article=2066186&title=Pencarian+Rute+Terbaik+pada+Obyek+Wisata+di+Kabupaten+Banyumas+Menggunakan+Algoritma+Genetika+Metode+TSP&val=7664#page=3"
+  },
+  {
+    "id": "menara1",
+    "lat": -7.43145,
+    "lng": 109.23261,
+    "src": "https://mapcarta.com/id/N10015798855"
+  },
+  {
+    "id": "jenggala",
+    "lat": -7.309345,
+    "lng": 109.208878,
+    "src": "https://commons.wikimedia.org/wiki/File%3ACurug_Jenggala%2C_Kalipagu.jpg"
+  },
+  {
+    "id": "sunyi",
+    "lat": -7.30724,
+    "lng": 109.243196,
+    "src": "https://steller.co/p/telaga-sunyi-purwokerto-3y8Tt8tDs62FRSSUSRYG79x"
+  },
+  {
+    "id": "loka",
+    "lat": -7.313387,
+    "lng": 109.229016,
+    "src": "https://dolanbanyumas.banyumaskab.go.id/objek_wisata/detail?o=lokawisata-baturraden"
+  }
+]

@@ -1,0 +1,710 @@
+[
+  {
+    "id": "food-soto-sutri-2",
+    "name": "Soto Sutri 2",
+    "area": "Sokaraja",
+    "address": "Jl. Pramuka No. 24, Sokaraja Kulon, Sokaraja",
+    "desc": "Potongan sapi, tauge dan kerupuk disiram kaldu. Tambahkan sambal kacang sedikit demi sedikit agar kuahnya tidak langsung kental.",
+    "tags": [
+      "Soto",
+      "Khas Banyumas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=soto-sutri-2-sokaraja",
+    "hours": "08.00–18.00 WIB",
+    "photo": "vp-f44.jpg",
+    "credit": "inibaru.id",
+    "photoUrl": "https://www.inibaru.id/kulinary/segarnya-soto-sutri-legenda-kuliner-sokaraja"
+  },
+  {
+    "id": "food-mampir-pawon",
+    "name": "Mampir Pawon",
+    "area": "Purwokerto Timur",
+    "address": "H7H2+JF4, Mangunjaya, Purwokerto Lor, Purwokerto Timur",
+    "desc": "Ambil sendiri nasi, sayur dan lauk dari prasmanan yang ditata seperti dapur rumah di desa.",
+    "tags": [
+      "Masakan Jawa",
+      "Prasmanan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=mampir-pawon-purwokerto",
+    "photo": "vp-newf1.jpg",
+    "credit": "kumparan.com",
+    "photoUrl": "https://kumparan.com/irma-dwiyanti/kenikmatan-mampir-pawon-tempat-makan-dengan-cita-rasa-khas-jawa-di-purwokerto-21w10qKVTdj"
+  },
+  {
+    "id": "food-kaliandra-baturraden",
+    "name": "Kaliandra Baturraden",
+    "area": "Baturraden",
+    "address": "Grumbul Sawangan, Dusun II, Karangtengah, Baturraden",
+    "desc": "Pilih saung atau meja terbuka dengan pemandangan lereng. Ada masakan Jawa dan menu Barat yang lebih ringan.",
+    "tags": [
+      "Masakan Jawa",
+      "Outdoor",
+      "Saung"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=kaliandra-baturraden",
+    "hours": "Selasa–Minggu 10.00–20.00 WIB",
+    "photo": "vp-f42.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner"
+  },
+  {
+    "id": "food-warung-sate-h-dori",
+    "name": "Warung Sate H. Dori",
+    "area": "Karanglewas",
+    "address": "Jl. Raya Karangkemiri No. 161, Karangkemiri, Karanglewas",
+    "desc": "Sate kambing menjadi menu utama warung di jalur Karangkemiri ini. Cocok untuk singgah saat melintas ke arah barat Purwokerto.",
+    "tags": [
+      "Sate",
+      "Kambing"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=warung-sate-bp-h-dori",
+    "hours": "09.00–21.00 WIB",
+    "photo": "vp-f31.jpg",
+    "credit": "tripadvisor.com",
+    "photoUrl": "https://www.tripadvisor.com/Restaurant_Review-g790290-d8027661-Reviews-Sate_Kambing_H_Dori-Purwokerto_Central_Java_Java.html"
+  },
+  {
+    "id": "food-lodeh-iwak-kali",
+    "name": "Lodeh Iwak Kali",
+    "area": "Purwokerto Selatan",
+    "address": "H69V+M3W, Karangbawang, Purwokerto Kulon, Purwokerto Selatan",
+    "desc": "Lauk ikan sungai dan semangkuk sayur lodeh jadi pasangan utama di warung bergaya pedesaan ini.",
+    "tags": [
+      "Ikan",
+      "Lodeh",
+      "Khas Banyumas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=lodeh-iwak-kali-purwokerto",
+    "photo": "vp-newf4.jpg",
+    "credit": "lemon8-app.com",
+    "photoUrl": "https://www.lemon8-app.com/%40mlakukulineran/7467123494321816081?region=id"
+  },
+  {
+    "id": "food-gubug-makan-mang-engking",
+    "name": "Gubug Makan Mang Engking",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Prof. Dr. HR Boenyamin No. 110, Pabuaran, Purwokerto Utara",
+    "desc": "Menu Sunda disajikan di gubuk-gubuk terpisah yang mengelilingi kolam ikan. Pilihan untuk makan bersama keluarga.",
+    "tags": [
+      "Masakan Sunda",
+      "Saung",
+      "Keluarga"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=gubug-makan-mang-engking",
+    "hours": "10.00–21.00 WIB",
+    "photo": "vp-f22.jpg",
+    "credit": "tripadvisor.com",
+    "photoUrl": "https://www.tripadvisor.com/Restaurant_Review-g790290-d8598422-Reviews-Gubug_Makan_Mang_Engking_Purwokerto-Purwokerto_Central_Java_Java.html"
+  },
+  {
+    "id": "food-warung-putri-gunung",
+    "name": "Warung Putri Gunung",
+    "area": "Baturraden",
+    "address": "Jl. Raya Desa Kemutug Lor, Dusun I, Kemutug Lor, Baturraden",
+    "desc": "Coba sayur tempe ireng dan ayam goreng burus di rumah makan kayu dekat kebun. Untuk minuman, ada jus kecombrang dan jambe.",
+    "tags": [
+      "Masakan Jawa",
+      "Ayam",
+      "Khas Banyumas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=warung-putri-gunung",
+    "hours": "09.00–20.00 WIB",
+    "photo": "vp-f47.jpg",
+    "credit": "portalpurwokerto.pikiran-rakyat.com",
+    "photoUrl": "https://portalpurwokerto.pikiran-rakyat.com/banyumas-raya/pr-1156675725/wisata-kuliner-ke-putri-gunung-banyumas-bikin-betah-4-tempat-makan-view-alam-dekat-purwokerto-paling-homey?page=all"
+  },
+  {
+    "id": "food-madhang-maning-park",
+    "name": "Madhang Maning Park",
+    "area": "Purwokerto Barat",
+    "address": "Jl. Bung Karno, Kedungwuluh, Purwokerto Barat",
+    "desc": "Satu kawasan berisi taman rekreasi dan gerai makanan. Rombongan bisa memesan dari gerai yang berbeda sambil menemani anak bermain.",
+    "tags": [
+      "Pusat kuliner",
+      "Keluarga"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=madhang-maning-park",
+    "hours": "09.00–22.00 WIB",
+    "photo": "vp-f38.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=madhang-maning-park"
+  },
+  {
+    "id": "food-djago-jowo",
+    "name": "Djago Jowo",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Gelora Indah I No. 16, Mangunjaya, Purwokerto Timur",
+    "desc": "Masakan Jawa disajikan di bawah atap joglo dengan dekorasi tradisional di kawasan Gelora Indah.",
+    "tags": [
+      "Masakan Jawa",
+      "Joglo"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=djago-jowo",
+    "hours": "11.00–21.00 WIB",
+    "photo": "vp-f14.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=djago-jowo"
+  },
+  {
+    "id": "food-joglo-indah",
+    "name": "Joglo Indah",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Brigjen Encung No. 7B, Purwanegara, Purwokerto Utara",
+    "desc": "Sambil menunggu hidangan, perhatikan ornamen wayang dan ukiran jati Jepara di sekitar meja makan.",
+    "tags": [
+      "Masakan Jawa",
+      "Joglo"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=joglo-indah",
+    "hours": "10.00–21.00 WIB",
+    "photo": "vp-f13.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=joglo-indah"
+  },
+  {
+    "id": "food-table-nine-kitchen",
+    "name": "Table Nine Kitchen",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Raya Baturraden No. 124, Pabuaran, Purwokerto Utara",
+    "desc": "Satu meja bisa memesan masakan Tionghoa, Jawa maupun Barat. Lokasinya di jalan utama menuju Baturraden.",
+    "tags": [
+      "Masakan Jawa",
+      "Masakan Tionghoa",
+      "Western"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=table-nine-kitchen-resto",
+    "hours": "09.00–22.00 WIB",
+    "photo": "vp-f41.jpg",
+    "credit": "visitcentraljava.com",
+    "photoUrl": "https://visitcentraljava.com/table-nine-resto/banyumas/"
+  },
+  {
+    "id": "food-d-garden-hall-resto",
+    "name": "D’Garden Hall & Resto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Soeparno No. 97, Arcawinangun, Purwokerto Timur",
+    "desc": "Resto bernuansa taman dengan sajian Nusantara dan Barat. Ada aula untuk acara keluarga atau reuni.",
+    "tags": [
+      "Nusantara",
+      "Keluarga",
+      "Western"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=dgarden-hall-resto-purwokerto",
+    "hours": "10.00–22.00 WIB",
+    "photo": "vp-f2.jpg",
+    "credit": "tripadvisor.in",
+    "photoUrl": "https://www.tripadvisor.in/Restaurant_Review-g790290-d12253814-Reviews-D_Garden_Hall_Resto-Purwokerto_Central_Java_Java.html"
+  },
+  {
+    "id": "food-ambalika-restaurant",
+    "name": "Ambalika Restaurant",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Angka No. 71, Sokanegara, Purwokerto Timur",
+    "desc": "Restoran di lantai lima Hotel Java Heritage. Jam bukanya memungkinkan tamu mampir untuk sarapan sebelum berkeliling kota.",
+    "tags": [
+      "Restoran hotel",
+      "Sarapan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=ambalika-restaurant",
+    "hours": "05.30–22.00 WIB",
+    "photo": "vp-f39.jpg",
+    "credit": "tripadvisor.at",
+    "photoUrl": "https://www.tripadvisor.at/Restaurant_Review-g790290-d10733570-Reviews-Ambalika_Resto_RooftopBar-Purwokerto_Central_Java_Java.html"
+  },
+  {
+    "id": "food-all-rich-resto",
+    "name": "All Rich Resto",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Jenderal Soedirman No. 206, Pereng, Purwokerto Timur",
+    "desc": "Salah satu pilihan ramen di kawasan alun-alun dan Rita Supermall. Ada juga menu Jepang lain untuk teman semeja.",
+    "tags": [
+      "Jepang",
+      "Ramen"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=all-rich-resto",
+    "hours": "10.30–21.30 WIB"
+  },
+  {
+    "id": "food-lombok-idjo",
+    "name": "Lombok Idjo",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Gelora Indah II No. 7, Mangunjaya, Purwokerto Timur",
+    "desc": "Cari patung Semar di depan rumah joglo sebagai penanda. Di dalamnya tersedia ragam masakan Jawa.",
+    "tags": [
+      "Masakan Jawa",
+      "Joglo"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=lombok-idjo",
+    "hours": "10.00–21.00 WIB",
+    "photo": "vp-f5.jpg",
+    "credit": "ngopibareng.id",
+    "photoUrl": "https://www.ngopibareng.id/read/tempat-makan-enak-di-banyumas-ini-yang-baru-diketahui-1500384"
+  },
+  {
+    "id": "food-iga-sapi-merdeka",
+    "name": "Iga Sapi Merdeka",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso No. 98, Arcawinangun, Purwokerto Timur",
+    "desc": "Iga Bakar Merdeka dibumbui rempah manis gurih sebelum dibakar hingga bagian luarnya beraroma asap.",
+    "tags": [
+      "Iga bakar",
+      "Sapi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=iga-sapi-merdeka"
+  },
+  {
+    "id": "food-mie-gacoan-purwokerto",
+    "name": "Mie Gacoan Purwokerto",
+    "area": "Purwokerto Timur",
+    "address": "Arcawinangun, Purwokerto Timur",
+    "desc": "Tempat makan mi dengan pilihan level pedas di kawasan Arcawinangun. Perhitungkan waktu antre saat ramai.",
+    "tags": [
+      "Mi",
+      "Pedas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=mie-gacoan-purwokerto",
+    "photo": "vp-newf16.jpg",
+    "credit": "portalpurwokerto.pikiran-rakyat.com",
+    "photoUrl": "https://portalpurwokerto.pikiran-rakyat.com/banyumas-raya/amp/pr-1156031218/mie-gacoan-purwokerto-di-mana-outlet-kuliner-banyumas-tahun-baru-buka-harga-murah-menunya-bikin-ngiler"
+  },
+  {
+    "id": "food-kedai-dogel",
+    "name": "Kedai Dogel",
+    "area": "Banyumas",
+    "address": "Jl. Raya Banyumas–Binangun, Wanasepi, Binangun, Banyumas",
+    "desc": "Kedai sederhana di jalur Binangun untuk beristirahat sambil makan masakan rumahan khas Jawa Tengah.",
+    "tags": [
+      "Masakan Jawa",
+      "Rumahan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=kedai-dogel",
+    "hours": "09.00–21.00 WIB"
+  },
+  {
+    "id": "food-bakmi-nyemek-bu-trimo",
+    "name": "Bakmi Nyemek Bu Trimo",
+    "area": "Kemranjen",
+    "address": "Jl. Raya Kemranjen Timur, Kedungpring, Kemranjen",
+    "desc": "Kalau bingung memilih antara bakmi kuah dan goreng, coba versi nyemek yang menyisakan sedikit kuah di dasar piring.",
+    "tags": [
+      "Bakmi",
+      "Khas Banyumas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=bakmi-nyemek-bu-trimo",
+    "hours": "08.00–22.00 WIB",
+    "photo": "vp-newf18.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=bakmi-nyemek-bu-trimo"
+  },
+  {
+    "id": "food-sbc-spesial-cah-kangkung",
+    "name": "SBC Spesial Cah Kangkung",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Dr. Soeparno, Limas Permai, Karangwangkal, Purwokerto Utara",
+    "desc": "Cah kangkung jadi andalan rumah makan ini. Padukan dengan ayam goreng atau ikan dan pilih sambal sebagai pendamping.",
+    "tags": [
+      "Sayuran",
+      "Ikan",
+      "Ayam"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=sbc-spesial-cah-kangkung-purwokerto",
+    "hours": "08.00–21.45 WIB",
+    "photo": "vp-newf19.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/sub/rumah-makan"
+  },
+  {
+    "id": "food-puspa-rasa",
+    "name": "Puspa Rasa",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso, Arcawinangun, Purwokerto Timur",
+    "desc": "Tempat makan keluarga dengan aneka lauk ayam, ikan dan sayuran berbumbu rumahan yang bisa dipesan untuk berbagi.",
+    "tags": [
+      "Keluarga",
+      "Ayam",
+      "Ikan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=puspa-rasa",
+    "hours": "10.00–22.00 WIB"
+  },
+  {
+    "id": "food-gerai-lodeh",
+    "name": "Gerai Lodeh",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Moh. Besar No. 61, Pabuaran, Purwokerto Utara",
+    "desc": "Rumah makan Jawa dengan pemandangan pedesaan. Ada lapangan kecil untuk bermain dan tempat parkir bagi rombongan.",
+    "tags": [
+      "Masakan Jawa",
+      "Lodeh",
+      "Keluarga",
+      "Parkir"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=rm-gerai-lodeh",
+    "hours": "11.00–21.00 WIB"
+  },
+  {
+    "id": "food-spesial-soto-boyolali-hj-hesti",
+    "name": "Spesial Soto Boyolali Hj. Hesti",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso, Mangunjaya, Purwokerto Timur",
+    "desc": "Kedai ini menyajikan soto bening ala Boyolali dalam mangkuk kecil. Datang pagi untuk sarapan di kawasan Mangunjaya.",
+    "tags": [
+      "Soto",
+      "Sarapan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=spesial-soto-boyolali-ssb-hj-hesti",
+    "hours": "06.00–21.00 WIB"
+  },
+  {
+    "id": "food-se-i-sapi-kana",
+    "name": "Se’i Sapi Kana",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso No. 3, Arcawinangun, Purwokerto Timur",
+    "desc": "Daging asap khas Kupang tersedia dalam porsi sendiri atau porsi berbagi. Pilihan lainnya se’i ayam dan lidah sapi.",
+    "tags": [
+      "Sapi",
+      "Daging asap",
+      "Ayam"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=sei-sapi-kana"
+  },
+  {
+    "id": "food-raja-bakso",
+    "name": "Raja Bakso",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Angka No. 17, Karangjengkol, Sokanegara, Purwokerto Timur",
+    "desc": "Di deretan tempat makan Jalan Dr. Angka, kedai ini menyajikan bakso bertekstur padat dalam kuah hangat.",
+    "tags": [
+      "Bakso",
+      "Berkuah"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=raja-bakso-purwokerto",
+    "hours": "10.00–21.00 WIB"
+  },
+  {
+    "id": "food-warung-jawa-ulam-sari",
+    "name": "Warung Jawa Ulam Sari",
+    "area": "Ajibarang",
+    "address": "Jl. Raya Ajibarang–Pancasan No. 082/06, Ajibarang Wetan, Ajibarang",
+    "desc": "Olahan ikan berbumbu Jawa menjadi menu utama warung yang sudah buka sejak pagi di Ajibarang Wetan.",
+    "tags": [
+      "Ikan",
+      "Masakan Jawa",
+      "Sarapan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=warung-jawa-ulam-sari",
+    "hours": "06.00–22.00 WIB",
+    "photo": "vp-newf25.jpg",
+    "credit": "warung-jawa-ulam-sari-bu-am.menustic.com",
+    "photoUrl": "https://warung-jawa-ulam-sari-bu-am.menustic.com/"
+  },
+  {
+    "id": "food-mie-ayam-nyak-dien",
+    "name": "Mie Ayam Nyak Dien",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso, Arcawinangun, Purwokerto Timur",
+    "desc": "Untuk penggemar mi ayam ndeso, kedai di Arcawinangun ini menonjolkan rasa bumbu ayam ala kampung.",
+    "tags": [
+      "Mi ayam",
+      "Mi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=mie-ayam-nyak-dien",
+    "hours": "11.00–22.00 WIB"
+  },
+  {
+    "id": "food-mie-ayam-pak-kumis",
+    "name": "Mie Ayam Pak Kumis",
+    "area": "Purwokerto Utara",
+    "address": "Jl. HR Bunyamin No. 47, Glempang, Bancarkembar, Purwokerto Utara",
+    "desc": "Mi kenyal diberi potongan ayam berbumbu gurih dan disajikan dengan kuah hangat di kawasan Glempang.",
+    "tags": [
+      "Mi ayam",
+      "Mi"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=mie-ayam-pak-kumis"
+  },
+  {
+    "id": "food-rm-mayasi",
+    "name": "RM Mayasi",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Prof. Dr. HR Boenyamin P2 No. 6, Bancarkembar, Purwokerto Utara",
+    "desc": "Rumah makan Jepang di jalur kampus dengan beberapa pilihan kuah ramen. Mulai dari versi original jika baru pertama datang.",
+    "tags": [
+      "Jepang",
+      "Ramen"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=rm-mayasi",
+    "hours": "09.00–22.00 WIB"
+  },
+  {
+    "id": "food-loempia-bom-extra-pedas",
+    "name": "Loempia BOM Extra Pedas",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Prof. Dr. HR Boenyamin, Sumampir Wetan, Purwokerto Utara",
+    "desc": "Lumpia di cabang Sumampir ini berukuran besar dengan pilihan rasa ekstra pedas.",
+    "tags": [
+      "Jajanan",
+      "Pedas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=loempia-bom-extra-pedas-sumampir",
+    "hours": "09.00–21.00 WIB",
+    "photo": "vp-newf29.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/sub/kedai"
+  },
+  {
+    "id": "food-kedai-makan-71",
+    "name": "Kedai Makan 71",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Ringin Tirto No. 71, Glempang, Bancarkembar, Purwokerto Utara",
+    "desc": "Fuyunghai dan capcay bisa dipesan bersama olahan hasil laut untuk disantap ramai-ramai.",
+    "tags": [
+      "Masakan Tionghoa",
+      "Seafood"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=chinese-food-seafood-kedai-makan-71",
+    "hours": "Selasa–Minggu 11.00–20.00 WIB",
+    "photo": "vp-newf30.jpg",
+    "credit": "tripadvisor.com",
+    "photoUrl": "https://www.tripadvisor.com/Restaurant_Review-g790290-d26692483-Reviews-Kedai_Makan_71-Purwokerto_Central_Java_Java.html"
+  },
+  {
+    "id": "food-waroeng-spesial-sambal",
+    "name": "Waroeng Spesial Sambal",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Gelora Indah II No. 184, Mangunjaya, Purwokerto Timur",
+    "desc": "Pilih sambal lebih dulu, lalu pasangkan dengan sayur, lauk goreng atau hidangan laut sesuai selera.",
+    "tags": [
+      "Sambal",
+      "Pedas",
+      "Seafood"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=waroeng-spesial-sambal",
+    "hours": "10.00–21.00 WIB",
+    "photo": "vp-newf31.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=waroeng-spesial-sambal"
+  },
+  {
+    "id": "food-es-duren-kombinasi",
+    "name": "Es Duren Kombinasi",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso, Mangunjaya, Purwokerto Timur",
+    "desc": "Gerai pencuci mulut di Mangunjaya untuk mencari sajian durian dingin setelah makan di sekitar GOR.",
+    "tags": [
+      "Es",
+      "Durian",
+      "Pencuci mulut"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=es-duren-kombinasi-purwokerto",
+    "hours": "10.00–19.00 WIB"
+  },
+  {
+    "id": "food-waroeng-sambal-gor",
+    "name": "Waroeng Sambal GOR",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso No. 98, Arcawinangun, Purwokerto Timur",
+    "desc": "Mampir setelah beraktivitas di GOR Satria untuk mencicipi aneka sambal sebagai pendamping nasi dan lauk.",
+    "tags": [
+      "Sambal",
+      "Pedas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=waroeng-sambal-gor",
+    "hours": "09.00–21.30 WIB"
+  },
+  {
+    "id": "food-warung-jegangan",
+    "name": "Warung Jegangan",
+    "area": "Cilongok",
+    "address": "Jl. Bedolan No. 60, Sedolan, Cilongok",
+    "desc": "Di sini makanan dihidangkan dengan piring seng. Lengkapi santapan dengan pilihan minuman tradisional.",
+    "tags": [
+      "Masakan Jawa",
+      "Minuman tradisional"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=warung-jegangan",
+    "photo": "vp-newf34.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/sub/resto"
+  },
+  {
+    "id": "food-bebek-goreng-h-slamet",
+    "name": "Bebek Goreng H. Slamet",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso, Arcawinangun, Purwokerto Timur",
+    "desc": "Cabang di dekat GOR Satria ini menyajikan bebek berbumbu yang digoreng hingga bagian luarnya gurih.",
+    "tags": [
+      "Bebek",
+      "Nusantara"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=bebek-goreng-h-slamet",
+    "hours": "10.00–22.00 WIB",
+    "photo": "vp-newf35.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=bebek-h-slamet"
+  },
+  {
+    "id": "food-angkringan-bae",
+    "name": "Angkringan Bae",
+    "area": "Purwokerto Utara",
+    "address": "Jl. Dr. Soeparno No. 57, Grendeng, Purwokerto Utara",
+    "desc": "Warung angkringan di sekitar kawasan mahasiswa Grendeng untuk berbincang sambil menyantap porsi kecil pada malam hari.",
+    "tags": [
+      "Angkringan",
+      "Jajanan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=angkringan-bae",
+    "hours": "08.00–22.00 WIB",
+    "photo": "vp-newf36.jpg",
+    "credit": "radarbanyumas.disway.id",
+    "photoUrl": "https://radarbanyumas.disway.id/purwokerto/read/49528/angkringan-bae-tradisional-dengan-sentuhan-modern"
+  },
+  {
+    "id": "food-ayam-gepuk-pak-gembus",
+    "name": "Ayam Gepuk Pak Gembus",
+    "area": "Purwokerto Timur",
+    "address": "GOR Satria, Mangunjaya, Purwokerto Timur",
+    "desc": "Ayam gepuknya disandingkan dengan cabai dan kacang yang diulek kasar. Perhatikan bahan kacang kalau punya alergi.",
+    "tags": [
+      "Ayam",
+      "Sambal",
+      "Pedas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=ayam-gepuk-pak-gembus",
+    "hours": "10.00–22.00 WIB",
+    "photo": "vp-newf37.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=ayam-gepuk-pak-gembus"
+  },
+  {
+    "id": "food-penyetan-234",
+    "name": "Penyetan 234",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Dr. Angka No. 70A, Karangkobar, Purwokerto Timur",
+    "desc": "Aneka lauk penyetan dengan sambal yang diulek langsung di kawasan kuliner Karangkobar.",
+    "tags": [
+      "Penyetan",
+      "Sambal",
+      "Pedas"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=penyetan-234-purwokerto-timur",
+    "hours": "10.00–22.00 WIB"
+  },
+  {
+    "id": "food-bebek-ayam-kampung-mas-budi",
+    "name": "Bebek & Ayam Kampung Mas Budi",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso No. 8, Arcawinangun, Purwokerto Timur",
+    "desc": "Untuk satu rombongan dengan selera berbeda, warung ini menawarkan pilihan bebek dan ayam kampung berbumbu.",
+    "tags": [
+      "Bebek",
+      "Ayam"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=bebek-ayam-kampung-mas-budi",
+    "hours": "10.00–22.00 WIB",
+    "photo": "vp-newf39.jpg",
+    "credit": "dolanbanyumas.banyumaskab.go.id",
+    "photoUrl": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=bebek-ayam-kampung-mas-budi"
+  },
+  {
+    "id": "food-sop-ayam-klaten",
+    "name": "Sop Ayam Klaten",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso, Arcawinangun, Purwokerto Timur",
+    "desc": "Semangkuk sop ayam berkuah ringan ala Klaten bisa dipesan sejak pagi di ruas Jalan Suharso.",
+    "tags": [
+      "Ayam",
+      "Berkuah",
+      "Sarapan"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=sop-ayam-klaten",
+    "hours": "08.00–19.00 WIB"
+  },
+  {
+    "id": "food-sop-dan-sate-kambing-sudi-mampir",
+    "name": "Sop dan Sate Kambing Sudi Mampir",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Overste Isdiman, Jatiwinangun, Purwokerto Timur",
+    "desc": "Kedai sore sampai malam ini menyajikan dua olahan kambing yang bisa dipadukan dalam satu pesanan, sop dan sate.",
+    "tags": [
+      "Sate",
+      "Kambing",
+      "Sop"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=kedai-sop-dan-sate-kambing-sudi-mampir",
+    "hours": "16.30–22.30 WIB"
+  },
+  {
+    "id": "food-meatboss-steakhouse-smokehouse",
+    "name": "MeatBoss Steakhouse & Smokehouse",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Gelora Indah I No. 6, Purwokerto Timur",
+    "desc": "Pilih potongan sirloin, tenderloin atau ribeye, lalu tentukan tingkat kematangan dan sausnya.",
+    "tags": [
+      "Steak",
+      "Sapi",
+      "Western"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=meatboss-steakhouse-smokehouse",
+    "photo": "vp-newf42.jpg",
+    "credit": "magelangekspres.disway.id",
+    "photoUrl": "https://magelangekspres.disway.id/wisata/read/662710/mulai-18-ribuan-aja-di-meat-boss-steak-and-smoke-house-bisa-cobain-steak-murah-rasa-premium"
+  },
+  {
+    "id": "food-gor-foodfest",
+    "name": "GOR FoodFest",
+    "area": "Purwokerto Timur",
+    "address": "Jl. Prof. Dr. Suharso No. 88, Arcawinangun, Purwokerto Timur",
+    "desc": "Pusat kuliner terbuka di dekat GOR Satria. Praktis untuk bertemu teman jika masing-masing ingin memilih makanan sendiri.",
+    "tags": [
+      "Pusat kuliner",
+      "Outdoor"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=gor-foodfest",
+    "hours": "10.00–22.00 WIB"
+  },
+  {
+    "id": "food-pringsewu-baturraden",
+    "name": "Pringsewu Baturraden",
+    "area": "Baturraden",
+    "address": "Simpang Empat Lokawisata Baturraden, Karangmangu, Baturraden",
+    "desc": "Di balik toko oleh-oleh ada ruang makan, taman, gazebo dan tempat bermain anak. Tersedia musala bagi pengunjung.",
+    "tags": [
+      "Keluarga",
+      "Saung",
+      "Musala"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=pringsewu-baturraden"
+  },
+  {
+    "id": "food-red-chili-restaurant",
+    "name": "Red Chili Restaurant",
+    "area": "Baturraden",
+    "address": "Jl. Raya Baturraden Km 6, Pandak, Baturraden",
+    "desc": "Restoran dengan pilihan hidangan laut dan ruang makan besar yang bisa dipesan untuk perayaan atau acara rombongan.",
+    "tags": [
+      "Seafood",
+      "Keluarga"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=red-chili-restaurant",
+    "photo": "vp-newf45.jpg",
+    "credit": "radarcbs.com",
+    "photoUrl": "https://radarcbs.com/read/5241/intip-3-tempat-makan-keluarga-di-purwokerto-yang-cocok-buat-akhir-pekan-bareng-orang-tersayang",
+    "hours": "09.00–22.00 WIB"
+  },
+  {
+    "id": "food-rm-wangon-sarri",
+    "name": "RM Wangon Sarri",
+    "area": "Wangon",
+    "address": "Jl. Nasional III, Wangon Barat, Wangon",
+    "desc": "Makan di dalam ruangan atau pilih gazebo dekat taman. Pilihan lauk meliputi ayam, ikan dan hasil laut.",
+    "tags": [
+      "Saung",
+      "Seafood",
+      "Keluarga",
+      "Parkir"
+    ],
+    "src": "https://dolanbanyumas.banyumaskab.go.id/kuliner/detail?o=rm-wangon-sarri",
+    "hours": "08.00–21.00 WIB"
+  }
+]
